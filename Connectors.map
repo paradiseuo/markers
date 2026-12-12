@@ -12,11 +12,13 @@
 +CHAIN: 5126 3144 0 Marble Island Passage 
 +CHAIN: 5733 3190 0 Portal to Moonglow (say recsu) 
 +CHAIN: 425 3279 0 Serpent Pillar (say doracron) 
++CHAIN: 1628 3318 0 Delucia Passage 
 +CHAIN: 6075 3330 0 Passage to Britain 
 +CHAIN: 2494 3576 0 Temple Isle portal 
 +CHAIN: 5696 3660 0 Vesper Cemetery Passage 
 +CHAIN: 5138 3665 0 Delucia Passage 
 +CHAIN: 6084 3674 0 Passage to North Mines 
++CHAIN: 5150 4063 0 Delucia Passage 
 +CHAIN: 5905 4069 0 Portal to Temple Isle 
 -EXIT: 5752 437 0 To the High Steppes 
 -EXIT: 5732 445 0 To the Lost Lands 
