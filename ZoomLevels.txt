@@ -5,4 +5,5 @@ Connectors 0
 Dungeons 0
 Moongates 0
 Pseudodungeons 0
-Towns 2
+Shops 2
+Towns 0
