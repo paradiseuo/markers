@@ -137,7 +137,6 @@
 -GUILD: 1498 1518 0 Guild Hall 
 -GUILD: 1628 1664 0 Guild Hall 
 -GUILD: 610 2128 0 Guild Hall 
--GUILD: 3667 2502 0 Guild Hall 
 -GUILD: 1893 2838 0 Guild Hall 
 -GUILD: 2948 3349 0 Guild Hall 
 -GUILD: 1418 3703 0 Guild Hall 
@@ -220,7 +219,6 @@
 -MINERSGUILD: 1417 1578 0 Miners' Guild 
 -OTHER: 1947 2677 0 Mess Hall 
 -PAINTER: 4525 1060 0 Academy of Arts 
--PAINTER: 3638 2499 0 Paint and More 
 -POINT: 5165 246 0 Entrance 
 -POINTOFINTEREST: 5251 58 0 Park 
 -POINTOFINTEREST: 2429 528 0 Minoc Town Hall 
@@ -343,7 +341,6 @@
 -TAVERN: 1452 3770 0 The Horse's Head 
 -THEATER: 3739 1231 0 Nujel'm Theater 
 -THEATER: 1449 1590 0 The King's Men Theater 
--THEATER: 3685 2477 0 First Academy of Music 
 -THEATER: 1424 4016 0 Performing Arts Center 
 -THIEVESGUILD: 2659 2194 0 Pirate's Den 
 -TINKER: 2462 454 0 Gears and Gadgets 
