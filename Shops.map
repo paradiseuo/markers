@@ -175,7 +175,6 @@
 -INN: 554 2178 0 The Shattered Skull 
 -INN: 595 2248 0 The Falconer's Inn 
 -INN: 3673 2614 0 The Bountiful Harvest 
--INN: 3672 2654 0 The Albatross 
 -INN: 1844 2735 0 The Traveler's Inn 
 -INN: 2033 2801 0 The Rusty Anchor 
 -INN: 5775 3161 0 The Just Inn 
@@ -337,6 +336,7 @@
 -TAVERN: 1547 1768 0 The Unicorn's Horn 
 -TAVERN: 2680 2238 0 The Pirate's Plunder 
 -TAVERN: 3693 2252 0 Magincia Tavern 
+-TAVERN: 3670 2649 0 The Albatross 
 -TAVERN: 1935 2796 0 The Keg and Anchor 
 -TAVERN: 2972 3425 0 The Dog and Lion Pub 
 -TAVERN: 3012 3457 0 Fisherman's Brew 
