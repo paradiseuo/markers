@@ -191,7 +191,7 @@
 -LIBRARY: 5243 179 0 Seat of Knowledge 
 -LIBRARY: 1409 1590 0 Britain Public Library 
 -LIBRARY: 1494 1715 0 The First Library of Britain 
--LIBRARY: 3612 2466 0 Ocllo Public Library 
+-LIBRARY: 3615 2473 0 Ocllo Public Library 
 -LIBRARY: 2003 2726 0 Paladin's Library 
 -LIBRARY: 1387 3771 0 Jhelom Library 
 -MAGE: 5148 60 0 Wind Alchemy 
@@ -203,7 +203,7 @@
 -MAGE: 1590 1654 0 Incantations & Enchantments 
 -MAGE: 659 2141 0 Mystic Treasures 
 -MAGE: 602 2180 0 Mages' Menagerie 
--MAGE: 3628 2539 0 Guild Hall 
+-MAGE: 3628 2539 0 Ocllo Reagents 
 -MAGE: 1843 2711 0 Encyclopedia Magicka 
 -MAGE: 5731 3183 0 Tricks of the Trade 
 -MAGE: 3002 3350 0 Serpent's Spells 
@@ -238,6 +238,7 @@
 -POINTOFINTEREST: 2667 2087 0 Buccaneer's Bath 
 -POINTOFINTEREST: 565 2213 0 Skara Brae Town Hall 
 -POINTOFINTEREST: 3796 2259 0 Magincia Parliament 
+-POINTOFINTEREST: 3684 2476 0 Ocllo Music Hall 
 -POINTOFINTEREST: 1938 2688 0 Barracks 
 -POINTOFINTEREST: 1962 2691 0 Barracks 
 -POINTOFINTEREST: 1972 2698 0 Training Ground 
