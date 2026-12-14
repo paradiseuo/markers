@@ -135,6 +135,7 @@
 -GUILD: 3769 1190 0 Guild Hall 
 -GUILD: 1498 1518 0 Guild Hall 
 -GUILD: 1628 1664 0 Guild Hall 
+-GUILD: 561 2147 0 Skara Brae Militia 
 -GUILD: 1893 2838 0 Guild Hall 
 -GUILD: 2948 3349 0 Guild Hall 
 -GUILD: 1418 3703 0 Guild Hall 
@@ -234,7 +235,6 @@
 -POINTOFINTEREST: 1541 1685 0 Senator Robin's House and Office 
 -POINTOFINTEREST: 1619 1760 0 The Watch Tower 
 -POINTOFINTEREST: 2667 2087 0 Buccaneer's Bath 
--POINTOFINTEREST: 561 2147 0 Skara Brae Militia 
 -POINTOFINTEREST: 560 2212 0 Skara Brae Town Hall 
 -POINTOFINTEREST: 3796 2259 0 Magincia Parliament 
 -POINTOFINTEREST: 3684 2476 0 Ocllo Music Hall 
