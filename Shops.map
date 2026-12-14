@@ -169,7 +169,6 @@
 -INN: 1585 1591 0 The Wayfarer's Inn 
 -INN: 1493 1619 0 Sweet Dreams 
 -INN: 2715 2098 0 The Peg Leg Inn 
--INN: 560 2180 0 The Shattered Skull 
 -INN: 608 2247 0 The Falconer's Inn 
 -INN: 3672 2616 0 The Bountiful Harvest 
 -INN: 1844 2735 0 The Traveler's Inn 
@@ -234,6 +233,7 @@
 -POINTOFINTEREST: 1541 1685 0 Senator Robin's House and Office 
 -POINTOFINTEREST: 1619 1760 0 The Watch Tower 
 -POINTOFINTEREST: 2667 2087 0 Buccaneer's Bath 
+-POINTOFINTEREST: 774 2140 0 Shooting Range 
 -POINTOFINTEREST: 560 2212 0 Skara Brae Town Hall 
 -POINTOFINTEREST: 3796 2259 0 Magincia Parliament 
 -POINTOFINTEREST: 3684 2476 0 Ocllo Music Hall 
@@ -330,6 +330,7 @@
 -TAVERN: 1498 1691 0 The Blue Boar 
 -TAVERN: 1427 1716 0 The Cat's Lair 
 -TAVERN: 1547 1768 0 The Unicorn's Horn 
+-TAVERN: 564 2186 0 The Shattered Skull 
 -TAVERN: 2680 2238 0 The Pirate's Plunder 
 -TAVERN: 3693 2252 0 Magincia Tavern 
 -TAVERN: 3670 2649 0 The Albatross 
