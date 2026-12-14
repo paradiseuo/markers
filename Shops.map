@@ -7,7 +7,6 @@
 +POINTOFINTEREST: 4569 2304 0 Dock Master 
 +POINTOFINTEREST: 4568 2326 0 Forge 
 +TAVERN: 4543 2302 0 Winds Tavern 
--ARCHERSGUILD: 554 2145 0 Rangers' Guild 
 -ARMOURERSGUILD: 1437 3884 0 Hand of Death 
 -ARMS: 2532 576 0 Warrior's Battle Gear 
 -ARMS: 2836 804 0 Warrior's Companion 
@@ -19,8 +18,8 @@
 -ARMS: 1481 1584 0 Strength and Steel 
 -ARMS: 1437 1647 0 Heavy Metal Armorer 
 -ARMS: 1637 1693 0 Artistic Armour 
--ARMS: 652 2160 0 Gore Galore 
--ARMS: 586 2170 0 More Than Just Mail 
+-ARMS: 655 2161 0 Gore Galore 
+-ARMS: 589 2165 0 More Than Just Mail 
 -ARMS: 3640 2596 0 Hammer and Steel Smithy 
 -ARMS: 1895 2653 0 Shining Path Armory 
 -ARMS: 5805 3300 0 The Revenge Shoppe 
@@ -49,7 +48,7 @@
 -BANK: 3764 1317 0 Bank of Nujel'm 
 -BANK: 1655 1606 0 East Britain Bank 
 -BANK: 1425 1690 0 The First Bank of Britain 
--BANK: 587 2146 0 Bank of Skara Brae 
+-BANK: 591 2145 0 Bank of Skara Brae 
 -BANK: 2731 2192 0 A Place Fer Yer Stuff 
 -BANK: 3785 2242 0 Bank of Magincia 
 -BANK: 3693 2509 0 Bank of Ocllo 
@@ -67,7 +66,7 @@
 -BLACKSMITH: 3554 1202 0 Public Smithing 
 -BLACKSMITH: 1418 1547 0 The Hammer and Anvil 
 -BLACKSMITH: 2637 2075 0 Cutlass Smithing 
--BLACKSMITH: 630 2194 0 On Guard Armoury 
+-BLACKSMITH: 629 2195 0 On Guard Armoury 
 -BLACKSMITH: 3705 2246 0 Magincia Blacksmith 
 -BLACKSMITH: 1937 2771 0 Honorable Arms 
 -BLACKSMITH: 3007 3408 0 Blacksmith 
@@ -77,7 +76,7 @@
 -BLACKSMITHSGUILD: 1348 1778 0 Blacksmiths' Guild 
 -BOWYER: 564 968 0 The Sturdy Bow 
 -BOWYER: 624 1147 0 Great Oak Bowyer 
--BOWYER: 590 2205 0 Bloody Bowman 
+-BOWYER: 592 2208 0 Bloody Bowman 
 -BOWYER: 3054 3369 0 Silver Serpent Bows 
 -BUTCHER: 2438 409 0 The Slaughtered Cow 
 -BUTCHER: 2992 780 0 The Butcher's Knife 
@@ -85,7 +84,7 @@
 -BUTCHER: 4395 1137 0 The Fatted Calf 
 -BUTCHER: 3555 1171 0 Nujel'm Butcher 
 -BUTCHER: 1449 1723 0 The Cleaver 
--BUTCHER: 582 2186 0 Bountiful Meats 
+-BUTCHER: 584 2188 0 Bountiful Meats 
 -BUTCHER: 3712 2652 0 Sweet Meat 
 -BUTCHER: 1991 2887 0 The Trinsic Cut 
 -BUTCHER: 5700 3279 0 The Southside Butchery 
@@ -97,7 +96,7 @@
 -CARPENTER: 4416 1085 0 The Mage's Seat 
 -CARPENTER: 1430 1597 0 The Saw Horse 
 -CARPENTER: 2627 2100 0 Violente Woodworks 
--CARPENTER: 628 2160 0 Builder's Delight 
+-CARPENTER: 632 2160 0 Builder's Delight 
 -CARPENTER: 5691 3209 0 The Carpentry House 
 -CARPENTER: 1435 3820 0 From Tree to Yew 
 -CAVALRYGUILD: 1578 1558 0 Guild Hall 
@@ -112,7 +111,7 @@
 -DOCKS: 2187 1417 0 Orc Fort Dock 
 -DOCKS: 1470 1765 0 Britain Docks 
 -DOCKS: 2752 2155 0 Buccaneer's Den Docks 
--DOCKS: 656 2235 0 Skara Brae Docks 
+-DOCKS: 660 2235 0 Skara Brae Docks 
 -DOCKS: 3674 2293 0 Magincia Docks 
 -DOCKS: 3645 2660 0 Ocllo Docks 
 -DOCKS: 2072 2856 0 Trinsic Docks 
@@ -125,6 +124,7 @@
 -DOCKS: 1512 3989 0 Jhelom Docks 
 -EXIT: 5191 152 0 To the Surface 
 -FARMERSMARKET: 3024 764 0 Farmer's Market 
+-FARMERSMARKET: 612 2160 0 Farmer's Market 
 -FISHERMANSGUILD: 2960 815 0 Fishers' Guild 
 -FISHERMANSGUILD: 1437 3750 0 Ocean's Treasure 
 -FLETCHER: 2860 810 0 The Ranger's Tool 
@@ -135,7 +135,6 @@
 -GUILD: 3769 1190 0 Guild Hall 
 -GUILD: 1498 1518 0 Guild Hall 
 -GUILD: 1628 1664 0 Guild Hall 
--GUILD: 610 2128 0 Guild Hall 
 -GUILD: 1893 2838 0 Guild Hall 
 -GUILD: 2948 3349 0 Guild Hall 
 -GUILD: 1418 3703 0 Guild Hall 
@@ -148,7 +147,7 @@
 -HEALER: 2244 1232 0 The Healing Hand 
 -HEALER: 1472 1607 0 Healer of Britain 
 -HEALER: 2709 2130 0 Healer of Buccaneer's Den 
--HEALER: 620 2218 0 Healer of Skara Brae 
+-HEALER: 623 2215 0 Healer of Skara Brae 
 -HEALER: 3630 2607 0 Healer of Ocllo 
 -HEALER: 1911 2805 0 Trinsic Healer 
 -HEALER: 5737 3222 0 The Healing Hand 
@@ -170,8 +169,8 @@
 -INN: 1585 1591 0 The Wayfarer's Inn 
 -INN: 1493 1619 0 Sweet Dreams 
 -INN: 2715 2098 0 The Peg Leg Inn 
--INN: 554 2178 0 The Shattered Skull 
--INN: 595 2248 0 The Falconer's Inn 
+-INN: 560 2180 0 The Shattered Skull 
+-INN: 608 2247 0 The Falconer's Inn 
 -INN: 3672 2616 0 The Bountiful Harvest 
 -INN: 1844 2735 0 The Traveler's Inn 
 -INN: 2033 2801 0 The Rusty Anchor 
@@ -201,8 +200,8 @@
 -MAGE: 4448 1090 0 Moonglow's Finest Alchemy 
 -MAGE: 1485 1550 0 The Sorcerer's Delight 
 -MAGE: 1590 1654 0 Incantations & Enchantments 
--MAGE: 659 2141 0 Mystic Treasures 
--MAGE: 602 2180 0 Mages' Menagerie 
+-MAGE: 666 2142 0 Mystic Treasures 
+-MAGE: 605 2181 0 Mages' Menagerie 
 -MAGE: 3628 2539 0 Ocllo Reagents 
 -MAGE: 1843 2711 0 Encyclopedia Magicka 
 -MAGE: 5731 3183 0 Tricks of the Trade 
@@ -211,7 +210,6 @@
 -MAGE: 5296 3978 0 Hut of Magics 
 -MAGESGUILD: 4545 860 0 Encyclopedia Magicka 
 -MARKET: 4481 1085 0 Farmer's Market 
--MARKET: 611 2157 0 Farmer's Market 
 -MARKET: 1392 3824 0 Farmer's Market 
 -MERCHANTSGUILD: 1474 1597 0 Merchants' Guild 
 -MINERSGUILD: 2503 429 0 Miners' Guild 
@@ -236,7 +234,7 @@
 -POINTOFINTEREST: 1541 1685 0 Senator Robin's House and Office 
 -POINTOFINTEREST: 1619 1760 0 The Watch Tower 
 -POINTOFINTEREST: 2667 2087 0 Buccaneer's Bath 
--POINTOFINTEREST: 565 2213 0 Skara Brae Town Hall 
+-POINTOFINTEREST: 560 2212 0 Skara Brae Town Hall 
 -POINTOFINTEREST: 3796 2259 0 Magincia Parliament 
 -POINTOFINTEREST: 3684 2476 0 Ocllo Music Hall 
 -POINTOFINTEREST: 1938 2688 0 Barracks 
@@ -258,7 +256,7 @@
 -PROVISIONER: 2216 1192 0 The Farmer's Market 
 -PROVISIONER: 1469 1668 0 Britain's Premier Provisioners and Fish Shoppe 
 -PROVISIONER: 1602 1712 0 Profuse Provisions 
--PROVISIONER: 578 2227 0 Sundry Supplies 
+-PROVISIONER: 582 2230 0 Sundry Supplies 
 -PROVISIONER: 2735 2254 0 Pirate's Provisioners 
 -PROVISIONER: 3636 2572 0 Last Chance Provisioners 
 -PROVISIONER: 1850 2796 0 Britannia Provisions 
@@ -280,7 +278,7 @@
 -SHIPWRIGHT: 3700 1214 0 Seaborne Ships 
 -SHIPWRIGHT: 1416 1754 0 The Oaken Oar 
 -SHIPWRIGHT: 3669 2258 0 The Furled Sail 
--SHIPWRIGHT: 592 2277 0 Superior Ships 
+-SHIPWRIGHT: 602 2278 0 Superior Ships 
 -SHIPWRIGHT: 3634 2638 0 Anchors Aweigh 
 -SHIPWRIGHT: 2026 2845 0 Sons Of The Sea 
 -SHIPWRIGHT: 5805 3270 0 Pier 39 
@@ -291,7 +289,7 @@
 -STABLE: 1510 1543 0 The Bucking Horse Stables 
 -STABLE: 1385 1658 0 The Stables 
 -STABLE: 1296 1759 0 Sosarian Steeds 
--STABLE: 571 2119 0 Beasts of Burden 
+-STABLE: 574 2121 0 Beasts of Burden 
 -STABLE: 1822 2739 0 Trinsic Stablery 
 -STABLE: 2010 2807 0 First Trinsic Stablery 
 -STABLE: 5671 3287 0 Southside Stables 
@@ -307,7 +305,7 @@
 -TAILOR: 1385 1593 0 Lord British's Tailor 
 -TAILOR: 1547 1659 0 The Right Fit 
 -TAILOR: 1467 1686 0 The Lord's Clothiers 
--TAILOR: 650 2180 0 Shear Pleasure 
+-TAILOR: 650 2182 0 Shear Pleasure 
 -TAILOR: 3705 2250 0 Stitchin' Time 
 -TAILOR: 3668 2588 0 A Stitch In Time 
 -TAILOR: 1981 2838 0 Adventurer's Clothing 
@@ -356,3 +354,4 @@
 -WARRIORSGUILD: 3031 3350 0 Serpent Warriors 
 -WARRIORSGUILD: 3058 3400 0 The Warriors' Guild 
 -WEAPONSGUILD: 1362 3700 0 Brothers In Arms 
+-ARCHERSGUILD: 747 2144 0 Rangers' Guild 
