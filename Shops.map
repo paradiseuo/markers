@@ -7,7 +7,6 @@
 +POINTOFINTEREST: 4569 2304 0 Dock Master 
 +POINTOFINTEREST: 4568 2326 0 Forge 
 +TAVERN: 4543 2302 0 Winds Tavern 
--ARCHERSGUILD: 554 2145 0 Rangers' Guild 
 -ARMOURERSGUILD: 1437 3884 0 Hand of Death 
 -ARMS: 2532 576 0 Warrior's Battle Gear 
 -ARMS: 2836 804 0 Warrior's Companion 
@@ -356,3 +355,4 @@
 -WARRIORSGUILD: 3031 3350 0 Serpent Warriors 
 -WARRIORSGUILD: 3058 3400 0 The Warriors' Guild 
 -WEAPONSGUILD: 1362 3700 0 Brothers In Arms 
+-ARCHERSGUILD: 560 2147 0 Rangers' Guild 
