@@ -3,14 +3,14 @@
 +TERRAIN: 2346 675 0 Avarice Woodland North 
 +TERRAIN: 2521 1058 0 Avarice Woodland South 
 +TERRAIN: 5542 2999 0 Beggar's Gorge 
-+TERRAIN: 2160 834 0 Bloody Plains 
++TERRAIN: 2145 872 0 Bloody Plains 
 +TERRAIN: 2034 1004 0 Bog of Desolation 
 +TERRAIN: 1250 1734 0 Crimson Plains 
 +TERRAIN: 5265 3270 0 Damwin Thicket 
-+TERRAIN: 1928 864 0 Desert of Compassion 
++TERRAIN: 1921 874 0 Desert of Compassion 
 +TERRAIN: 1162 2870 0 Destard Swamps 
 +TERRAIN: 1948 2320 0 Fens of the Dead 
-+TERRAIN: 1556 1052 0 Forest of Samlethe 
++TERRAIN: 1537 1067 0 Forest of Samlethe 
 +TERRAIN: 804 1466 0 Grove of Love 
 +TERRAIN: 1673 2968 0 Hidden Valley 
 +TERRAIN: 5978 3447 0 Hopper's Bog 
@@ -23,6 +23,8 @@
 +TERRAIN: 2736 1092 0 Mongbat Beach 
 +TERRAIN: 3622 2814 0 Ocllo Hills South 
 +TERRAIN: 3427 2586 0 Ocllo Hills West 
++TERRAIN: 2092 623 0 Passion Forest East 
++TERRAIN: 1817 468 0 Passion Forest West 
 +TERRAIN: 1004 1282 0 Rat Valley 
 +TERRAIN: 5706 2534 0 Reb'Gab Haras 
 +TERRAIN: 5724 2923 0 Sak Teb 
@@ -35,7 +37,7 @@
 +TERRAIN: 5543 2618 0 The Oasis 
 +TERRAIN: 1528 3068 0 Trinsic Jungles 
 +TERRAIN: 1848 3332 0 Trinsic Jungles 
-+TERRAIN: 1527 960 0 Valley of Chaos 
++TERRAIN: 1529 941 0 Valley of Chaos 
 +TERRAIN: 132 1469 0 West Beach 
 +TERRAIN: 3097 534 0 Windemere Woods 
 +TERRAIN: 3388 417 0 Windemere Woods East 
