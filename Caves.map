@@ -13,5 +13,5 @@
 +CAVE: 2428 177 0 South Crescent Cave 
 +CAVE: 1651 2890 0 Valley Tunnel 
 +CAVE: 2442 94 0 West Crescent Cave 
-+CAVE: 1361 890 0 Wind Entrance 
++TELEPORTER: 1361 883 0 Wind Entrance 
 +CAVE: 1992 262 0 Wrong Cave 
