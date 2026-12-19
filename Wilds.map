@@ -7,7 +7,6 @@
 +TERRAIN: 2034 1004 0 Bog of Desolation 
 +TERRAIN: 1250 1734 0 Crimson Plains 
 +TERRAIN: 5265 3270 0 Damwin Thicket 
-+TERRAIN: 900 914 0 Deep Forest 
 +TERRAIN: 1928 864 0 Desert of Compassion 
 +TERRAIN: 1162 2870 0 Destard Swamps 
 +TERRAIN: 1948 2320 0 Fens of the Dead 
@@ -42,4 +41,5 @@
 +TERRAIN: 3388 417 0 Windemere Woods East 
 +TERRAIN: 3242 245 0 Windemere Woods North 
 +TERRAIN: 5604 2742 0 Y'nah Teb 
++TERRAIN: 897 842 0 Yew Woods East 
 +TERRAIN: 651 1275 0 Yew Woods South 
