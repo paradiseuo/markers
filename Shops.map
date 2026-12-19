@@ -31,7 +31,7 @@
 -BAKER: 5351 56 0 Mage's Appetite 
 -BAKER: 2434 436 0 Crescent Mountain Rolls 
 -BAKER: 3000 764 0 The Twisted Oven 
--BAKER: 559 995 0 The Jolly Baker 
+-BAKER: 556 991 0 The Jolly Baker 
 -BAKER: 4392 1068 0 Mage's Bread 
 -BAKER: 1450 1617 0 Good Eats 
 -BAKER: 3612 2572 0 Now You're Cookin' 
@@ -42,7 +42,7 @@
 -BANK: 5346 74 0 Wind Bank 
 -BANK: 2504 552 0 Bank of Minoc 
 -BANK: 2880 684 0 The Mint of Vesper 
--BANK: 652 820 0 Abbey Banker 
+-BANK: 659 819 0 Abbey Banker 
 -BANK: 4471 1156 0 First Bank of Moonglow and Tinkers' Guild 
 -BANK: 2228 1199 0 Bank of Cove 
 -BANK: 3764 1317 0 Bank of Nujel'm 
@@ -75,12 +75,12 @@
 -BLACKSMITH: 5225 4000 0 Zoot's Hammer 
 -BLACKSMITHSGUILD: 1348 1778 0 Blacksmiths' Guild 
 -BOWYER: 564 968 0 The Sturdy Bow 
--BOWYER: 624 1147 0 Great Oak Bowyer 
+-BOWYER: 624 1148 0 Great Oak Bowyer 
 -BOWYER: 592 2208 0 Bloody Bowman 
 -BOWYER: 3054 3369 0 Silver Serpent Bows 
 -BUTCHER: 2438 409 0 The Slaughtered Cow 
 -BUTCHER: 2992 780 0 The Butcher's Knife 
--BUTCHER: 529 1008 0 Yew's Finest Cuts 
+-BUTCHER: 536 1012 0 Yew's Finest Cuts 
 -BUTCHER: 4395 1137 0 The Fatted Calf 
 -BUTCHER: 3555 1171 0 Nujel'm Butcher 
 -BUTCHER: 1449 1723 0 The Cleaver 
@@ -92,7 +92,7 @@
 -BUTCHER: 1457 4028 0 Finest Cuts 
 -CARPENTER: 2512 476 0 The Oak Throne 
 -CARPENTER: 2918 798 0 The Hammer and Nail 
--CARPENTER: 570 1015 0 Bloody Thumb Woodworks 
+-CARPENTER: 568 1012 0 Bloody Thumb Woodworks 
 -CARPENTER: 4416 1085 0 The Mage's Seat 
 -CARPENTER: 1430 1597 0 The Saw Horse 
 -CARPENTER: 2627 2100 0 Violente Woodworks 
@@ -104,7 +104,7 @@
 -CUSTOMS: 3717 1228 0 Seaborne Ships 
 -CUSTOMS: 1476 1745 0 Customs 
 -DOCKS: 2526 348 0 Minoc Docks 
--DOCKS: 517 778 0 Yew Docks 
+-DOCKS: 520 777 0 Yew Docks 
 -DOCKS: 3028 827 0 Vesper Docks 
 -DOCKS: 4406 1038 0 Moonglow Docks 
 -DOCKS: 2255 1180 0 Cove Dock 
@@ -141,8 +141,8 @@
 -HEALER: 5263 129 0 Wind Healer 
 -HEALER: 2576 597 0 The Healing Hand 
 -HEALER: 2919 855 0 Healer of Vesper 
--HEALER: 532 958 0 Healer of Yew 
--HEALER: 647 1087 0 Deep Forest Healing 
+-HEALER: 536 968 0 Healer of Yew 
+-HEALER: 646 1086 0 Deep Forest Healing 
 -HEALER: 4392 1089 0 Moonglow Healer 
 -HEALER: 2244 1232 0 The Healing Hand 
 -HEALER: 1472 1607 0 Healer of Britain 
@@ -159,7 +159,7 @@
 -INN: 5310 34 0 Bunkhouse 
 -INN: 5218 175 0 Windy Inn 
 -INN: 2487 473 0 Miner's Rest 
--INN: 610 810 0 Abbey Innkeeper 
+-INN: 611 819 0 Abbey Innkeeper 
 -INN: 2961 880 0 Vesper Youth Hostel 
 -INN: 2783 968 0 The Ironwood Inn 
 -INN: 4484 1064 0 Moonglow Student Hostel 
@@ -218,8 +218,8 @@
 -POINT: 5165 246 0 Entrance 
 -POINTOFINTEREST: 5251 58 0 Park 
 -POINTOFINTEREST: 2429 528 0 Minoc Town Hall 
--POINTOFINTEREST: 553 826 0 Yew Mill 
--POINTOFINTEREST: 618 886 0 Ye Olde Winery 
+-POINTOFINTEREST: 554 818 0 Yew Mill 
+-POINTOFINTEREST: 616 883 0 Ye Olde Winery 
 -POINTOFINTEREST: 2924 980 0 Vesper Museum 
 -POINTOFINTEREST: 2211 1115 0 Watchtower 
 -POINTOFINTEREST: 3690 1284 0 Nujel'm Palace 
@@ -315,7 +315,7 @@
 -TAILOR: 1455 4006 0 Jhelom's Fine Tailoring 
 -TAILOR: 5234 4025 0 Delucia Tailor 
 -TANNER: 2522 526 0 The Stretched Hide 
--TANNER: 517 986 0 The Tanned Hide 
+-TANNER: 516 991 0 The Tanned Hide 
 -TANNER: 2860 999 0 Tanner's Shop 
 -TANNER: 3545 1178 0 Nujel'm Tannery 
 -TANNER: 1431 1612 0 The Best Hides of Britain 
