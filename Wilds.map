@@ -5,6 +5,7 @@
 +TERRAIN: 5542 2999 0 Beggar's Gorge 
 +TERRAIN: 2145 872 0 Bloody Plains 
 +TERRAIN: 2034 1004 0 Bog of Desolation 
++TERRAIN: 1491 1876 0 Britain Beach 
 +TERRAIN: 1250 1734 0 Crimson Plains 
 +TERRAIN: 5265 3270 0 Damwin Thicket 
 +TERRAIN: 1921 874 0 Desert of Compassion 
@@ -23,6 +24,7 @@
 +TERRAIN: 2736 1092 0 Mongbat Beach 
 +TERRAIN: 3622 2814 0 Ocllo Hills South 
 +TERRAIN: 3427 2586 0 Ocllo Hills West 
++TERRAIN: 880 1840 0 Outlaw's Forest 
 +TERRAIN: 2092 623 0 Passion Forest East 
 +TERRAIN: 1817 468 0 Passion Forest West 
 +TERRAIN: 1004 1282 0 Rat Valley 
@@ -33,7 +35,7 @@
 +TERRAIN: 882 2133 0 Skara Woods 
 +TERRAIN: 2863 163 0 Spindle Woods North 
 +TERRAIN: 2743 435 0 Spindle Woods South 
-+TERRAIN: 1372 2294 0 Spiritwood 
++TERRAIN: 1225 2405 0 Spiritwood 
 +TERRAIN: 5543 2618 0 The Oasis 
 +TERRAIN: 1528 3068 0 Trinsic Jungles 
 +TERRAIN: 1848 3332 0 Trinsic Jungles 
