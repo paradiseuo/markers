@@ -1,11 +1,31 @@
 3
-+POINTOFINTEREST: 355 835 0 Britannia Prison 
-+POINTOFINTEREST: 357 887 0 Court of Truth 
-+POINTOFINTEREST: 635 834 0 Empath Abbey 
-+LANDMARK: 5291 1169 0 Jail 
-+LANDMARK: 1323 1624 0 Lord British's Castle 
-+LANDMARK: 4511 1376 0 Moonglow Zoo 
-+LANDMARK: 2059 804 0 Stonegate 
-+LANDMARK: 4708 1116 0 Moonglow Telescope 
-+LANDMARK: 4312 1000 0 The Lycaeum 
-+LANDMARK: 1256 867 0 Training Tower 
++COTTAGE: 1938 2688 0 Barracks 
++COTTAGE: 1962 2691 0 Barracks 
++COTTAGE: 1937 2711 0 Barracks 
++COTTAGE: 1507 1567 0 Britannia Animal Care 
++COTTAGE: 355 835 0 Britannia Prison 
++COTTAGE: 2667 2087 0 Buccaneer's Bath 
++COTTAGE: 357 887 0 Court of Truth 
++COTTAGE: 3715 1383 0 Debtor's Prison 
++COTTAGE: 635 834 0 Empath Abbey 
++COTTAGE: 5291 1169 0 Jail 
++COTTAGE: 1855 2769 0 Jail 
++COTTAGE: 1323 1624 0 Lord British's Castle 
++COTTAGE: 3796 2259 0 Magincia Parliament 
++COTTAGE: 2429 528 0 Minoc Town Hall 
++COTTAGE: 3723 1396 0 Nujel'm Court 
++COTTAGE: 3690 1284 0 Nujel'm Palace 
++COTTAGE: 3684 2476 0 Ocllo Music Hall 
++COTTAGE: 1541 1685 0 Senator Robin's House and Office 
++COTTAGE: 774 2140 0 Shooting Range 
++COTTAGE: 560 2212 0 Skara Brae Town Hall 
++COTTAGE: 1538 1597 0 The Chamber of Virtue 
++COTTAGE: 4312 1000 0 The Lycaeum 
++COTTAGE: 1619 1760 0 The Watch Tower 
++COTTAGE: 1256 867 0 Training Tower 
++COTTAGE: 1895 2719 0 Trinsic Meeting Hall 
++COTTAGE: 2924 980 0 Vesper Museum 
++COTTAGE: 5265 3939 0 Watch Tower and Keep 
++COTTAGE: 2211 1115 0 Watchtower 
++COTTAGE: 616 883 0 Ye Olde Winery 
++COTTAGE: 554 818 0 Yew Mill 
