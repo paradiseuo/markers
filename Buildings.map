@@ -3,14 +3,15 @@
 +COTTAGE: 1962 2691 0 Barracks 
 +COTTAGE: 1937 2711 0 Barracks 
 +COTTAGE: 1507 1567 0 Britannia Animal Care 
-+COTTAGE: 338 817 0 Britannia Prison 
++LANDMARK: 338 817 0 Britannia Prison 
 +COTTAGE: 2667 2087 0 Buccaneer's Bath 
-+COTTAGE: 357 887 0 Court of Truth 
++LANDMARK: 357 887 0 Court of Truth 
 +COTTAGE: 3715 1383 0 Debtor's Prison 
 +COTTAGE: 635 834 0 Empath Abbey 
 +COTTAGE: 5291 1169 0 Jail 
 +COTTAGE: 1855 2769 0 Jail 
 +COTTAGE: 1372 3852 0 Jhelom Warehouses 
++LANDMARK: 1379 3795 0 Jhelom Watchtower 
 +COTTAGE: 1323 1624 0 Lord British's Castle 
 +COTTAGE: 3796 2259 0 Magincia Parliament 
 +COTTAGE: 2429 528 0 Minoc Town Hall 
@@ -19,7 +20,6 @@
 +COTTAGE: 3690 1284 0 Nujel'm Palace 
 +COTTAGE: 3684 2476 0 Ocllo Music Hall 
 +COTTAGE: 1541 1685 0 Senator Robin's House and Office 
-+COTTAGE: 774 2140 0 Shooting Range 
 +COTTAGE: 560 2212 0 Skara Brae Town Hall 
 +COTTAGE: 1476 3984 0 South Jhelom Warehouses 
 +COTTAGE: 1538 1597 0 The Chamber of Virtue 
@@ -29,6 +29,6 @@
 +COTTAGE: 1895 2719 0 Trinsic Meeting Hall 
 +COTTAGE: 2924 980 0 Vesper Museum 
 +COTTAGE: 5265 3939 0 Watch Tower and Keep 
-+COTTAGE: 2211 1115 0 Watchtower 
++LANDMARK: 2211 1115 0 Watchtower 
 +COTTAGE: 616 883 0 Ye Olde Winery 
 +COTTAGE: 554 818 0 Yew Mill 
