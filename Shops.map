@@ -124,7 +124,6 @@
 -FARMERSMARKET: 612 2160 0 Farmer's Market 
 -FARMERSMARKET: 1392 3828 0 Farmer's Market 
 -FISHERMANSGUILD: 2960 815 0 Fishers' Guild 
--FISHERMANSGUILD: 1436 3748 0 Ocean's Treasure 
 -FLETCHER: 2860 810 0 The Ranger's Tool 
 -FLETCHER: 3546 1194 0 Nujel'm Bowry 
 -FLETCHER: 1470 1578 0 Quality Fletching 
@@ -136,6 +135,7 @@
 -GUILD: 1893 2838 0 Guild Hall 
 -GUILD: 2948 3349 0 Guild Hall 
 -GUILD: 1416 3708 0 Guild Hall 
+-GUILD: 1436 3748 0 Ocean's Treasure 
 -HEALER: 5263 129 0 Wind Healer 
 -HEALER: 2576 597 0 The Healing Hand 
 -HEALER: 2919 855 0 Healer of Vesper 
