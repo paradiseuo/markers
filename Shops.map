@@ -4,7 +4,7 @@
 +DOCKS: 4569 2304 0 Dock Master 
 +FISHERMANSGUILD: 4552 2299 0 Fishmonger 
 +TAVERN: 4543 2302 0 Winds Tavern 
--ARMOURERSGUILD: 1437 3884 0 Hand of Death 
+-ARMOURERSGUILD: 1436 3880 0 Hand of Death 
 -ARMS: 2532 576 0 Warrior's Battle Gear 
 -ARMS: 2836 804 0 Warrior's Companion 
 -ARMS: 2867 853 0 The Ironworks 
@@ -23,8 +23,8 @@
 -ARMS: 3018 3433 0 Serpent's Arms 
 -ARMS: 1440 3720 0 Second Skin 
 -ARMS: 1360 3759 0 Deadly Intentions 
--ARMS: 1456 3850 0 Jhelom Armory 
--ARMS: 1475 3865 0 Call to Arms 
+-ARMS: 1456 3855 0 Jhelom Armory 
+-ARMS: 1480 3856 0 Call to Arms 
 -BAKER: 5351 56 0 Mage's Appetite 
 -BAKER: 2434 436 0 Crescent Mountain Rolls 
 -BAKER: 3000 764 0 The Twisted Oven 
@@ -68,7 +68,7 @@
 -BLACKSMITH: 1937 2771 0 Honorable Arms 
 -BLACKSMITH: 3007 3408 0 Blacksmith 
 -BLACKSMITH: 1395 3708 0 First Defense 
--BLACKSMITH: 1419 3859 0 Warrior's Bounty 
+-BLACKSMITH: 1420 3852 0 Warrior's Bounty 
 -BLACKSMITH: 5225 4000 0 Zoot's Hammer 
 -BLACKSMITHSGUILD: 1348 1778 0 Blacksmiths' Guild 
 -BOWYER: 568 968 0 The Sturdy Bow 
@@ -86,7 +86,7 @@
 -BUTCHER: 1991 2887 0 The Trinsic Cut 
 -BUTCHER: 5700 3279 0 The Southside Butchery 
 -BUTCHER: 2912 3485 0 Serpent Hold Meats 
--BUTCHER: 1457 4028 0 Finest Cuts 
+-BUTCHER: 1456 4028 0 Finest Cuts 
 -CARPENTER: 2512 476 0 The Oak Throne 
 -CARPENTER: 2918 798 0 The Hammer and Nail 
 -CARPENTER: 568 1012 0 Bloody Thumb Woodworks 
@@ -117,8 +117,8 @@
 -DOCKS: 3001 3466 0 South Dock 
 -DOCKS: 1127 3684 0 North Jhelom Docks 
 -DOCKS: 1504 3694 0 Jhelom East Docks 
--DOCKS: 1372 3908 0 Jhelom West Docks 
--DOCKS: 1512 3989 0 South Jhelom Docks 
+-DOCKS: 1373 3913 0 Jhelom West Docks 
+-DOCKS: 1519 3989 0 South Jhelom Docks 
 -EXIT: 5191 152 0 To the Surface 
 -FARMERSMARKET: 3024 764 0 Farmer's Market 
 -FARMERSMARKET: 612 2160 0 Farmer's Market 
@@ -181,7 +181,7 @@
 -JEWELER: 1451 1679 0 Premier Gems 
 -JEWELER: 1895 2809 0 The Pearl of Trinsic 
 -JEWELER: 5662 3150 0 Strange Rocks 
--JEWELER: 1447 3981 0 The Pearl of Jhelom 
+-JEWELER: 1445 3981 0 The Pearl of Jhelom 
 -LIBRARY: 5238 144 0 The Learned Mage 
 -LIBRARY: 5243 179 0 Seat of Knowledge 
 -LIBRARY: 1409 1590 0 Britain Public Library 
@@ -202,11 +202,11 @@
 -MAGE: 1843 2711 0 Encyclopedia Magicka 
 -MAGE: 5731 3183 0 Tricks of the Trade 
 -MAGE: 3002 3350 0 Serpent's Spells 
--MAGE: 1424 3975 0 Jhelom Mage 
 -MAGE: 5296 3978 0 Hut of Magics 
+-MAGE: 1426 3982 0 Jhelom Mage 
 -MAGESGUILD: 4545 860 0 Encyclopedia Magicka 
 -MARKET: 4481 1085 0 Farmer's Market 
--MARKET: 1392 3824 0 Farmer's Market 
+-MARKET: 1392 3828 0 Farmer's Market 
 -MERCHANTSGUILD: 1474 1597 0 Merchants' Guild 
 -MINERSGUILD: 2503 429 0 Miners' Guild 
 -MINERSGUILD: 1417 1578 0 Miners' Guild 
@@ -279,7 +279,7 @@
 -TAILOR: 5754 3273 0 Papua Tailor 
 -TAILOR: 2881 3503 0 Silver Serpent Tailors 
 -TAILOR: 1356 3780 0 Adventurer's Needle 
--TAILOR: 1455 4006 0 Jhelom's Fine Tailoring 
+-TAILOR: 1454 4005 0 Jhelom's Fine Tailoring 
 -TAILOR: 5234 4025 0 Delucia Tailor 
 -TANNER: 2522 526 0 The Stretched Hide 
 -TANNER: 516 991 0 The Tanned Hide 
@@ -307,7 +307,7 @@
 -TAVERN: 1452 3775 0 The Horse's Head 
 -THEATER: 3739 1231 0 Nujel'm Theater 
 -THEATER: 1449 1590 0 The King's Men Theater 
--THEATER: 1424 4016 0 Performing Arts Center 
+-THEATER: 1424 4012 0 Performing Arts Center 
 -THIEVESGUILD: 2659 2194 0 Pirate's Den 
 -TINKER: 2462 454 0 Gears and Gadgets 
 -TINKER: 2898 790 0 The Gadget's Corner 
