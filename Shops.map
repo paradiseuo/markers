@@ -122,6 +122,7 @@
 -EXIT: 5191 152 0 To the Surface 
 -FARMERSMARKET: 3024 764 0 Farmer's Market 
 -FARMERSMARKET: 612 2160 0 Farmer's Market 
+-FARMERSMARKET: 1392 3828 0 Farmer's Market 
 -FISHERMANSGUILD: 2960 815 0 Fishers' Guild 
 -FISHERMANSGUILD: 1436 3748 0 Ocean's Treasure 
 -FLETCHER: 2860 810 0 The Ranger's Tool 
@@ -206,7 +207,6 @@
 -MAGE: 1426 3982 0 Jhelom Mage 
 -MAGESGUILD: 4545 860 0 Encyclopedia Magicka 
 -MARKET: 4481 1085 0 Farmer's Market 
--MARKET: 1392 3828 0 Farmer's Market 
 -MERCHANTSGUILD: 1474 1597 0 Merchants' Guild 
 -MINERSGUILD: 2503 429 0 Miners' Guild 
 -MINERSGUILD: 1417 1578 0 Miners' Guild 
