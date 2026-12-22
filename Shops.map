@@ -21,8 +21,8 @@
 -ARMS: 1895 2653 0 Shining Path Armory 
 -ARMS: 5805 3300 0 The Revenge Shoppe 
 -ARMS: 3018 3433 0 Serpent's Arms 
--ARMS: 1441 3719 0 Second Skin 
--ARMS: 1359 3763 0 Deadly Intentions 
+-ARMS: 1440 3720 0 Second Skin 
+-ARMS: 1360 3759 0 Deadly Intentions 
 -ARMS: 1456 3850 0 Jhelom Armory 
 -ARMS: 1475 3865 0 Call to Arms 
 -BAKER: 5351 56 0 Mage's Appetite 
@@ -35,7 +35,7 @@
 -BAKER: 1880 2802 0 Baked Delights 
 -BAKER: 5746 3200 0 Nature's Best Baked Goods 
 -BAKER: 2975 3358 0 Plenty O' Dough 
--BAKER: 1364 3732 0 Baker's Dozen 
+-BAKER: 1361 3734 0 Baker's Dozen 
 -BANK: 5346 74 0 Wind Bank 
 -BANK: 2504 552 0 Bank of Minoc 
 -BANK: 2880 684 0 The Mint of Vesper 
@@ -67,7 +67,7 @@
 -BLACKSMITH: 3705 2246 0 Magincia Blacksmith 
 -BLACKSMITH: 1937 2771 0 Honorable Arms 
 -BLACKSMITH: 3007 3408 0 Blacksmith 
--BLACKSMITH: 1395 3705 0 First Defense 
+-BLACKSMITH: 1395 3708 0 First Defense 
 -BLACKSMITH: 1419 3859 0 Warrior's Bounty 
 -BLACKSMITH: 5225 4000 0 Zoot's Hammer 
 -BLACKSMITHSGUILD: 1348 1778 0 Blacksmiths' Guild 
@@ -115,15 +115,15 @@
 -DOCKS: 5839 3256 0 Papua dock 
 -DOCKS: 2940 3410 0 North Docks 
 -DOCKS: 3001 3466 0 South Dock 
--DOCKS: 1125 3687 0 Jhelom Docks 
--DOCKS: 1504 3693 0 Jhelom Docks 
+-DOCKS: 1127 3684 0 Jhelom Docks 
+-DOCKS: 1504 3694 0 Jhelom Docks 
 -DOCKS: 1372 3908 0 Jhelom Docks 
 -DOCKS: 1512 3989 0 Jhelom Docks 
 -EXIT: 5191 152 0 To the Surface 
 -FARMERSMARKET: 3024 764 0 Farmer's Market 
 -FARMERSMARKET: 612 2160 0 Farmer's Market 
 -FISHERMANSGUILD: 2960 815 0 Fishers' Guild 
--FISHERMANSGUILD: 1437 3750 0 Ocean's Treasure 
+-FISHERMANSGUILD: 1436 3748 0 Ocean's Treasure 
 -FLETCHER: 2860 810 0 The Ranger's Tool 
 -FLETCHER: 3546 1194 0 Nujel'm Bowry 
 -FLETCHER: 1470 1578 0 Quality Fletching 
@@ -134,7 +134,7 @@
 -GUILD: 1628 1664 0 Guild Hall 
 -GUILD: 1893 2838 0 Guild Hall 
 -GUILD: 2948 3349 0 Guild Hall 
--GUILD: 1418 3703 0 Guild Hall 
+-GUILD: 1416 3708 0 Guild Hall 
 -HEALER: 5263 129 0 Wind Healer 
 -HEALER: 2576 597 0 The Healing Hand 
 -HEALER: 2919 855 0 Healer of Vesper 
@@ -149,7 +149,7 @@
 -HEALER: 1911 2805 0 Trinsic Healer 
 -HEALER: 5737 3222 0 The Healing Hand 
 -HEALER: 2997 3428 0 Serpent's Hold Healer 
--HEALER: 1416 3779 0 Jhelom Healer 
+-HEALER: 1416 3776 0 Jhelom Healer 
 -HEALER: 5191 3989 0 A Healer 
 -ILLUSIONISTSGUILD: 4626 1207 0 Masters of Illusion 
 -INN: 5165 30 0 Seeker's Inn 
@@ -172,7 +172,7 @@
 -INN: 2033 2801 0 The Rusty Anchor 
 -INN: 5775 3161 0 The Just Inn 
 -INN: 2967 3408 0 The Broken Arrow Inn 
--INN: 1360 3815 0 The Morning Star Inn 
+-INN: 1360 3816 0 The Morning Star Inn 
 -INN: 5197 4060 0 The Barely Inn 
 -JEWELER: 2455 487 0 The Gem Factory 
 -JEWELER: 2877 722 0 The Shimmering Jewel 
@@ -188,7 +188,7 @@
 -LIBRARY: 1494 1715 0 The First Library of Britain 
 -LIBRARY: 3615 2473 0 Ocllo Public Library 
 -LIBRARY: 2003 2726 0 Paladin's Library 
--LIBRARY: 1387 3771 0 Jhelom Library 
+-LIBRARY: 1384 3776 0 Jhelom Library 
 -MAGE: 5148 60 0 Wind Alchemy 
 -MAGE: 5301 88 0 The Alchemist of Wind 
 -MAGE: 2892 652 0 The Bubbling Brew 
@@ -230,7 +230,7 @@
 -PROVISIONER: 1852 2831 0 Red's Curious Goods 
 -PROVISIONER: 5737 3262 0 Adventure Outfitters 
 -PROVISIONER: 3008 3389 0 Supplies 
--PROVISIONER: 1444 3794 0 Needful Things 
+-PROVISIONER: 1443 3797 0 Needful Things 
 -PROVISIONER: 5219 4012 0 The Supply Depot 
 -REAGENTS: 5215 117 0 Magical Supplies 
 -REAGENTS: 2994 837 0 The Magician's Friend 
@@ -249,7 +249,7 @@
 -SHIPWRIGHT: 3634 2638 0 Anchors Aweigh 
 -SHIPWRIGHT: 2026 2845 0 Sons Of The Sea 
 -SHIPWRIGHT: 5805 3270 0 Pier 39 
--SHIPWRIGHT: 1452 3747 0 Sailor's Keeper 
+-SHIPWRIGHT: 1453 3741 0 Sailor's Keeper 
 -SORCERERSGUILD: 4684 1412 0 Guild Hall 
 -STABLE: 2527 375 0 Stables 
 -STABLE: 2874 662 0 Vesper Stallions 
@@ -278,7 +278,7 @@
 -TAILOR: 1981 2838 0 Adventurer's Clothing 
 -TAILOR: 5754 3273 0 Papua Tailor 
 -TAILOR: 2881 3503 0 Silver Serpent Tailors 
--TAILOR: 1359 3781 0 Adventurer's Needle 
+-TAILOR: 1356 3780 0 Adventurer's Needle 
 -TAILOR: 1455 4006 0 Jhelom's Fine Tailoring 
 -TAILOR: 5234 4025 0 Delucia Tailor 
 -TANNER: 2522 526 0 The Stretched Hide 
@@ -304,7 +304,7 @@
 -TAVERN: 1935 2796 0 The Keg and Anchor 
 -TAVERN: 2972 3425 0 The Dog and Lion Pub 
 -TAVERN: 3012 3457 0 Fisherman's Brew 
--TAVERN: 1452 3770 0 The Horse's Head 
+-TAVERN: 1452 3775 0 The Horse's Head 
 -THEATER: 3739 1231 0 Nujel'm Theater 
 -THEATER: 1449 1590 0 The King's Men Theater 
 -THEATER: 1424 4016 0 Performing Arts Center 
@@ -313,7 +313,7 @@
 -TINKER: 2898 790 0 The Gadget's Corner 
 -TINKER: 5726 3243 0 Tinker's Paradise 
 -TINKER: 2940 3500 0 Tinker of the Isle 
--TINKER: 1404 3805 0 Gadgets and Things 
+-TINKER: 1400 3808 0 Gadgets and Things 
 -TINKERSGUILD: 1422 1654 0 Tinkers' Guild 
 -TINKERSGUILD: 1848 2680 0 Tinkers' Guild 
 -WARRIORSGUILD: 1341 1733 0 The Warriors' Guild 
@@ -321,5 +321,5 @@
 -WARRIORSGUILD: 2019 2748 0 Trinsic Training Hall 
 -WARRIORSGUILD: 3031 3350 0 Serpent Warriors 
 -WARRIORSGUILD: 3058 3400 0 The Warriors' Guild 
--WEAPONSGUILD: 1362 3700 0 Brothers In Arms 
+-WEAPONSGUILD: 1364 3705 0 Brothers In Arms 
 -ARCHERSGUILD: 747 2144 0 Rangers' Guild 
