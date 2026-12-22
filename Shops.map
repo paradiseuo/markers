@@ -46,7 +46,7 @@
 -BANK: 1425 1690 0 The First Bank of Britain 
 -BANK: 591 2145 0 Bank of Skara Brae 
 -BANK: 2731 2192 0 A Place Fer Yer Stuff 
--BANK: 3785 2242 0 Bank of Magincia 
+-BANK: 3791 2255 0 Bank of Magincia 
 -BANK: 3693 2509 0 Bank of Ocllo 
 -BANK: 1897 2684 0 Trinsic Royal Bank 
 -BANK: 1813 2825 0 Bank of Britannia: Trinsic Branch 
@@ -63,7 +63,7 @@
 -BLACKSMITH: 1418 1547 0 The Hammer and Anvil 
 -BLACKSMITH: 2637 2075 0 Cutlass Smithing 
 -BLACKSMITH: 629 2195 0 On Guard Armoury 
--BLACKSMITH: 3705 2246 0 Magincia Blacksmith 
+-BLACKSMITH: 3707 2248 0 The Sandy Smith 
 -BLACKSMITH: 1937 2771 0 Honorable Arms 
 -BLACKSMITH: 3007 3408 0 Blacksmith 
 -BLACKSMITH: 1395 3708 0 First Defense 
@@ -108,7 +108,7 @@
 -DOCKS: 1470 1765 0 Britain Docks 
 -DOCKS: 2752 2155 0 Buccaneer's Den Docks 
 -DOCKS: 660 2235 0 Skara Brae Docks 
--DOCKS: 3674 2293 0 Magincia Docks 
+-DOCKS: 3678 2296 0 Magincia Docks 
 -DOCKS: 3645 2660 0 Ocllo Docks 
 -DOCKS: 2072 2856 0 Trinsic Docks 
 -DOCKS: 5839 3256 0 Papua dock 
@@ -167,6 +167,7 @@
 -INN: 1493 1619 0 Sweet Dreams 
 -INN: 2715 2098 0 The Peg Leg Inn 
 -INN: 608 2247 0 The Falconer's Inn 
+-INN: 3694 2249 0 Magincia Inn 
 -INN: 3672 2616 0 The Bountiful Harvest 
 -INN: 1844 2735 0 The Traveler's Inn 
 -INN: 2033 2801 0 The Rusty Anchor 
@@ -243,7 +244,7 @@
 -SHIPWRIGHT: 634 1038 0 Great Oak Vessels 
 -SHIPWRIGHT: 3700 1214 0 Seaborne Ships 
 -SHIPWRIGHT: 1416 1754 0 The Oaken Oar 
--SHIPWRIGHT: 3669 2258 0 The Furled Sail 
+-SHIPWRIGHT: 3670 2259 0 The Furled Sail 
 -SHIPWRIGHT: 602 2278 0 Superior Ships 
 -SHIPWRIGHT: 3634 2638 0 Anchors Aweigh 
 -SHIPWRIGHT: 2026 2845 0 Sons Of The Sea 
@@ -272,7 +273,6 @@
 -TAILOR: 1547 1659 0 The Right Fit 
 -TAILOR: 1467 1686 0 The Lord's Clothiers 
 -TAILOR: 650 2182 0 Shear Pleasure 
--TAILOR: 3705 2250 0 Stitchin' Time 
 -TAILOR: 3668 2588 0 A Stitch In Time 
 -TAILOR: 1981 2838 0 Adventurer's Clothing 
 -TAILOR: 5754 3273 0 Papua Tailor 
@@ -298,7 +298,7 @@
 -TAVERN: 1547 1768 0 The Unicorn's Horn 
 -TAVERN: 560 2179 0 The Shattered Skull 
 -TAVERN: 2680 2238 0 The Pirate's Plunder 
--TAVERN: 3693 2252 0 Magincia Tavern 
+-TAVERN: 3694 2259 0 Magincia Tavern 
 -TAVERN: 3670 2649 0 The Albatross 
 -TAVERN: 1935 2796 0 The Keg and Anchor 
 -TAVERN: 2972 3425 0 The Dog and Lion Pub 
