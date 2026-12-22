@@ -114,10 +114,10 @@
 -DOCKS: 5839 3256 0 Papua dock 
 -DOCKS: 2940 3410 0 North Docks 
 -DOCKS: 3001 3466 0 South Dock 
--DOCKS: 1127 3684 0 North Jhelom Docks 
--DOCKS: 1504 3694 0 Jhelom East Docks 
--DOCKS: 1373 3913 0 Jhelom West Docks 
--DOCKS: 1519 3989 0 South Jhelom Docks 
+-DOCKS: 1127 3688 0 North Jhelom Docks 
+-DOCKS: 1495 3694 0 Jhelom East Docks 
+-DOCKS: 1372 3900 0 Jhelom West Docks 
+-DOCKS: 1513 3989 0 South Jhelom Docks 
 -EXIT: 5191 152 0 To the Surface 
 -FARMERSMARKET: 3024 764 0 Farmer's Market 
 -FARMERSMARKET: 612 2160 0 Farmer's Market 
