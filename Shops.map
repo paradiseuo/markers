@@ -194,6 +194,7 @@
 -MAGE: 5301 88 0 The Alchemist of Wind 
 -MAGE: 2892 652 0 The Bubbling Brew 
 -MAGE: 2919 671 0 The Magical Light 
+-MAGE: 4546 860 0 Encyclopedia Magicka 
 -MAGE: 4448 1090 0 Moonglow's Finest Alchemy 
 -MAGE: 1485 1550 0 The Sorcerer's Delight 
 -MAGE: 1590 1654 0 Incantations & Enchantments 
@@ -205,7 +206,6 @@
 -MAGE: 3002 3350 0 Serpent's Spells 
 -MAGE: 5296 3978 0 Hut of Magics 
 -MAGE: 1426 3982 0 Jhelom Mage 
--MAGESGUILD: 4545 860 0 Encyclopedia Magicka 
 -MARKET: 4481 1085 0 Farmer's Market 
 -MERCHANTSGUILD: 1474 1597 0 Merchants' Guild 
 -MINERSGUILD: 2503 429 0 Miners' Guild 
