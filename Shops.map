@@ -120,6 +120,7 @@
 -DOCKS: 1513 3989 0 South Jhelom Docks 
 -EXIT: 5191 152 0 To the Surface 
 -FARMERSMARKET: 3024 764 0 Farmer's Market 
+-FARMERSMARKET: 4480 1084 0 Farmer's Market 
 -FARMERSMARKET: 612 2160 0 Farmer's Market 
 -FARMERSMARKET: 1392 3828 0 Farmer's Market 
 -FISHERMANSGUILD: 2960 815 0 Fishers' Guild 
@@ -206,7 +207,6 @@
 -MAGE: 3002 3350 0 Serpent's Spells 
 -MAGE: 5296 3978 0 Hut of Magics 
 -MAGE: 1426 3982 0 Jhelom Mage 
--MARKET: 4481 1085 0 Farmer's Market 
 -MERCHANTSGUILD: 1474 1597 0 Merchants' Guild 
 -MINERSGUILD: 2503 429 0 Miners' Guild 
 -MINERSGUILD: 1417 1578 0 Miners' Guild 
