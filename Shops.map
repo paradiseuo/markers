@@ -196,6 +196,7 @@
 -MAGE: 4546 860 0 Encyclopedia Magicka 
 -MAGE: 4448 1090 0 Moonglow's Finest Alchemy 
 -MAGE: 4625 1205 0 Rooftop Brews 
+-MAGE: 4684 1412 0 Southeast Spells 
 -MAGE: 1485 1550 0 The Sorcerer's Delight 
 -MAGE: 1590 1654 0 Incantations & Enchantments 
 -MAGE: 666 2142 0 Mystic Treasures 
@@ -249,7 +250,6 @@
 -SHIPWRIGHT: 2026 2845 0 Sons Of The Sea 
 -SHIPWRIGHT: 5805 3270 0 Pier 39 
 -SHIPWRIGHT: 1453 3741 0 Sailor's Keeper 
--SORCERERSGUILD: 4684 1412 0 Guild Hall 
 -STABLE: 2527 375 0 Stables 
 -STABLE: 2874 662 0 Vesper Stallions 
 -STABLE: 1510 1543 0 The Bucking Horse Stables 
