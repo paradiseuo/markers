@@ -151,7 +151,6 @@
 -HEALER: 2997 3428 0 Serpent's Hold Healer 
 -HEALER: 1416 3776 0 Jhelom Healer 
 -HEALER: 5191 3989 0 A Healer 
--ILLUSIONISTSGUILD: 4626 1207 0 Masters of Illusion 
 -INN: 5165 30 0 Seeker's Inn 
 -INN: 5310 34 0 Bunkhouse 
 -INN: 5218 175 0 Windy Inn 
@@ -196,6 +195,7 @@
 -MAGE: 2919 671 0 The Magical Light 
 -MAGE: 4546 860 0 Encyclopedia Magicka 
 -MAGE: 4448 1090 0 Moonglow's Finest Alchemy 
+-MAGE: 4625 1205 0 Rooftop Brews 
 -MAGE: 1485 1550 0 The Sorcerer's Delight 
 -MAGE: 1590 1654 0 Incantations & Enchantments 
 -MAGE: 666 2142 0 Mystic Treasures 
