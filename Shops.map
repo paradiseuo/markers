@@ -41,7 +41,7 @@
 -BANK: 659 819 0 Abbey Banker 
 -BANK: 4471 1161 0 First Bank of Moonglow 
 -BANK: 2228 1199 0 Bank of Cove 
--BANK: 3764 1317 0 Bank of Nujel'm 
+-BANK: 3764 1319 0 Bank of Nujel'm 
 -BANK: 1655 1606 0 East Britain Bank 
 -BANK: 1425 1690 0 The First Bank of Britain 
 -BANK: 591 2145 0 Bank of Skara Brae 
@@ -55,11 +55,10 @@
 -BANK: 1317 3773 0 Jhelom Bank and Jeweler 
 -BANK: 5275 3977 0 Ye Olde Eleventh Bank 
 -BARD: 1455 1557 0 Lord British's Conservatory of Music 
--BARDICGUILD: 3740 1197 0 Bards' Guild 
 -BEEKEEPER: 2957 706 0 The Busy Bees 
 -BLACKSMITH: 2471 563 0 The Forgery 
--BLACKSMITH: 3546 1185 0 Nujel'm Blacksmith 
--BLACKSMITH: 3554 1202 0 Public Smithing 
+-BLACKSMITH: 3547 1187 0 Nujel'm Blacksmith 
+-BLACKSMITH: 3555 1203 0 Public Smithing 
 -BLACKSMITH: 1418 1547 0 The Hammer and Anvil 
 -BLACKSMITH: 2637 2075 0 Cutlass Smithing 
 -BLACKSMITH: 629 2195 0 On Guard Armoury 
@@ -97,7 +96,6 @@
 -CARPENTER: 1434 3822 0 From Tree to Yew 
 -CAVALRYGUILD: 1578 1558 0 Guild Hall 
 -CUSTOMS: 2943 935 0 Vesper Customs 
--CUSTOMS: 3717 1228 0 Seaborne Ships 
 -CUSTOMS: 1476 1745 0 Customs 
 -DOCKS: 2526 348 0 Minoc Docks 
 -DOCKS: 520 777 0 Yew Docks 
@@ -125,10 +123,9 @@
 -FARMERSMARKET: 1392 3828 0 Farmer's Market 
 -FISHERMANSGUILD: 2960 815 0 Fishers' Guild 
 -FLETCHER: 2860 810 0 The Ranger's Tool 
--FLETCHER: 3546 1194 0 Nujel'm Bowry 
+-FLETCHER: 3547 1195 0 Nujel'm Bowry 
 -FLETCHER: 1470 1578 0 Quality Fletching 
 -GUILD: 616 980 0 Woodcutters' Guild 
--GUILD: 3769 1190 0 Guild Hall 
 -GUILD: 1498 1518 0 Guild Hall 
 -GUILD: 1628 1664 0 Guild Hall 
 -GUILD: 1893 2838 0 Guild Hall 
@@ -160,7 +157,7 @@
 -INN: 2783 968 0 The Ironwood Inn 
 -INN: 4484 1064 0 Moonglow Student Hostel 
 -INN: 4396 1163 0 The Scholar's Inn 
--INN: 3732 1306 0 Restful Slumber 
+-INN: 3734 1315 0 Restful Slumber 
 -INN: 1458 1525 0 The North Side Inn 
 -INN: 1585 1591 0 The Wayfarer's Inn 
 -INN: 1493 1619 0 Sweet Dreams 
@@ -176,7 +173,7 @@
 -INN: 5197 4060 0 The Barely Inn 
 -JEWELER: 2455 487 0 The Gem Factory 
 -JEWELER: 2877 722 0 The Shimmering Jewel 
--JEWELER: 3778 1172 0 Jewel of the Isle 
+-JEWELER: 3776 1168 0 Jewel of the Isle 
 -JEWELER: 1655 1642 0 A Girl's Best Friend 
 -JEWELER: 1451 1679 0 Premier Gems 
 -JEWELER: 1895 2809 0 The Pearl of Trinsic 
@@ -241,7 +238,7 @@
 -ROGUESGUILD: 1442 1662 0 Guild Hall 
 -SHIPWRIGHT: 2998 813 0 The Majestic Boat 
 -SHIPWRIGHT: 634 1038 0 Great Oak Vessels 
--SHIPWRIGHT: 3700 1214 0 Seaborne Ships 
+-SHIPWRIGHT: 3700 1215 0 Seaborne Ships 
 -SHIPWRIGHT: 1416 1754 0 The Oaken Oar 
 -SHIPWRIGHT: 3670 2259 0 The Furled Sail 
 -SHIPWRIGHT: 602 2278 0 Superior Ships 
@@ -266,7 +263,7 @@
 -TAILOR: 2960 623 0 The Spinning Wheel 
 -TAILOR: 2844 884 0 The Spinning Wheel 
 -TAILOR: 4456 1064 0 Scholar's Cut 
--TAILOR: 3774 1265 0 Tailor of the Isle 
+-TAILOR: 3768 1264 0 Tailor of the Isle 
 -TAILOR: 1385 1593 0 Lord British's Tailor 
 -TAILOR: 1547 1659 0 The Right Fit 
 -TAILOR: 1467 1686 0 The Lord's Clothiers 
@@ -281,15 +278,15 @@
 -TANNER: 2522 526 0 The Stretched Hide 
 -TANNER: 516 991 0 The Tanned Hide 
 -TANNER: 2860 999 0 Tanner's Shop 
--TANNER: 3545 1178 0 Nujel'm Tannery 
+-TANNER: 3547 1179 0 Nujel'm Tannery 
 -TANNER: 1431 1612 0 The Best Hides of Britain 
 -TANNER: 2707 2178 0 Buccaneer's Den Leatherworks 
 -TANNER: 3604 2610 0 Better Leather Tannery 
 -TANNER: 1991 2867 0 Trinsic Fine Skins 
 -TAVERN: 2476 400 0 The Barnacle 
 -TAVERN: 2900 909 0 The Marsh Hall 
--TAVERN: 3770 1228 0 Mystical Spirits 
--TAVERN: 3736 1255 0 The Silver Bow 
+-TAVERN: 3769 1227 0 Mystical Spirits 
+-TAVERN: 3739 1259 0 The Silver Bow 
 -TAVERN: 1620 1586 0 The Salty Dog 
 -TAVERN: 1498 1691 0 The Blue Boar 
 -TAVERN: 1427 1716 0 The Cat's Lair 
@@ -302,7 +299,7 @@
 -TAVERN: 2972 3425 0 The Dog and Lion Pub 
 -TAVERN: 3012 3457 0 Fisherman's Brew 
 -TAVERN: 1452 3775 0 The Horse's Head 
--THEATER: 3739 1231 0 Nujel'm Theater 
+-THEATER: 3739 1227 0 Nujel'm Theater 
 -THEATER: 1449 1590 0 The King's Men Theater 
 -THIEVESGUILD: 2659 2194 0 Pirate's Den 
 -TINKER: 2462 454 0 Gears and Gadgets 
