@@ -22,7 +22,7 @@
 +SWAMP: 5978 3447 0 Hopper's Bog 
 +SNOW: 5954 2363 0 Kos Heb East 
 +SNOW: 5382 2343 0 Kos Heb West 
-+TERRAIN: 4480 3732 0 Lava Pool 
++SCENIC: 4480 3732 0 Lava Pool 
 +DESERT: 5460 2660 0 Lost Lands Desert 
 +FOREST: 3073 178 0 Lost Woods North 
 +FOREST: 2895 413 0 Lost Woods South 
@@ -36,7 +36,7 @@
 +FOREST: 2092 623 0 Passion Forest East 
 +FOREST: 1817 468 0 Passion Forest West 
 +TERRAIN: 1004 1282 0 Rat Valley 
-+TERRAIN: 5706 2534 0 Reb'Gab Haras 
++DESERT: 5706 2534 0 Reb'Gab Haras 
 +TERRAIN: 5724 2923 0 Sak Teb 
 +TERRAIN: 1770 1143 0 Serpent's Pass 
 +TERRAIN: 5470 3515 0 Serpents Cousins 
