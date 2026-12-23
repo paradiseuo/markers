@@ -2,32 +2,32 @@
 +FOREST: 2760 664 0 Avarice Woodland East 
 +FOREST: 2346 675 0 Avarice Woodland North 
 +FOREST: 2521 1058 0 Avarice Woodland South 
-+TERRAIN: 2382 3390 0 Bald Beach 
++PALM: 2382 3390 0 Bald Beach 
 +TERRAIN: 5542 2999 0 Beggar's Gorge 
-+TERRAIN: 2145 872 0 Bloody Plains 
-+TERRAIN: 2034 1004 0 Bog of Desolation 
-+TERRAIN: 1491 1876 0 Britain Beach 
++PLAINS: 2145 872 0 Bloody Plains 
++SWAMP: 2034 1004 0 Bog of Desolation 
++PALM: 1491 1876 0 Britain Beach 
 +FOREST: 1826 1370 0 Britain Forest East 
 +FOREST: 1353 1355 0 Britain Forest North 
 +FOREST: 1467 1986 0 Britain Forest South 
-+TERRAIN: 1250 1734 0 Crimson Plains 
++PLAINS: 1250 1734 0 Crimson Plains 
 +FOREST: 5265 3270 0 Damwin Thicket 
-+TERRAIN: 1921 874 0 Desert of Compassion 
-+TERRAIN: 1162 2870 0 Destard Swamps 
-+TERRAIN: 1948 2320 0 Fens of the Dead 
++DESERT: 1921 874 0 Desert of Compassion 
++SWAMP: 1162 2870 0 Destard Swamps 
++SWAMP: 1948 2320 0 Fens of the Dead 
 +FOREST: 1537 1067 0 Forest of Samlethe 
 +FOREST: 804 1466 0 Grove of Love 
 +TERRAIN: 1673 2968 0 Hidden Valley 
-+TERRAIN: 5978 3447 0 Hopper's Bog 
-+TERRAIN: 5954 2363 0 Kos Heb East 
-+TERRAIN: 5382 2343 0 Kos Heb West 
++SWAMP: 5978 3447 0 Hopper's Bog 
++SNOW: 5954 2363 0 Kos Heb East 
++SNOW: 5382 2343 0 Kos Heb West 
 +TERRAIN: 4480 3732 0 Lava Pool 
-+TERRAIN: 5460 2660 0 Lost Lands Desert 
++DESERT: 5460 2660 0 Lost Lands Desert 
 +FOREST: 3073 178 0 Lost Woods North 
 +FOREST: 2895 413 0 Lost Woods South 
-+TERRAIN: 3713 2036 0 Magincia Beach 
++PALM: 3713 2036 0 Magincia Beach 
 +FOREST: 3615 2139 0 Magincia Forest 
-+TERRAIN: 2736 1092 0 Mongbat Beach 
++PALM: 2736 1092 0 Mongbat Beach 
 +FOREST: 1577 3078 0 North Trinsic Jungles 
 +TERRAIN: 3622 2814 0 Ocllo Hills South 
 +TERRAIN: 3427 2586 0 Ocllo Hills West 
@@ -44,13 +44,13 @@
 +FOREST: 2863 163 0 Spindle Woods North 
 +FOREST: 2743 435 0 Spindle Woods South 
 +FOREST: 1225 2405 0 Spiritwood 
-+TERRAIN: 5543 2618 0 The Oasis 
++PALM: 5543 2618 0 The Oasis 
 +TERRAIN: 1529 941 0 Valley of Chaos 
-+TERRAIN: 132 1469 0 West Beach 
++PALM: 132 1469 0 West Beach 
 +FOREST: 3097 534 0 Windemere Woods 
 +FOREST: 3388 417 0 Windemere Woods East 
 +FOREST: 3242 245 0 Windemere Woods North 
-+TERRAIN: 5604 2742 0 Y'nah Teb 
++DESERT: 5604 2742 0 Y'nah Teb 
 +FOREST: 885 1008 0 Yew Woods East 
 +FOREST: 936 613 0 Yew Woods North 
 +FOREST: 651 1275 0 Yew Woods South 
