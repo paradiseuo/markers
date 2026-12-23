@@ -7,8 +7,8 @@
 -ARMS: 2532 576 0 Warrior's Battle Gear 
 -ARMS: 2836 804 0 Warrior's Companion 
 -ARMS: 2867 853 0 The Ironworks 
--ARMS: 4392 1117 0 The Mighty Axe 
--ARMS: 4440 1162 0 Second Defense Armory 
+-ARMS: 4390 1114 0 The Mighty Axe 
+-ARMS: 4440 1161 0 Second Defense Armory 
 -ARMS: 2216 1168 0 The Warrior's Supplies 
 -ARMS: 1365 1575 0 The Lord's Arms 
 -ARMS: 1481 1584 0 Strength and Steel 
@@ -28,7 +28,7 @@
 -BAKER: 2434 436 0 Crescent Mountain Rolls 
 -BAKER: 3000 764 0 The Twisted Oven 
 -BAKER: 556 991 0 The Jolly Baker 
--BAKER: 4392 1068 0 Mage's Bread 
+-BAKER: 4390 1066 0 Mage's Bread 
 -BAKER: 1450 1617 0 Good Eats 
 -BAKER: 3612 2572 0 Now You're Cookin' 
 -BAKER: 1880 2802 0 Baked Delights 
@@ -39,7 +39,7 @@
 -BANK: 2504 552 0 Bank of Minoc 
 -BANK: 2880 684 0 The Mint of Vesper 
 -BANK: 659 819 0 Abbey Banker 
--BANK: 4471 1156 0 First Bank of Moonglow and Tinkers' Guild 
+-BANK: 4471 1161 0 First Bank of Moonglow 
 -BANK: 2228 1199 0 Bank of Cove 
 -BANK: 3764 1317 0 Bank of Nujel'm 
 -BANK: 1655 1606 0 East Britain Bank 
@@ -77,7 +77,7 @@
 -BUTCHER: 2438 409 0 The Slaughtered Cow 
 -BUTCHER: 2992 780 0 The Butcher's Knife 
 -BUTCHER: 536 1012 0 Yew's Finest Cuts 
--BUTCHER: 4395 1137 0 The Fatted Calf 
+-BUTCHER: 4394 1136 0 The Fatted Calf 
 -BUTCHER: 3555 1171 0 Nujel'm Butcher 
 -BUTCHER: 1449 1723 0 The Cleaver 
 -BUTCHER: 584 2188 0 Bountiful Meats 
@@ -89,7 +89,7 @@
 -CARPENTER: 2512 476 0 The Oak Throne 
 -CARPENTER: 2918 798 0 The Hammer and Nail 
 -CARPENTER: 568 1012 0 Bloody Thumb Woodworks 
--CARPENTER: 4416 1085 0 The Mage's Seat 
+-CARPENTER: 4416 1088 0 The Mage's Seat 
 -CARPENTER: 1430 1597 0 The Saw Horse 
 -CARPENTER: 2627 2100 0 Violente Woodworks 
 -CARPENTER: 632 2160 0 Builder's Delight 
@@ -102,7 +102,7 @@
 -DOCKS: 2526 348 0 Minoc Docks 
 -DOCKS: 520 777 0 Yew Docks 
 -DOCKS: 3028 827 0 Vesper Docks 
--DOCKS: 4406 1038 0 Moonglow Docks 
+-DOCKS: 4406 1034 0 Moonglow Docks 
 -DOCKS: 2255 1180 0 Cove Dock 
 -DOCKS: 2187 1417 0 Orc Fort Dock 
 -DOCKS: 1470 1765 0 Britain Docks 
@@ -120,6 +120,7 @@
 -DOCKS: 1513 3989 0 South Jhelom Docks 
 -EXIT: 5191 152 0 To the Surface 
 -FARMERSMARKET: 3024 764 0 Farmer's Market 
+-FARMERSMARKET: 4480 1084 0 Farmer's Market 
 -FARMERSMARKET: 612 2160 0 Farmer's Market 
 -FARMERSMARKET: 1392 3828 0 Farmer's Market 
 -FISHERMANSGUILD: 2960 815 0 Fishers' Guild 
@@ -127,7 +128,6 @@
 -FLETCHER: 3546 1194 0 Nujel'm Bowry 
 -FLETCHER: 1470 1578 0 Quality Fletching 
 -GUILD: 616 980 0 Woodcutters' Guild 
--GUILD: 4478 1126 0 Guild Hall 
 -GUILD: 3769 1190 0 Guild Hall 
 -GUILD: 1498 1518 0 Guild Hall 
 -GUILD: 1628 1664 0 Guild Hall 
@@ -140,7 +140,7 @@
 -HEALER: 2919 855 0 Healer of Vesper 
 -HEALER: 536 968 0 Healer of Yew 
 -HEALER: 646 1086 0 Deep Forest Healing 
--HEALER: 4392 1089 0 Moonglow Healer 
+-HEALER: 4390 1086 0 Moonglow Healer 
 -HEALER: 2244 1232 0 The Healing Hand 
 -HEALER: 1472 1607 0 Healer of Britain 
 -HEALER: 2709 2130 0 Healer of Buccaneer's Den 
@@ -151,7 +151,6 @@
 -HEALER: 2997 3428 0 Serpent's Hold Healer 
 -HEALER: 1416 3776 0 Jhelom Healer 
 -HEALER: 5191 3989 0 A Healer 
--ILLUSIONISTSGUILD: 4626 1207 0 Masters of Illusion 
 -INN: 5165 30 0 Seeker's Inn 
 -INN: 5310 34 0 Bunkhouse 
 -INN: 5218 175 0 Windy Inn 
@@ -160,7 +159,7 @@
 -INN: 2961 880 0 Vesper Youth Hostel 
 -INN: 2783 968 0 The Ironwood Inn 
 -INN: 4484 1064 0 Moonglow Student Hostel 
--INN: 4401 1165 0 The Scholar's Inn 
+-INN: 4396 1163 0 The Scholar's Inn 
 -INN: 3732 1306 0 Restful Slumber 
 -INN: 1458 1525 0 The North Side Inn 
 -INN: 1585 1591 0 The Wayfarer's Inn 
@@ -194,7 +193,10 @@
 -MAGE: 5301 88 0 The Alchemist of Wind 
 -MAGE: 2892 652 0 The Bubbling Brew 
 -MAGE: 2919 671 0 The Magical Light 
--MAGE: 4448 1090 0 Moonglow's Finest Alchemy 
+-MAGE: 4546 860 0 Encyclopedia Magicka 
+-MAGE: 4455 1084 0 Moonglow's Finest Alchemy 
+-MAGE: 4625 1205 0 Rooftop Brews 
+-MAGE: 4684 1412 0 Southeast Spells 
 -MAGE: 1485 1550 0 The Sorcerer's Delight 
 -MAGE: 1590 1654 0 Incantations & Enchantments 
 -MAGE: 666 2142 0 Mystic Treasures 
@@ -205,13 +207,10 @@
 -MAGE: 3002 3350 0 Serpent's Spells 
 -MAGE: 5296 3978 0 Hut of Magics 
 -MAGE: 1426 3982 0 Jhelom Mage 
--MAGESGUILD: 4545 860 0 Encyclopedia Magicka 
--MARKET: 4481 1085 0 Farmer's Market 
 -MERCHANTSGUILD: 1474 1597 0 Merchants' Guild 
 -MINERSGUILD: 2503 429 0 Miners' Guild 
 -MINERSGUILD: 1417 1578 0 Miners' Guild 
 -OTHER: 1947 2677 0 Mess Hall 
--PAINTER: 4525 1060 0 Academy of Arts 
 -POINT: 5165 246 0 Entrance 
 -PROVISIONER: 5154 97 0 Mage's Things 
 -PROVISIONER: 2453 429 0 The Old Miners' Supplies 
@@ -219,7 +218,7 @@
 -PROVISIONER: 2992 639 0 The Adventurer's Supplies 
 -PROVISIONER: 2561 677 0 Traveler's Wares 
 -PROVISIONER: 2844 868 0 The Adventurer's Friend 
--PROVISIONER: 4417 1064 0 The Scholar's Goods 
+-PROVISIONER: 4415 1064 0 The Scholar's Goods 
 -PROVISIONER: 2216 1192 0 The Farmer's Market 
 -PROVISIONER: 1469 1668 0 Britain's Premier Provisioners and Fish Shoppe 
 -PROVISIONER: 1602 1712 0 Profuse Provisions 
@@ -235,7 +234,7 @@
 -REAGENTS: 5215 117 0 Magical Supplies 
 -REAGENTS: 2994 837 0 The Magician's Friend 
 -REAGENTS: 4416 1112 0 Moonglow Reagent Shop 
--REAGENTS: 4416 1133 0 Herbal Splendor 
+-REAGENTS: 4414 1134 0 Herbal Splendor 
 -REAGENTS: 1498 1659 0 Ethereal Goods 
 -REAGENTS: 5714 3202 0 The Reagent Shop 
 -REAGENTS: 3013 3353 0 Britainian Herbs 
@@ -250,7 +249,6 @@
 -SHIPWRIGHT: 2026 2845 0 Sons Of The Sea 
 -SHIPWRIGHT: 5805 3270 0 Pier 39 
 -SHIPWRIGHT: 1453 3741 0 Sailor's Keeper 
--SORCERERSGUILD: 4684 1412 0 Guild Hall 
 -STABLE: 2527 375 0 Stables 
 -STABLE: 2874 662 0 Vesper Stallions 
 -STABLE: 1510 1543 0 The Bucking Horse Stables 
@@ -267,7 +265,7 @@
 -TAILOR: 2525 547 0 The Iron Scissors 
 -TAILOR: 2960 623 0 The Spinning Wheel 
 -TAILOR: 2844 884 0 The Spinning Wheel 
--TAILOR: 4458 1060 0 Scholar's Cut 
+-TAILOR: 4456 1064 0 Scholar's Cut 
 -TAILOR: 3774 1265 0 Tailor of the Isle 
 -TAILOR: 1385 1593 0 Lord British's Tailor 
 -TAILOR: 1547 1659 0 The Right Fit 

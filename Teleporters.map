@@ -2,6 +2,7 @@
 +POINT: 4539 890 0 From the Town Center 
 +POINT: 4300 992 0 From the Town Center 
 +POINT: 4671 1135 0 From the Town Center 
++POINT: 4487 1475 0 From the Town Center 
 +POINT: 1124 3623 0 From the Main Isle 
 +POINT: 1414 3828 0 From the South Isle or the Farms 
 +POINT: 1466 4015 0 From the Main Isle 
@@ -13,8 +14,9 @@
 +TELEPORTER: 4436 1107 0 To the Lycaeum (West) 
 +TELEPORTER: 4449 1107 0 To the Mages (North) 
 +TELEPORTER: 4449 1115 0 To the Telescope (East) 
-+TELEPORTER: 4442 1122 0 Teleporter Park 
 +TELEPORTER: 4663 1134 0 To the Town Center 
++TELEPORTER: 4443 1137 0 To the Farms (South) 
++TELEPORTER: 4496 1475 0 To the Town Center 
 +TELEPORTER: 2728 2133 0 Gate to mainland 
 +TELEPORTER: 1689 2471 0 Teleporter to Serpent's Hold 
 +TELEPORTER: 2959 3487 0 Teleporter to mainland 
