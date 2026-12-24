@@ -178,6 +178,8 @@
 -JEWELER: 1895 2809 0 The Pearl of Trinsic 
 -JEWELER: 5662 3150 0 Strange Rocks 
 -JEWELER: 1445 3981 0 The Pearl of Jhelom 
+-KARMAVENDOR: 2665 2235 0 Blacktooth 
+-KARMAVENDOR: 2958 3447 0 Quartermaster 
 -LIBRARY: 5238 144 0 The Learned Mage 
 -LIBRARY: 5243 178 0 Seat of Knowledge 
 -LIBRARY: 1409 1590 0 Britain Public Library 
@@ -298,8 +300,6 @@
 -TAVERN: 2972 3424 0 The Dog and Lion Pub 
 -TAVERN: 3014 3457 0 Fisherman's Brew 
 -TAVERN: 1452 3775 0 The Horse's Head 
--TELEPORTER: 2665 2235 0 Blacktooth 
--TELEPORTER: 2959 3446 0 Quartermaster 
 -THEATER: 3739 1227 0 Nujel'm Theater 
 -THEATER: 1449 1590 0 The King's Men Theater 
 -THIEVESGUILD: 2659 2196 0 Thieves' Guild 
