@@ -149,7 +149,7 @@
 -HEALER: 2997 3428 0 Serpent's Hold Healer 
 -HEALER: 1416 3776 0 Jhelom Healer 
 -HEALER: 5191 3989 0 A Healer 
--INN: 5165 30 0 Seeker's Inn 
+-INN: 5171 19 0 Seeker's Inn 
 -INN: 5311 34 0 Bunkhouse 
 -INN: 5215 171 0 Windy Inn 
 -INN: 2487 473 0 Miner's Rest 
@@ -187,7 +187,7 @@
 -LIBRARY: 3615 2473 0 Ocllo Public Library 
 -LIBRARY: 2003 2726 0 Paladin's Library 
 -LIBRARY: 1384 3776 0 Jhelom Library 
--MAGE: 5148 60 0 Wind Alchemy 
+-MAGE: 5151 59 0 Wind Alchemy 
 -MAGE: 5305 89 0 The Alchemist of Wind 
 -MAGE: 2892 652 0 The Bubbling Brew 
 -MAGE: 2919 671 0 The Magical Light 
