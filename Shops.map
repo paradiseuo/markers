@@ -125,7 +125,6 @@
 -FLETCHER: 2860 810 0 The Ranger's Tool 
 -FLETCHER: 3547 1195 0 Nujel'm Bowry 
 -FLETCHER: 1470 1578 0 Quality Fletching 
--GEM: 2665 2235 0 Blacktooth 
 -GUILD: 616 980 0 Woodcutters' Guild 
 -GUILD: 1498 1518 0 Guild Hall 
 -GUILD: 1628 1664 0 Guild Hall 
@@ -300,6 +299,7 @@
 -TAVERN: 2972 3425 0 The Dog and Lion Pub 
 -TAVERN: 3012 3457 0 Fisherman's Brew 
 -TAVERN: 1452 3775 0 The Horse's Head 
+-TELEPORTER: 2665 2235 0 Blacktooth 
 -THEATER: 3739 1227 0 Nujel'm Theater 
 -THEATER: 1449 1590 0 The King's Men Theater 
 -THIEVESGUILD: 2659 2196 0 Thieves' Guild 
