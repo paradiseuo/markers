@@ -81,7 +81,7 @@
 -BUTCHER: 1449 1723 0 The Cleaver 
 -BUTCHER: 584 2188 0 Bountiful Meats 
 -BUTCHER: 3712 2652 0 Sweet Meat 
--BUTCHER: 1990 2889 0 The Trinsic Cut 
+-BUTCHER: 1991 2885 0 The Trinsic Cut 
 -BUTCHER: 5700 3279 0 The Southside Butchery 
 -BUTCHER: 2910 3486 0 Serpent Hold Meats 
 -BUTCHER: 1456 4028 0 Finest Cuts 
@@ -253,7 +253,7 @@
 -STABLE: 1296 1759 0 Sosarian Steeds 
 -STABLE: 574 2121 0 Beasts of Burden 
 -STABLE: 1822 2737 0 Trinsic Stablery 
--STABLE: 2014 2806 0 First Trinsic Stablery 
+-STABLE: 2014 2805 0 First Trinsic Stablery 
 -STABLE: 5671 3287 0 Southside Stables 
 -STABLE: 3032 3471 0 Serpent's Hold Stablery 
 -STABLE: 2904 3516 0 Serpent's Hold Stablery 
@@ -269,7 +269,7 @@
 -TAILOR: 1467 1686 0 The Lord's Clothiers 
 -TAILOR: 650 2182 0 Shear Pleasure 
 -TAILOR: 3668 2588 0 A Stitch In Time 
--TAILOR: 1983 2838 0 Adventurer's Clothing 
+-TAILOR: 1982 2838 0 Adventurer's Clothing 
 -TAILOR: 5754 3273 0 Papua Tailor 
 -TAILOR: 2880 3504 0 Silver Serpent Tailors 
 -TAILOR: 1356 3780 0 Adventurer's Needle 
