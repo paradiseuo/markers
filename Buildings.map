@@ -1,7 +1,7 @@
 3
-+COTTAGE: 1938 2688 0 Barracks 
-+COTTAGE: 1962 2691 0 Barracks 
-+COTTAGE: 1937 2711 0 Barracks 
++LANDMARK: 1936 2688 0 Barracks 
++LANDMARK: 1961 2689 0 Barracks 
++LANDMARK: 1937 2707 0 Barracks 
 +COTTAGE: 1507 1567 0 Britannia Animal Care 
 +LANDMARK: 338 817 0 Britannia Prison 
 +LANDMARK: 357 887 0 Court of Truth 
@@ -13,12 +13,12 @@
 +LANDMARK: 3015 3527 0 Guard Tower 
 +LANDMARK: 3062 3342 0 Guard Tower 
 +COTTAGE: 5291 1169 0 Jail 
-+COTTAGE: 1855 2769 0 Jail 
++LANDMARK: 1852 2765 0 Jail 
 +COTTAGE: 1173 3637 0 Jhelom Farms 
 +COTTAGE: 1372 3852 0 Jhelom Warehouses 
 +LANDMARK: 1379 3795 0 Jhelom Watchtower 
 +COTTAGE: 1323 1624 0 Lord British's Castle 
-+COTTAGE: 2429 528 0 Minoc Town Hall 
++LANDMARK: 1948 2681 0 Mess Hall 
 +COTTAGE: 3667 1121 0 North Block 
 +LANDMARK: 3699 1179 0 North Gate 
 +LANDMARK: 3659 1187 0 North Gate 
@@ -28,14 +28,11 @@
 +LANDMARK: 3683 1319 0 Palace Library 
 +LANDMARK: 3684 1239 0 Palace Vault 
 +COTTAGE: 1541 1685 0 Senator Robin's House and Office 
-+COTTAGE: 560 2212 0 Skara Brae Town Hall 
 +COTTAGE: 1476 3984 0 South Jhelom Warehouses 
 +COTTAGE: 1538 1597 0 The Chamber of Virtue 
 +COTTAGE: 3780 1128 0 The Society 
 +COTTAGE: 1619 1760 0 The Watch Tower 
 +LANDMARK: 1256 867 0 Training Tower 
-+COTTAGE: 1895 2719 0 Trinsic Meeting Hall 
-+COTTAGE: 2924 980 0 Vesper Museum 
 +COTTAGE: 5265 3939 0 Watch Tower and Keep 
 +LANDMARK: 2211 1115 0 Watchtower 
 +COTTAGE: 3617 1226 0 West Block 

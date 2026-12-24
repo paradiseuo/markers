@@ -17,7 +17,7 @@
 -ARMS: 655 2161 0 Gore Galore 
 -ARMS: 589 2165 0 More Than Just Mail 
 -ARMS: 3640 2596 0 Hammer and Steel Smithy 
--ARMS: 1895 2653 0 Shining Path Armory 
+-ARMS: 1895 2652 0 Shining Path Armory 
 -ARMS: 5805 3300 0 The Revenge Shoppe 
 -ARMS: 3016 3432 0 Serpent's Arms 
 -ARMS: 1440 3720 0 Second Skin 
@@ -31,7 +31,7 @@
 -BAKER: 4390 1066 0 Mage's Bread 
 -BAKER: 1450 1617 0 Good Eats 
 -BAKER: 3612 2572 0 Now You're Cookin' 
--BAKER: 1880 2802 0 Baked Delights 
+-BAKER: 1882 2808 0 Baked Delights 
 -BAKER: 5746 3200 0 Nature's Best Baked Goods 
 -BAKER: 2974 3355 0 Plenty O' Dough 
 -BAKER: 1361 3734 0 Baker's Dozen 
@@ -48,8 +48,8 @@
 -BANK: 2732 2188 0 A Place Fer Yer Stuff 
 -BANK: 3791 2255 0 Bank of Magincia 
 -BANK: 3693 2509 0 Bank of Ocllo 
--BANK: 1897 2684 0 Trinsic Royal Bank 
--BANK: 1813 2825 0 Bank of Britannia: Trinsic Branch 
+-BANK: 1895 2687 0 Trinsic Royal Bank 
+-BANK: 1813 2828 0 Bank of Britannia: Trinsic Branch 
 -BANK: 5669 3131 0 Ye Olde Loan and Savings 
 -BANK: 2879 3471 0 Serpent's Hold Bank 
 -BANK: 1317 3773 0 Jhelom Bank and Jeweler 
@@ -63,7 +63,7 @@
 -BLACKSMITH: 2636 2084 0 Cutlass Smithing 
 -BLACKSMITH: 629 2195 0 On Guard Armoury 
 -BLACKSMITH: 3707 2247 0 The Sandy Smith 
--BLACKSMITH: 1937 2771 0 Honorable Arms 
+-BLACKSMITH: 1939 2767 0 Honorable Arms 
 -BLACKSMITH: 3008 3408 0 Blacksmith 
 -BLACKSMITH: 1395 3708 0 First Defense 
 -BLACKSMITH: 1420 3852 0 Warrior's Bounty 
@@ -81,7 +81,7 @@
 -BUTCHER: 1449 1723 0 The Cleaver 
 -BUTCHER: 584 2188 0 Bountiful Meats 
 -BUTCHER: 3712 2652 0 Sweet Meat 
--BUTCHER: 1991 2887 0 The Trinsic Cut 
+-BUTCHER: 1990 2889 0 The Trinsic Cut 
 -BUTCHER: 5700 3279 0 The Southside Butchery 
 -BUTCHER: 2910 3486 0 Serpent Hold Meats 
 -BUTCHER: 1456 4028 0 Finest Cuts 
@@ -128,7 +128,7 @@
 -GUILD: 616 980 0 Woodcutters' Guild 
 -GUILD: 1498 1518 0 Guild Hall 
 -GUILD: 1628 1664 0 Guild Hall 
--GUILD: 1893 2838 0 Guild Hall 
+-GUILD: 1892 2835 0 Guild Hall 
 -GUILD: 1416 3708 0 Guild Hall 
 -GUILD: 1436 3748 0 Ocean's Treasure 
 -HEALER: 5263 128 0 Wind Healer 
@@ -142,7 +142,7 @@
 -HEALER: 2708 2139 0 Healer of Buccaneer's Den 
 -HEALER: 623 2215 0 Healer of Skara Brae 
 -HEALER: 3630 2607 0 Healer of Ocllo 
--HEALER: 1911 2805 0 Trinsic Healer 
+-HEALER: 1914 2808 0 Trinsic Healer 
 -HEALER: 5737 3222 0 The Healing Hand 
 -HEALER: 2996 3431 0 Serpent's Hold Healer 
 -HEALER: 1416 3776 0 Jhelom Healer 
@@ -164,8 +164,8 @@
 -INN: 608 2247 0 The Falconer's Inn 
 -INN: 3694 2250 0 Magincia Inn 
 -INN: 3672 2616 0 The Bountiful Harvest 
--INN: 1844 2735 0 The Traveler's Inn 
--INN: 2033 2801 0 The Rusty Anchor 
+-INN: 1845 2736 0 The Traveler's Inn 
+-INN: 2032 2798 0 The Rusty Anchor 
 -INN: 5775 3161 0 The Just Inn 
 -INN: 2967 3407 0 The Broken Arrow Inn 
 -INN: 1360 3816 0 The Morning Star Inn 
@@ -175,7 +175,7 @@
 -JEWELER: 3776 1168 0 Jewel of the Isle 
 -JEWELER: 1655 1642 0 A Girl's Best Friend 
 -JEWELER: 1451 1679 0 Premier Gems 
--JEWELER: 1895 2809 0 The Pearl of Trinsic 
+-JEWELER: 1898 2808 0 The Pearl of Trinsic 
 -JEWELER: 5662 3150 0 Strange Rocks 
 -JEWELER: 1445 3981 0 The Pearl of Jhelom 
 -KARMAVENDOR: 2665 2235 0 Blacktooth 
@@ -185,7 +185,7 @@
 -LIBRARY: 1409 1590 0 Britain Public Library 
 -LIBRARY: 1494 1715 0 The First Library of Britain 
 -LIBRARY: 3615 2473 0 Ocllo Public Library 
--LIBRARY: 2003 2726 0 Paladin's Library 
+-LIBRARY: 2003 2721 0 Paladin's Library 
 -LIBRARY: 1384 3776 0 Jhelom Library 
 -MAGE: 5151 59 0 Wind Alchemy 
 -MAGE: 5305 89 0 The Alchemist of Wind 
@@ -200,7 +200,7 @@
 -MAGE: 666 2142 0 Mystic Treasures 
 -MAGE: 605 2181 0 Mages' Menagerie 
 -MAGE: 3628 2539 0 Ocllo Reagents 
--MAGE: 1843 2711 0 Encyclopedia Magicka 
+-MAGE: 1844 2710 0 Encyclopedia Magicka 
 -MAGE: 5731 3183 0 Tricks of the Trade 
 -MAGE: 3003 3355 0 Serpent's Spells 
 -MAGE: 5296 3978 0 Hut of Magics 
@@ -208,7 +208,6 @@
 -MERCHANTSGUILD: 1474 1597 0 Merchants' Guild 
 -MINERSGUILD: 2503 429 0 Miners' Guild 
 -MINERSGUILD: 1417 1578 0 Miners' Guild 
--OTHER: 1947 2677 0 Mess Hall 
 -POINT: 5165 246 0 Entrance 
 -PROVISIONER: 5156 96 0 Mage's Things 
 -PROVISIONER: 2453 429 0 The Old Miners' Supplies 
@@ -223,8 +222,8 @@
 -PROVISIONER: 582 2230 0 Sundry Supplies 
 -PROVISIONER: 2734 2254 0 Pirate's Provisioners 
 -PROVISIONER: 3636 2572 0 Last Chance Provisioners 
--PROVISIONER: 1850 2796 0 Britannia Provisions 
--PROVISIONER: 1852 2831 0 Red's Curious Goods 
+-PROVISIONER: 1853 2793 0 Britannia Provisions 
+-PROVISIONER: 1852 2829 0 Red's Curious Goods 
 -PROVISIONER: 5737 3262 0 Adventure Outfitters 
 -PROVISIONER: 3008 3388 0 Supplies 
 -PROVISIONER: 1443 3797 0 Needful Things 
@@ -244,7 +243,7 @@
 -SHIPWRIGHT: 3670 2259 0 The Furled Sail 
 -SHIPWRIGHT: 602 2278 0 Superior Ships 
 -SHIPWRIGHT: 3634 2638 0 Anchors Aweigh 
--SHIPWRIGHT: 2026 2845 0 Sons Of The Sea 
+-SHIPWRIGHT: 2028 2843 0 Sons Of The Sea 
 -SHIPWRIGHT: 5805 3270 0 Pier 39 
 -SHIPWRIGHT: 1453 3741 0 Sailor's Keeper 
 -STABLE: 2527 375 0 Stables 
@@ -253,8 +252,8 @@
 -STABLE: 1385 1658 0 The Stables 
 -STABLE: 1296 1759 0 Sosarian Steeds 
 -STABLE: 574 2121 0 Beasts of Burden 
--STABLE: 1822 2739 0 Trinsic Stablery 
--STABLE: 2010 2807 0 First Trinsic Stablery 
+-STABLE: 1822 2737 0 Trinsic Stablery 
+-STABLE: 2014 2806 0 First Trinsic Stablery 
 -STABLE: 5671 3287 0 Southside Stables 
 -STABLE: 3032 3471 0 Serpent's Hold Stablery 
 -STABLE: 2904 3516 0 Serpent's Hold Stablery 
@@ -270,7 +269,7 @@
 -TAILOR: 1467 1686 0 The Lord's Clothiers 
 -TAILOR: 650 2182 0 Shear Pleasure 
 -TAILOR: 3668 2588 0 A Stitch In Time 
--TAILOR: 1981 2838 0 Adventurer's Clothing 
+-TAILOR: 1983 2838 0 Adventurer's Clothing 
 -TAILOR: 5754 3273 0 Papua Tailor 
 -TAILOR: 2880 3504 0 Silver Serpent Tailors 
 -TAILOR: 1356 3780 0 Adventurer's Needle 
@@ -283,7 +282,7 @@
 -TANNER: 1431 1612 0 The Best Hides of Britain 
 -TANNER: 2708 2180 0 Buccaneer's Den Leatherworks 
 -TANNER: 3604 2610 0 Better Leather Tannery 
--TANNER: 1991 2867 0 Trinsic Fine Skins 
+-TANNER: 1990 2867 0 Trinsic Fine Skins 
 -TAVERN: 2476 400 0 The Barnacle 
 -TAVERN: 2900 909 0 The Marsh Hall 
 -TAVERN: 3769 1227 0 Mystical Spirits 
@@ -296,7 +295,7 @@
 -TAVERN: 2680 2239 0 The Pirate's Plunder 
 -TAVERN: 3694 2259 0 Magincia Tavern 
 -TAVERN: 3670 2649 0 The Albatross 
--TAVERN: 1935 2796 0 The Keg and Anchor 
+-TAVERN: 1933 2796 0 The Keg and Anchor 
 -TAVERN: 2972 3424 0 The Dog and Lion Pub 
 -TAVERN: 3014 3457 0 Fisherman's Brew 
 -TAVERN: 1452 3775 0 The Horse's Head 
@@ -309,8 +308,8 @@
 -TINKER: 2938 3506 0 Tinker of the Isle 
 -TINKER: 1400 3808 0 Gadgets and Things 
 -TINKERSGUILD: 1422 1654 0 Tinkers' Guild 
--TINKERSGUILD: 1848 2680 0 Tinkers' Guild 
+-TINKERSGUILD: 1850 2680 0 Tinkers' Guild 
 -WARRIORSGUILD: 1341 1733 0 The Warriors' Guild 
--WARRIORSGUILD: 1939 2739 0 The Brotherhood of Trinsic 
--WARRIORSGUILD: 2019 2748 0 Trinsic Training Hall 
+-WARRIORSGUILD: 1937 2737 0 The Brotherhood of Trinsic 
+-WARRIORSGUILD: 2018 2748 0 Trinsic Training Hall 
 -ARCHERSGUILD: 747 2144 0 Rangers' Guild 
