@@ -23,7 +23,7 @@
 +COTTAGE: 1173 3637 0 Jhelom Farms 
 +COTTAGE: 1372 3852 0 Jhelom Warehouses 
 +LANDMARK: 1379 3795 0 Jhelom Watchtower 
-+COTTAGE: 1323 1624 0 Lord British's Castle 
++LANDMARK: 1343 1625 0 Lord British's Castle 
 +LANDMARK: 1948 2681 0 Mess Hall 
 +COTTAGE: 2429 528 0 Minoc Town Hall 
 +COTTAGE: 3667 1121 0 North Block 
@@ -46,7 +46,7 @@
 +COTTAGE: 1538 1597 0 The Chamber of Virtue 
 +COTTAGE: 4311 985 0 The Lycaeum 
 +COTTAGE: 3780 1128 0 The Society 
-+COTTAGE: 1619 1760 0 The Watch Tower 
++LANDMARK: 1618 1762 0 The Watch Tower 
 +LANDMARK: 1256 867 0 Training Tower 
 +LANDMARK: 1852 2765 0 Trinsic Jail 
 +COTTAGE: 1893 2720 0 Trinsic Meeting Hall 
