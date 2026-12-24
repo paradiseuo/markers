@@ -1,10 +1,14 @@
 3
++TERRAIN: 5825 2342 0 Bare Ridge 
 +TERRAIN: 4567 3875 0 Codex Butte 
 +TERRAIN: 4740 3736 0 Codex Mountain 
 +TERRAIN: 2404 124 0 Crescent Mountain 
++TERRAIN: 5143 2480 0 Cyclops Ridge 
 +TERRAIN: 702 1689 0 Disgraceful Ledge 
 +TERRAIN: 1336 2636 0 Dragonhame Mountain 
++TERRAIN: 5490 2372 0 Frostbite Hills 
 +TERRAIN: 4024 364 0 Frozen Mountains 
++TERRAIN: 5325 2518 0 Giants' Maze 
 +TERRAIN: 4297 3704 0 Humble Mountain 
 +TERRAIN: 1970 80 0 Ice Mountain 
 +TERRAIN: 4431 3736 0 Lava Rocks 
@@ -13,6 +17,7 @@
 +TERRAIN: 2439 879 0 Mountains of Avarice 
 +TERRAIN: 1632 652 0 Northern Highlands 
 +TERRAIN: 1565 3208 0 Northpeak 
++TERRAIN: 6104 2362 0 Ogre's Teeth 
 +TERRAIN: 652 1601 0 Peaks of Disgrace 
 +TERRAIN: 4288 3754 0 Peanut Mountain 
 +TERRAIN: 1930 286 0 Prison Peak 
@@ -21,6 +26,13 @@
 +TERRAIN: 540 2062 0 Scar South 
 +TERRAIN: 1795 989 0 Serpent's Spine East 
 +TERRAIN: 1176 1228 0 Serpent's Spine West 
++TERRAIN: 5560 3798 0 Smiling Ridge 
 +TERRAIN: 4534 3167 0 Solitary Mountain 
 +TERRAIN: 1616 3296 0 Southpeak 
++TERRAIN: 5245 3411 0 The Corkscrew 
++TERRAIN: 5598 3530 0 The Horseshoe 
++TERRAIN: 5200 3138 0 The Old Crater 
++TERRAIN: 6000 3252 0 Twin Rings 
++TERRAIN: 5825 2672 0 Viper's Hollow 
++TERRAIN: 5424 3425 0 Walled Vale 
 +TERRAIN: 1322 311 0 Yew Highlands 
