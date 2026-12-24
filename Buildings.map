@@ -4,6 +4,7 @@
 +LANDMARK: 1937 2710 0 Barracks 
 +COTTAGE: 1507 1567 0 Britannia Animal Care 
 +LANDMARK: 338 817 0 Britannia Prison 
++COTTAGE: 2667 2087 0 Buccaneer's Bath 
 +LANDMARK: 357 887 0 Court of Truth 
 +LANDMARK: 3714 1381 0 Debtor's Prison 
 +COTTAGE: 635 834 0 Empath Abbey 
@@ -24,22 +25,32 @@
 +LANDMARK: 1379 3795 0 Jhelom Watchtower 
 +COTTAGE: 1323 1624 0 Lord British's Castle 
 +LANDMARK: 1948 2681 0 Mess Hall 
++COTTAGE: 2429 528 0 Minoc Town Hall 
 +COTTAGE: 3667 1121 0 North Block 
 +LANDMARK: 3699 1179 0 North Gate 
 +LANDMARK: 3659 1187 0 North Gate 
 +LANDMARK: 3651 1235 0 North Gate 
++COTTAGE: 3723 1399 0 Nujel'm Court 
 +LANDMARK: 3688 1279 0 Nujel'm Palace 
 +COTTAGE: 3684 2476 0 Ocllo Music Hall 
 +LANDMARK: 3683 1319 0 Palace Library 
 +LANDMARK: 3684 1239 0 Palace Vault 
 +LANDMARK: 2019 2747 0 Paladin Barracks 
++COTTAGE: 1424 4012 0 Performing Arts Center 
++COTTAGE: 1938 2738 0 Public Training Hall 
 +COTTAGE: 1541 1685 0 Senator Robin's House and Office 
++COTTAGE: 2951 3353 0 Serpent's Hold Museum 
++COTTAGE: 560 2212 0 Skara Brae Town Hall 
 +COTTAGE: 1476 3984 0 South Jhelom Warehouses 
++LANDMARK: 2059 804 0 Stonegate 
 +COTTAGE: 1538 1597 0 The Chamber of Virtue 
++COTTAGE: 4311 985 0 The Lycaeum 
 +COTTAGE: 3780 1128 0 The Society 
 +COTTAGE: 1619 1760 0 The Watch Tower 
 +LANDMARK: 1256 867 0 Training Tower 
 +LANDMARK: 1852 2765 0 Trinsic Jail 
++COTTAGE: 1893 2720 0 Trinsic Meeting Hall 
++COTTAGE: 2924 980 0 Vesper Museum 
 +COTTAGE: 5265 3939 0 Watch Tower and Keep 
 +LANDMARK: 2211 1115 0 Watchtower 
 +COTTAGE: 3617 1226 0 West Block 
