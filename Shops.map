@@ -33,7 +33,7 @@
 -BAKER: 3612 2572 0 Now You're Cookin' 
 -BAKER: 1880 2802 0 Baked Delights 
 -BAKER: 5746 3200 0 Nature's Best Baked Goods 
--BAKER: 2975 3358 0 Plenty O' Dough 
+-BAKER: 2974 3355 0 Plenty O' Dough 
 -BAKER: 1361 3734 0 Baker's Dozen 
 -BANK: 5346 78 0 Wind Bank 
 -BANK: 2504 552 0 Bank of Minoc 
@@ -201,7 +201,7 @@
 -MAGE: 3628 2539 0 Ocllo Reagents 
 -MAGE: 1843 2711 0 Encyclopedia Magicka 
 -MAGE: 5731 3183 0 Tricks of the Trade 
--MAGE: 3002 3350 0 Serpent's Spells 
+-MAGE: 3003 3355 0 Serpent's Spells 
 -MAGE: 5296 3978 0 Hut of Magics 
 -MAGE: 1426 3982 0 Jhelom Mage 
 -MERCHANTSGUILD: 1474 1597 0 Merchants' Guild 
@@ -234,7 +234,7 @@
 -REAGENTS: 4414 1134 0 Herbal Splendor 
 -REAGENTS: 1498 1659 0 Ethereal Goods 
 -REAGENTS: 5714 3202 0 The Reagent Shop 
--REAGENTS: 3013 3353 0 Britainian Herbs 
+-REAGENTS: 3011 3355 0 Britainian Herbs 
 -ROGUESGUILD: 1442 1662 0 Guild Hall 
 -SHIPWRIGHT: 2998 813 0 The Majestic Boat 
 -SHIPWRIGHT: 634 1038 0 Great Oak Vessels 
