@@ -3,6 +3,7 @@
 +FOREST: 2346 675 0 Avarice Woodland North 
 +FOREST: 2521 1058 0 Avarice Woodland South 
 +PALM: 2382 3390 0 Bald Beach 
++PALM: 2143 2788 0 Barrier Beach 
 +TERRAIN: 5542 2999 0 Beggar's Gorge 
 +PLAINS: 2145 872 0 Bloody Plains 
 +SWAMP: 2034 1004 0 Bog of Desolation 
@@ -53,8 +54,7 @@
 +FOREST: 1225 2405 0 Spiritwood 
 +PALM: 2866 2252 0 Templar Landing 
 +PALM: 5543 2618 0 The Oasis 
-+PALM: 2051 2826 0 Trinsic East Beach 
-+PALM: 1972 2936 0 Trinsic South Beach 
++PALM: 2005 2933 0 Trinsic South Beach 
 +TERRAIN: 1529 941 0 Valley of Chaos 
 +PALM: 132 1469 0 West Beach 
 +FOREST: 3097 534 0 Windemere Woods 
