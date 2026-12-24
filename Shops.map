@@ -19,7 +19,7 @@
 -ARMS: 3640 2596 0 Hammer and Steel Smithy 
 -ARMS: 1895 2653 0 Shining Path Armory 
 -ARMS: 5805 3300 0 The Revenge Shoppe 
--ARMS: 3018 3433 0 Serpent's Arms 
+-ARMS: 3016 3432 0 Serpent's Arms 
 -ARMS: 1440 3720 0 Second Skin 
 -ARMS: 1360 3759 0 Deadly Intentions 
 -ARMS: 1456 3855 0 Jhelom Armory 
@@ -33,7 +33,7 @@
 -BAKER: 3612 2572 0 Now You're Cookin' 
 -BAKER: 1880 2802 0 Baked Delights 
 -BAKER: 5746 3200 0 Nature's Best Baked Goods 
--BAKER: 2975 3358 0 Plenty O' Dough 
+-BAKER: 2974 3355 0 Plenty O' Dough 
 -BAKER: 1361 3734 0 Baker's Dozen 
 -BANK: 5346 78 0 Wind Bank 
 -BANK: 2504 552 0 Bank of Minoc 
@@ -51,7 +51,7 @@
 -BANK: 1897 2684 0 Trinsic Royal Bank 
 -BANK: 1813 2825 0 Bank of Britannia: Trinsic Branch 
 -BANK: 5669 3131 0 Ye Olde Loan and Savings 
--BANK: 2880 3472 0 Serpent's Hold Bank 
+-BANK: 2879 3471 0 Serpent's Hold Bank 
 -BANK: 1317 3773 0 Jhelom Bank and Jeweler 
 -BANK: 5275 3977 0 Ye Olde Eleventh Bank 
 -BARD: 1455 1557 0 Lord British's Conservatory of Music 
@@ -64,7 +64,7 @@
 -BLACKSMITH: 629 2195 0 On Guard Armoury 
 -BLACKSMITH: 3707 2247 0 The Sandy Smith 
 -BLACKSMITH: 1937 2771 0 Honorable Arms 
--BLACKSMITH: 3007 3408 0 Blacksmith 
+-BLACKSMITH: 3008 3408 0 Blacksmith 
 -BLACKSMITH: 1395 3708 0 First Defense 
 -BLACKSMITH: 1420 3852 0 Warrior's Bounty 
 -BLACKSMITH: 5225 4000 0 Zoot's Hammer 
@@ -72,7 +72,7 @@
 -BOWYER: 568 968 0 The Sturdy Bow 
 -BOWYER: 624 1148 0 Great Oak Bowyer 
 -BOWYER: 592 2208 0 Bloody Bowman 
--BOWYER: 3054 3369 0 Silver Serpent Bows 
+-BOWYER: 3052 3367 0 Silver Serpent Bows 
 -BUTCHER: 2438 409 0 The Slaughtered Cow 
 -BUTCHER: 2992 780 0 The Butcher's Knife 
 -BUTCHER: 536 1012 0 Yew's Finest Cuts 
@@ -83,7 +83,7 @@
 -BUTCHER: 3712 2652 0 Sweet Meat 
 -BUTCHER: 1991 2887 0 The Trinsic Cut 
 -BUTCHER: 5700 3279 0 The Southside Butchery 
--BUTCHER: 2912 3485 0 Serpent Hold Meats 
+-BUTCHER: 2910 3486 0 Serpent Hold Meats 
 -BUTCHER: 1456 4028 0 Finest Cuts 
 -CARPENTER: 2512 476 0 The Oak Throne 
 -CARPENTER: 2918 798 0 The Hammer and Nail 
@@ -111,8 +111,8 @@
 -DOCKS: 3645 2660 0 Ocllo Docks 
 -DOCKS: 2072 2856 0 Trinsic Docks 
 -DOCKS: 5839 3256 0 Papua dock 
--DOCKS: 2940 3410 0 North Docks 
--DOCKS: 3001 3466 0 South Dock 
+-DOCKS: 2942 3407 0 North Docks 
+-DOCKS: 2991 3452 0 South Dock 
 -DOCKS: 1127 3688 0 North Jhelom Docks 
 -DOCKS: 1495 3694 0 Jhelom East Docks 
 -DOCKS: 1372 3900 0 Jhelom West Docks 
@@ -129,7 +129,6 @@
 -GUILD: 1498 1518 0 Guild Hall 
 -GUILD: 1628 1664 0 Guild Hall 
 -GUILD: 1893 2838 0 Guild Hall 
--GUILD: 2948 3349 0 Guild Hall 
 -GUILD: 1416 3708 0 Guild Hall 
 -GUILD: 1436 3748 0 Ocean's Treasure 
 -HEALER: 5263 128 0 Wind Healer 
@@ -145,7 +144,7 @@
 -HEALER: 3630 2607 0 Healer of Ocllo 
 -HEALER: 1911 2805 0 Trinsic Healer 
 -HEALER: 5737 3222 0 The Healing Hand 
--HEALER: 2997 3428 0 Serpent's Hold Healer 
+-HEALER: 2996 3431 0 Serpent's Hold Healer 
 -HEALER: 1416 3776 0 Jhelom Healer 
 -HEALER: 5191 3989 0 A Healer 
 -INN: 5171 19 0 Seeker's Inn 
@@ -168,7 +167,7 @@
 -INN: 1844 2735 0 The Traveler's Inn 
 -INN: 2033 2801 0 The Rusty Anchor 
 -INN: 5775 3161 0 The Just Inn 
--INN: 2967 3408 0 The Broken Arrow Inn 
+-INN: 2967 3407 0 The Broken Arrow Inn 
 -INN: 1360 3816 0 The Morning Star Inn 
 -INN: 5197 4060 0 The Barely Inn 
 -JEWELER: 2455 487 0 The Gem Factory 
@@ -201,7 +200,7 @@
 -MAGE: 3628 2539 0 Ocllo Reagents 
 -MAGE: 1843 2711 0 Encyclopedia Magicka 
 -MAGE: 5731 3183 0 Tricks of the Trade 
--MAGE: 3002 3350 0 Serpent's Spells 
+-MAGE: 3003 3355 0 Serpent's Spells 
 -MAGE: 5296 3978 0 Hut of Magics 
 -MAGE: 1426 3982 0 Jhelom Mage 
 -MERCHANTSGUILD: 1474 1597 0 Merchants' Guild 
@@ -225,7 +224,7 @@
 -PROVISIONER: 1850 2796 0 Britannia Provisions 
 -PROVISIONER: 1852 2831 0 Red's Curious Goods 
 -PROVISIONER: 5737 3262 0 Adventure Outfitters 
--PROVISIONER: 3008 3389 0 Supplies 
+-PROVISIONER: 3008 3388 0 Supplies 
 -PROVISIONER: 1443 3797 0 Needful Things 
 -PROVISIONER: 5219 4012 0 The Supply Depot 
 -REAGENTS: 5215 117 0 Magical Supplies 
@@ -234,7 +233,7 @@
 -REAGENTS: 4414 1134 0 Herbal Splendor 
 -REAGENTS: 1498 1659 0 Ethereal Goods 
 -REAGENTS: 5714 3202 0 The Reagent Shop 
--REAGENTS: 3013 3353 0 Britainian Herbs 
+-REAGENTS: 3011 3355 0 Britannian Herbs 
 -ROGUESGUILD: 1442 1662 0 Guild Hall 
 -SHIPWRIGHT: 2998 813 0 The Majestic Boat 
 -SHIPWRIGHT: 634 1038 0 Great Oak Vessels 
@@ -255,8 +254,8 @@
 -STABLE: 1822 2739 0 Trinsic Stablery 
 -STABLE: 2010 2807 0 First Trinsic Stablery 
 -STABLE: 5671 3287 0 Southside Stables 
--STABLE: 3036 3464 0 Serpent's Hold Stablery 
--STABLE: 2905 3517 0 Serpent's Hold Stablery 
+-STABLE: 3032 3471 0 Serpent's Hold Stablery 
+-STABLE: 2904 3516 0 Serpent's Hold Stablery 
 -STABLE: 5297 4007 0 Delucia Stable 
 -TAILOR: 5202 89 0 Windy Clothes 
 -TAILOR: 2525 547 0 The Iron Scissors 
@@ -271,7 +270,7 @@
 -TAILOR: 3668 2588 0 A Stitch In Time 
 -TAILOR: 1981 2838 0 Adventurer's Clothing 
 -TAILOR: 5754 3273 0 Papua Tailor 
--TAILOR: 2881 3503 0 Silver Serpent Tailors 
+-TAILOR: 2880 3504 0 Silver Serpent Tailors 
 -TAILOR: 1356 3780 0 Adventurer's Needle 
 -TAILOR: 1454 4005 0 Jhelom's Fine Tailoring 
 -TAILOR: 5234 4025 0 Delucia Tailor 
@@ -296,23 +295,22 @@
 -TAVERN: 3694 2259 0 Magincia Tavern 
 -TAVERN: 3670 2649 0 The Albatross 
 -TAVERN: 1935 2796 0 The Keg and Anchor 
--TAVERN: 2972 3425 0 The Dog and Lion Pub 
--TAVERN: 3012 3457 0 Fisherman's Brew 
+-TAVERN: 2972 3424 0 The Dog and Lion Pub 
+-TAVERN: 3014 3457 0 Fisherman's Brew 
 -TAVERN: 1452 3775 0 The Horse's Head 
 -TELEPORTER: 2665 2235 0 Blacktooth 
+-TELEPORTER: 3059 3387 0 Quartermaster 
 -THEATER: 3739 1227 0 Nujel'm Theater 
 -THEATER: 1449 1590 0 The King's Men Theater 
 -THIEVESGUILD: 2659 2196 0 Thieves' Guild 
 -TINKER: 2462 454 0 Gears and Gadgets 
 -TINKER: 2898 790 0 The Gadget's Corner 
 -TINKER: 5726 3243 0 Tinker's Paradise 
--TINKER: 2940 3500 0 Tinker of the Isle 
+-TINKER: 2938 3506 0 Tinker of the Isle 
 -TINKER: 1400 3808 0 Gadgets and Things 
 -TINKERSGUILD: 1422 1654 0 Tinkers' Guild 
 -TINKERSGUILD: 1848 2680 0 Tinkers' Guild 
 -WARRIORSGUILD: 1341 1733 0 The Warriors' Guild 
 -WARRIORSGUILD: 1939 2739 0 The Brotherhood of Trinsic 
 -WARRIORSGUILD: 2019 2748 0 Trinsic Training Hall 
--WARRIORSGUILD: 3031 3350 0 Serpent Warriors 
--WARRIORSGUILD: 3058 3400 0 The Warriors' Guild 
 -ARCHERSGUILD: 747 2144 0 Rangers' Guild 
