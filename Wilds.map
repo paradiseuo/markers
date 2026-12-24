@@ -5,6 +5,8 @@
 +PALM: 2382 3390 0 Bald Beach 
 +PALM: 2143 2788 0 Barrier Beach 
 +TERRAIN: 5542 2999 0 Beggar's Gorge 
++FOREST: 5580 2890 0 Beggar's Grove 
++DESERT: 5470 2905 0 Beggar's Sands 
 +PLAINS: 2145 872 0 Bloody Plains 
 +SWAMP: 2034 1004 0 Bog of Desolation 
 +PALM: 1715 1611 0 Britain East Beach 
@@ -12,11 +14,17 @@
 +FOREST: 1353 1355 0 Britain Forest North 
 +FOREST: 1467 1986 0 Britain Forest South 
 +PALM: 1491 1876 0 Britain South Beach 
++PLAINS: 5222 3786 0 Cibilo Meadows 
++PALM: 5167 2925 0 Cyclops Beach 
 +FOREST: 5265 3270 0 Damwin Thicket 
++PLAINS: 5212 3866 0 Delucia Pastures 
++DESERT: 5320 3665 0 Delucia Sands 
 +DESERT: 1921 874 0 Desert of Compassion 
 +SWAMP: 1162 2870 0 Destard Swamps 
 +SWAMP: 1948 2320 0 Fens of the Dead 
 +FOREST: 1537 1067 0 Forest of Samlethe 
++FOREST: 5875 3420 0 Gentle Woods 
++FOREST: 5670 3042 0 Gorge Woods 
 +FOREST: 804 1466 0 Grove of Love 
 +TERRAIN: 1673 2968 0 Hidden Valley 
 +PLAINS: 2547 136 0 High Steppes 
@@ -25,6 +33,8 @@
 +SNOW: 5954 2363 0 Kos Heb East 
 +SNOW: 5382 2343 0 Kos Heb West 
 +SCENIC: 4480 3732 0 Lava Pool 
++SWAMP: 6077 3214 0 Little Bog 
++PALM: 5425 2724 0 Little Oasis 
 +DESERT: 5460 2660 0 Lost Lands Desert 
 +FOREST: 3073 178 0 Lost Woods North 
 +FOREST: 2895 413 0 Lost Woods South 
@@ -34,17 +44,26 @@
 +FOREST: 4482 1001 0 Moonglow North Woods 
 +FOREST: 4586 1421 0 Moonglow South Woods 
 +FOREST: 4337 1138 0 Moonglow West Woods 
++DESERT: 5455 2516 0 North Dunes 
 +FOREST: 2735 2041 0 North Pirate Jungle 
 +FOREST: 1577 3078 0 North Trinsic Jungles 
 +TERRAIN: 3622 2814 0 Ocllo Hills South 
 +TERRAIN: 3427 2586 0 Ocllo Hills West 
++FOREST: 5620 3740 0 Ostard Woods 
 +FOREST: 880 1840 0 Outlaw's Forest 
++SWAMP: 5600 3106 0 Papua Mire 
++FOREST: 5570 3390 0 Papua Woods 
 +FOREST: 2092 623 0 Passion Forest East 
 +FOREST: 1817 468 0 Passion Forest West 
 +PALM: 2782 3497 0 Pirate Coast 
 +TERRAIN: 1004 1282 0 Rat Valley 
 +DESERT: 5706 2534 0 Reb'Gab Haras 
++PALM: 5205 3104 0 Ru Beach 
++PLAINS: 5440 3985 0 Ru Meadows 
 +TERRAIN: 5724 2923 0 Sak Teb 
++PALM: 5966 2880 0 Sanctum Beach 
++FOREST: 6075 3010 0 Sanctum Woods 
++DESERT: 5752 2672 0 Serpent Flats 
 +TERRAIN: 1770 1143 0 Serpent's Pass 
 +TERRAIN: 5470 3515 0 Serpents Cousins 
 +FOREST: 882 2133 0 Skara Woods 
@@ -55,7 +74,12 @@
 +FOREST: 1508 2327 0 Spiritwood East 
 +FOREST: 1215 2401 0 Spiritwood West 
 +PALM: 2866 2252 0 Templar Landing 
++SCENIC: 5710 2978 0 The Burning Star 
++SCENIC: 5808 2946 0 The Embers 
++DESERT: 5470 2752 0 The Great Basin 
 +PALM: 5543 2618 0 The Oasis 
++SCENIC: 5741 2857 0 The Red Eye 
++FOREST: 5930 3890 0 The Tangle 
 +PALM: 2005 2933 0 Trinsic South Beach 
 +TERRAIN: 1529 941 0 Valley of Chaos 
 +PALM: 132 1469 0 West Beach 
