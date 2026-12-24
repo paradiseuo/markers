@@ -58,7 +58,7 @@
 -BANK: 2879 3471 0 Serpent's Hold Bank 
 -BANK: 1317 3773 0 Jhelom Bank and Jeweler 
 -BANK: 5275 3977 0 Ye Olde Eleventh Bank 
--BARD: 1455 1557 0 Lord British's Conservatory of Music 
+-BARD: 1455 1556 0 Lord British's Conservatory of Music 
 -BEEKEEPER: 2957 706 0 The Busy Bees 
 -BLACKSMITH: 2471 563 0 The Forgery 
 -BLACKSMITH: 3547 1187 0 Nujel'm Blacksmith 
@@ -92,7 +92,7 @@
 -CARPENTER: 2918 798 0 The Hammer and Nail 
 -CARPENTER: 568 1012 0 Bloody Thumb Woodworks 
 -CARPENTER: 4416 1088 0 The Mage's Seat 
--CARPENTER: 1433 1595 0 The Saw Horse 
+-CARPENTER: 1434 1596 0 The Saw Horse 
 -CARPENTER: 2628 2100 0 Violente Woodworks 
 -CARPENTER: 632 2160 0 Builder's Delight 
 -CARPENTER: 5691 3209 0 The Carpentry House 
@@ -299,7 +299,7 @@
 -TAVERN: 3014 3457 0 Fisherman's Brew 
 -TAVERN: 1452 3775 0 The Horse's Head 
 -THEATER: 3739 1227 0 Nujel'm Theater 
--THEATER: 1453 1588 0 The King's Men Theater 
+-THEATER: 1454 1585 0 The King's Men Theater 
 -THIEVESGUILD: 2659 2196 0 Thieves' Guild 
 -TINKER: 2462 454 0 Gears and Gadgets 
 -TINKER: 2898 790 0 The Gadget's Corner 
