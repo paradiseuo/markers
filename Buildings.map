@@ -7,13 +7,17 @@
 +LANDMARK: 357 887 0 Court of Truth 
 +LANDMARK: 3714 1381 0 Debtor's Prison 
 +COTTAGE: 635 834 0 Empath Abbey 
++LANDMARK: 1808 2707 0 Guard Tower 
++LANDMARK: 1811 2807 0 Guard Tower 
++LANDMARK: 1828 2676 0 Guard Tower 
++LANDMARK: 1867 2646 0 Guard Tower 
++LANDMARK: 1989 2911 0 Guard Tower 
 +LANDMARK: 2887 3415 0 Guard Tower 
 +LANDMARK: 2943 3375 0 Guard Tower 
 +LANDMARK: 2959 3487 0 Guard Tower 
 +LANDMARK: 3015 3527 0 Guard Tower 
 +LANDMARK: 3062 3342 0 Guard Tower 
 +COTTAGE: 5291 1169 0 Jail 
-+LANDMARK: 1852 2765 0 Jail 
 +COTTAGE: 1173 3637 0 Jhelom Farms 
 +COTTAGE: 1372 3852 0 Jhelom Warehouses 
 +LANDMARK: 1379 3795 0 Jhelom Watchtower 
@@ -33,6 +37,7 @@
 +COTTAGE: 3780 1128 0 The Society 
 +COTTAGE: 1619 1760 0 The Watch Tower 
 +LANDMARK: 1256 867 0 Training Tower 
++LANDMARK: 1852 2765 0 Trinsic Jail 
 +COTTAGE: 5265 3939 0 Watch Tower and Keep 
 +LANDMARK: 2211 1115 0 Watchtower 
 +COTTAGE: 3617 1226 0 West Block 
