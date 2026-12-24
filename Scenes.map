@@ -1,6 +1,7 @@
 3
 +SCENIC: 589 1637 0 Blighted Grove (sealed) 
 +SCENIC: 1010 2667 0 Bridge of Two Kings 
++SCENIC: 1393 993 0 Brigand Hideout 
 +SCENIC: 4468 1496 0 Council of Mages' Stronghold (sealed) 
 +SCENIC: 2224 1137 0 Cove Orchard 
 +SCENIC: 1184 206 0 Flower Grove 
@@ -19,5 +20,11 @@
 +SCENIC: 2632 47 0 The Last Tree 
 +SCENIC: 3767 1295 0 Town Square 
 +SCENIC: 1712 3005 0 Waterfall 
++SCENIC: 5133 153 0 Wind Daemon Grotto 
++SCENIC: 5257 235 0 Wind Dragon Nest 
++SCENIC: 5161 206 0 Wind Lich Chamber 
++SCENIC: 5251 57 0 Wind Park 
++SCENIC: 5350 98 0 Wind Square East 
++SCENIC: 5214 131 0 Wind Square West 
 +SCENIC: 1443 904 0 Wind's Rest 
 +SCENIC: 1317 535 0 Yew Waterfalls 

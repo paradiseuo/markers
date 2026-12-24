@@ -24,7 +24,7 @@
 -ARMS: 1360 3759 0 Deadly Intentions 
 -ARMS: 1456 3855 0 Jhelom Armory 
 -ARMS: 1480 3856 0 Call to Arms 
--BAKER: 5351 56 0 Mage's Appetite 
+-BAKER: 5349 55 0 Mage's Appetite 
 -BAKER: 2434 436 0 Crescent Mountain Rolls 
 -BAKER: 3000 764 0 The Twisted Oven 
 -BAKER: 556 991 0 The Jolly Baker 
@@ -35,7 +35,7 @@
 -BAKER: 5746 3200 0 Nature's Best Baked Goods 
 -BAKER: 2975 3358 0 Plenty O' Dough 
 -BAKER: 1361 3734 0 Baker's Dozen 
--BANK: 5346 74 0 Wind Bank 
+-BANK: 5346 78 0 Wind Bank 
 -BANK: 2504 552 0 Bank of Minoc 
 -BANK: 2880 684 0 The Mint of Vesper 
 -BANK: 659 819 0 Abbey Banker 
@@ -133,7 +133,7 @@
 -GUILD: 2948 3349 0 Guild Hall 
 -GUILD: 1416 3708 0 Guild Hall 
 -GUILD: 1436 3748 0 Ocean's Treasure 
--HEALER: 5263 129 0 Wind Healer 
+-HEALER: 5263 128 0 Wind Healer 
 -HEALER: 2576 597 0 The Healing Hand 
 -HEALER: 2919 855 0 Healer of Vesper 
 -HEALER: 536 968 0 Healer of Yew 
@@ -149,9 +149,9 @@
 -HEALER: 2997 3428 0 Serpent's Hold Healer 
 -HEALER: 1416 3776 0 Jhelom Healer 
 -HEALER: 5191 3989 0 A Healer 
--INN: 5165 30 0 Seeker's Inn 
--INN: 5310 34 0 Bunkhouse 
--INN: 5218 175 0 Windy Inn 
+-INN: 5171 19 0 Seeker's Inn 
+-INN: 5311 34 0 Bunkhouse 
+-INN: 5215 171 0 Windy Inn 
 -INN: 2487 473 0 Miner's Rest 
 -INN: 611 819 0 Abbey Innkeeper 
 -INN: 2961 880 0 Vesper Youth Hostel 
@@ -181,14 +181,14 @@
 -JEWELER: 5662 3150 0 Strange Rocks 
 -JEWELER: 1445 3981 0 The Pearl of Jhelom 
 -LIBRARY: 5238 144 0 The Learned Mage 
--LIBRARY: 5243 179 0 Seat of Knowledge 
+-LIBRARY: 5243 178 0 Seat of Knowledge 
 -LIBRARY: 1409 1590 0 Britain Public Library 
 -LIBRARY: 1494 1715 0 The First Library of Britain 
 -LIBRARY: 3615 2473 0 Ocllo Public Library 
 -LIBRARY: 2003 2726 0 Paladin's Library 
 -LIBRARY: 1384 3776 0 Jhelom Library 
--MAGE: 5148 60 0 Wind Alchemy 
--MAGE: 5301 88 0 The Alchemist of Wind 
+-MAGE: 5151 59 0 Wind Alchemy 
+-MAGE: 5305 89 0 The Alchemist of Wind 
 -MAGE: 2892 652 0 The Bubbling Brew 
 -MAGE: 2919 671 0 The Magical Light 
 -MAGE: 4546 860 0 Encyclopedia Magicka 
@@ -210,7 +210,7 @@
 -MINERSGUILD: 1417 1578 0 Miners' Guild 
 -OTHER: 1947 2677 0 Mess Hall 
 -POINT: 5165 246 0 Entrance 
--PROVISIONER: 5154 97 0 Mage's Things 
+-PROVISIONER: 5156 96 0 Mage's Things 
 -PROVISIONER: 2453 429 0 The Old Miners' Supplies 
 -PROVISIONER: 2532 554 0 The Survival Shop 
 -PROVISIONER: 2992 639 0 The Adventurer's Supplies 
@@ -259,7 +259,7 @@
 -STABLE: 3036 3464 0 Serpent's Hold Stablery 
 -STABLE: 2905 3517 0 Serpent's Hold Stablery 
 -STABLE: 5297 4007 0 Delucia Stable 
--TAILOR: 5203 86 0 Windy Clothes 
+-TAILOR: 5202 89 0 Windy Clothes 
 -TAILOR: 2525 547 0 The Iron Scissors 
 -TAILOR: 2960 623 0 The Spinning Wheel 
 -TAILOR: 2844 884 0 The Spinning Wheel 

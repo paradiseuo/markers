@@ -1,4 +1,6 @@
 3
++POINT: 5211 22 0 From Town 
++POINT: 5204 74 0 From the Park 
 +POINT: 4539 890 0 From the Town Center 
 +POINT: 4300 992 0 From the Town Center 
 +POINT: 4671 1135 0 From the Town Center 
@@ -7,7 +9,7 @@
 +POINT: 1414 3828 0 From the South Isle or the Farms 
 +POINT: 1466 4015 0 From the Main Isle 
 +TELEPORTER: 5217 18 0 To Town 
-+TELEPORTER: 5199 71 0 To the Park 
++TELEPORTER: 5200 71 0 To the Park 
 +TELEPORTER: 4540 898 0 To the Town Center 
 +TELEPORTER: 4300 968 0 To the Town Center 
 +TELEPORTER: 2618 977 0 Gate to Buccaneer's Den 
