@@ -203,6 +203,7 @@
 -MAGE: 4684 1412 0 Southeast Spells 
 -MAGE: 1490 1551 0 The Sorcerer's Delight 
 -MAGE: 1592 1655 0 Incantations & Enchantments 
+-MAGE: 1501 1661 0 Ethereal Goods 
 -MAGE: 666 2142 0 Mystic Treasures 
 -MAGE: 605 2181 0 Mages' Menagerie 
 -MAGE: 3628 2539 0 Ocllo Reagents 
@@ -238,7 +239,6 @@
 -REAGENTS: 2994 837 0 The Magician's Friend 
 -REAGENTS: 4416 1112 0 Moonglow Reagent Shop 
 -REAGENTS: 4414 1134 0 Herbal Splendor 
--REAGENTS: 1501 1661 0 Ethereal Goods 
 -REAGENTS: 5714 3202 0 The Reagent Shop 
 -REAGENTS: 3011 3355 0 Britannian Herbs 
 -SHIPWRIGHT: 2998 813 0 The Majestic Boat 
