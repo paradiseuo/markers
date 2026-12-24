@@ -46,7 +46,6 @@
 +COTTAGE: 1542 1598 0 The Chamber of Virtue 
 +COTTAGE: 4311 985 0 The Lycaeum 
 +COTTAGE: 3780 1128 0 The Society 
-+LANDMARK: 1618 1762 0 The Watch Tower 
 +COTTAGE: 1459 1707 0 Trade District Apartments 
 +COTTAGE: 1436 3878 0 Training Room 
 +LANDMARK: 1256 867 0 Training Tower 
@@ -55,6 +54,7 @@
 +COTTAGE: 2924 980 0 Vesper Museum 
 +LANDMARK: 1411 1715 0 Watch Tower 
 +LANDMARK: 1513 1612 0 Watch Tower 
++LANDMARK: 1619 1763 0 Watch Tower 
 +COTTAGE: 5265 3939 0 Watch Tower and Keep 
 +LANDMARK: 2211 1115 0 Watchtower 
 +COTTAGE: 3617 1226 0 West Block 
