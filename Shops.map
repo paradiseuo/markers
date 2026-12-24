@@ -51,7 +51,7 @@
 -BANK: 1897 2684 0 Trinsic Royal Bank 
 -BANK: 1813 2825 0 Bank of Britannia: Trinsic Branch 
 -BANK: 5669 3131 0 Ye Olde Loan and Savings 
--BANK: 2880 3472 0 Serpent's Hold Bank 
+-BANK: 2879 3471 0 Serpent's Hold Bank 
 -BANK: 1317 3773 0 Jhelom Bank and Jeweler 
 -BANK: 5275 3977 0 Ye Olde Eleventh Bank 
 -BARD: 1455 1557 0 Lord British's Conservatory of Music 
@@ -83,7 +83,7 @@
 -BUTCHER: 3712 2652 0 Sweet Meat 
 -BUTCHER: 1991 2887 0 The Trinsic Cut 
 -BUTCHER: 5700 3279 0 The Southside Butchery 
--BUTCHER: 2912 3485 0 Serpent Hold Meats 
+-BUTCHER: 2910 3486 0 Serpent Hold Meats 
 -BUTCHER: 1456 4028 0 Finest Cuts 
 -CARPENTER: 2512 476 0 The Oak Throne 
 -CARPENTER: 2918 798 0 The Hammer and Nail 
@@ -256,7 +256,7 @@
 -STABLE: 2010 2807 0 First Trinsic Stablery 
 -STABLE: 5671 3287 0 Southside Stables 
 -STABLE: 3036 3464 0 Serpent's Hold Stablery 
--STABLE: 2905 3517 0 Serpent's Hold Stablery 
+-STABLE: 2904 3516 0 Serpent's Hold Stablery 
 -STABLE: 5297 4007 0 Delucia Stable 
 -TAILOR: 5202 89 0 Windy Clothes 
 -TAILOR: 2525 547 0 The Iron Scissors 
@@ -271,7 +271,7 @@
 -TAILOR: 3668 2588 0 A Stitch In Time 
 -TAILOR: 1981 2838 0 Adventurer's Clothing 
 -TAILOR: 5754 3273 0 Papua Tailor 
--TAILOR: 2881 3503 0 Silver Serpent Tailors 
+-TAILOR: 2880 3504 0 Silver Serpent Tailors 
 -TAILOR: 1356 3780 0 Adventurer's Needle 
 -TAILOR: 1454 4005 0 Jhelom's Fine Tailoring 
 -TAILOR: 5234 4025 0 Delucia Tailor 
@@ -306,7 +306,7 @@
 -TINKER: 2462 454 0 Gears and Gadgets 
 -TINKER: 2898 790 0 The Gadget's Corner 
 -TINKER: 5726 3243 0 Tinker's Paradise 
--TINKER: 2940 3500 0 Tinker of the Isle 
+-TINKER: 2938 3506 0 Tinker of the Isle 
 -TINKER: 1400 3808 0 Gadgets and Things 
 -TINKERSGUILD: 1422 1654 0 Tinkers' Guild 
 -TINKERSGUILD: 1848 2680 0 Tinkers' Guild 
