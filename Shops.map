@@ -105,7 +105,7 @@
 -DOCKS: 2255 1180 0 Cove Dock 
 -DOCKS: 2187 1417 0 Orc Fort Dock 
 -DOCKS: 1470 1765 0 Britain Docks 
--DOCKS: 2751 2166 0 Buccaneer's Den Docks 
+-DOCKS: 2750 2165 0 Buccaneer's Den Docks 
 -DOCKS: 660 2235 0 Skara Brae Docks 
 -DOCKS: 3678 2296 0 Magincia Docks 
 -DOCKS: 3645 2660 0 Ocllo Docks 
@@ -125,7 +125,6 @@
 -FLETCHER: 2860 810 0 The Ranger's Tool 
 -FLETCHER: 3547 1195 0 Nujel'm Bowry 
 -FLETCHER: 1470 1578 0 Quality Fletching 
--GEM: 2665 2235 0 Blacktooth 
 -GUILD: 616 980 0 Woodcutters' Guild 
 -GUILD: 1498 1518 0 Guild Hall 
 -GUILD: 1628 1664 0 Guild Hall 
@@ -300,9 +299,10 @@
 -TAVERN: 2972 3425 0 The Dog and Lion Pub 
 -TAVERN: 3012 3457 0 Fisherman's Brew 
 -TAVERN: 1452 3775 0 The Horse's Head 
+-TELEPORTER: 2665 2235 0 Blacktooth 
 -THEATER: 3739 1227 0 Nujel'm Theater 
 -THEATER: 1449 1590 0 The King's Men Theater 
--THIEVESGUILD: 2659 2196 0 Pirate's Den 
+-THIEVESGUILD: 2659 2196 0 Thieves' Guild 
 -TINKER: 2462 454 0 Gears and Gadgets 
 -TINKER: 2898 790 0 The Gadget's Corner 
 -TINKER: 5726 3243 0 Tinker's Paradise 
