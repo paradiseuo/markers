@@ -6,7 +6,7 @@
 +LANDMARK: 338 817 0 Britannia Prison 
 +COTTAGE: 2667 2087 0 Buccaneer's Bath 
 +LANDMARK: 357 887 0 Court of Truth 
-+LANDMARK: 3712 1228 0 Customs 
++LANDMARK: 3714 1381 0 Debtor's Prison 
 +COTTAGE: 635 834 0 Empath Abbey 
 +COTTAGE: 5291 1169 0 Jail 
 +COTTAGE: 1855 2769 0 Jail 
@@ -21,10 +21,13 @@
 +LANDMARK: 3651 1235 0 North Gate 
 +LANDMARK: 3688 1279 0 Nujel'm Palace 
 +COTTAGE: 3684 2476 0 Ocllo Music Hall 
++LANDMARK: 3683 1319 0 Palace Library 
++LANDMARK: 3684 1239 0 Palace Vault 
 +COTTAGE: 1541 1685 0 Senator Robin's House and Office 
 +COTTAGE: 560 2212 0 Skara Brae Town Hall 
 +COTTAGE: 1476 3984 0 South Jhelom Warehouses 
 +COTTAGE: 1538 1597 0 The Chamber of Virtue 
++COTTAGE: 3780 1128 0 The Society 
 +COTTAGE: 1619 1760 0 The Watch Tower 
 +LANDMARK: 1256 867 0 Training Tower 
 +COTTAGE: 1895 2719 0 Trinsic Meeting Hall 
