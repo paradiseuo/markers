@@ -94,7 +94,6 @@
 -CARPENTER: 632 2160 0 Builder's Delight 
 -CARPENTER: 5691 3209 0 The Carpentry House 
 -CARPENTER: 1434 3822 0 From Tree to Yew 
--CAVALRYGUILD: 1578 1558 0 Guild Hall 
 -CUSTOMS: 2943 935 0 Vesper Customs 
 -CUSTOMS: 3712 1228 0 Customs 
 -CUSTOMS: 1476 1745 0 Customs 
@@ -126,8 +125,10 @@
 -FLETCHER: 3547 1195 0 Nujel'm Bowry 
 -FLETCHER: 1470 1578 0 Quality Fletching 
 -GUILD: 616 980 0 Woodcutters' Guild 
--GUILD: 1498 1518 0 Guild Hall 
--GUILD: 1628 1664 0 Guild Hall 
+-GUILD: 1503 1519 0 Guild Hall 
+-GUILD: 1583 1559 0 Guild Hall 
+-GUILD: 1631 1663 0 Guild Hall 
+-GUILD: 1446 1665 0 Guild Hall 
 -GUILD: 1416 3708 0 Guild Hall 
 -GUILD: 1436 3748 0 Ocean's Treasure 
 -HEALER: 5263 128 0 Wind Healer 
@@ -234,7 +235,6 @@
 -REAGENTS: 1498 1659 0 Ethereal Goods 
 -REAGENTS: 5714 3202 0 The Reagent Shop 
 -REAGENTS: 3011 3355 0 Britannian Herbs 
--ROGUESGUILD: 1442 1662 0 Guild Hall 
 -SHIPWRIGHT: 2998 813 0 The Majestic Boat 
 -SHIPWRIGHT: 634 1038 0 Great Oak Vessels 
 -SHIPWRIGHT: 3700 1215 0 Seaborne Ships 
