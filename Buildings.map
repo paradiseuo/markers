@@ -18,7 +18,6 @@
 +LANDMARK: 3015 3527 0 Guard Tower 
 +LANDMARK: 3062 3342 0 Guard Tower 
 +COTTAGE: 5291 1169 0 Jail 
-+LANDMARK: 1852 2765 0 Jail 
 +COTTAGE: 1173 3637 0 Jhelom Farms 
 +COTTAGE: 1372 3852 0 Jhelom Warehouses 
 +LANDMARK: 1379 3795 0 Jhelom Watchtower 
@@ -38,6 +37,7 @@
 +COTTAGE: 3780 1128 0 The Society 
 +COTTAGE: 1619 1760 0 The Watch Tower 
 +LANDMARK: 1256 867 0 Training Tower 
++LANDMARK: 1852 2765 0 Trinsic Jail 
 +COTTAGE: 5265 3939 0 Watch Tower and Keep 
 +LANDMARK: 2211 1115 0 Watchtower 
 +COTTAGE: 3617 1226 0 West Block 
