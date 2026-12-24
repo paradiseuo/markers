@@ -5,7 +5,7 @@
 +PALM: 2382 3390 0 Bald Beach 
 +PALM: 2143 2788 0 Barrier Beach 
 +TERRAIN: 5542 2999 0 Beggar's Gorge 
-+FOREST: 5580 2890 0 Beggar's Grove 
++FOREST: 5581 2885 0 Beggar's Grove 
 +DESERT: 5470 2905 0 Beggar's Sands 
 +PLAINS: 2145 872 0 Bloody Plains 
 +SWAMP: 2034 1004 0 Bog of Desolation 
@@ -61,7 +61,7 @@
 +PALM: 5205 3104 0 Ru Beach 
 +PLAINS: 5440 3985 0 Ru Meadows 
 +TERRAIN: 5724 2923 0 Sak Teb 
-+PALM: 5966 2880 0 Sanctum Beach 
++PALM: 5960 2893 0 Sanctum Beach 
 +FOREST: 6075 3010 0 Sanctum Woods 
 +DESERT: 5752 2672 0 Serpent Flats 
 +TERRAIN: 1770 1143 0 Serpent's Pass 
@@ -74,7 +74,7 @@
 +FOREST: 1508 2327 0 Spiritwood East 
 +FOREST: 1215 2401 0 Spiritwood West 
 +PALM: 2866 2252 0 Templar Landing 
-+SCENIC: 5710 2978 0 The Burning Star 
++SCENIC: 5709 2976 0 The Burning Star 
 +SCENIC: 5808 2946 0 The Embers 
 +DESERT: 5470 2752 0 The Great Basin 
 +PALM: 5543 2618 0 The Oasis 
