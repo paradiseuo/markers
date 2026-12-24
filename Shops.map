@@ -45,7 +45,7 @@
 -BANK: 1655 1606 0 East Britain Bank 
 -BANK: 1425 1690 0 The First Bank of Britain 
 -BANK: 591 2145 0 Bank of Skara Brae 
--BANK: 2731 2192 0 A Place Fer Yer Stuff 
+-BANK: 2732 2188 0 A Place Fer Yer Stuff 
 -BANK: 3791 2255 0 Bank of Magincia 
 -BANK: 3693 2509 0 Bank of Ocllo 
 -BANK: 1897 2684 0 Trinsic Royal Bank 
@@ -60,7 +60,7 @@
 -BLACKSMITH: 3547 1187 0 Nujel'm Blacksmith 
 -BLACKSMITH: 3555 1203 0 Public Smithing 
 -BLACKSMITH: 1418 1547 0 The Hammer and Anvil 
--BLACKSMITH: 2637 2075 0 Cutlass Smithing 
+-BLACKSMITH: 2636 2084 0 Cutlass Smithing 
 -BLACKSMITH: 629 2195 0 On Guard Armoury 
 -BLACKSMITH: 3707 2247 0 The Sandy Smith 
 -BLACKSMITH: 1937 2771 0 Honorable Arms 
@@ -90,7 +90,7 @@
 -CARPENTER: 568 1012 0 Bloody Thumb Woodworks 
 -CARPENTER: 4416 1088 0 The Mage's Seat 
 -CARPENTER: 1430 1597 0 The Saw Horse 
--CARPENTER: 2627 2100 0 Violente Woodworks 
+-CARPENTER: 2628 2100 0 Violente Woodworks 
 -CARPENTER: 632 2160 0 Builder's Delight 
 -CARPENTER: 5691 3209 0 The Carpentry House 
 -CARPENTER: 1434 3822 0 From Tree to Yew 
@@ -105,7 +105,7 @@
 -DOCKS: 2255 1180 0 Cove Dock 
 -DOCKS: 2187 1417 0 Orc Fort Dock 
 -DOCKS: 1470 1765 0 Britain Docks 
--DOCKS: 2752 2155 0 Buccaneer's Den Docks 
+-DOCKS: 2751 2166 0 Buccaneer's Den Docks 
 -DOCKS: 660 2235 0 Skara Brae Docks 
 -DOCKS: 3678 2296 0 Magincia Docks 
 -DOCKS: 3645 2660 0 Ocllo Docks 
@@ -140,7 +140,7 @@
 -HEALER: 4390 1086 0 Moonglow Healer 
 -HEALER: 2244 1232 0 The Healing Hand 
 -HEALER: 1472 1607 0 Healer of Britain 
--HEALER: 2709 2130 0 Healer of Buccaneer's Den 
+-HEALER: 2708 2139 0 Healer of Buccaneer's Den 
 -HEALER: 623 2215 0 Healer of Skara Brae 
 -HEALER: 3630 2607 0 Healer of Ocllo 
 -HEALER: 1911 2805 0 Trinsic Healer 
@@ -161,7 +161,7 @@
 -INN: 1458 1525 0 The North Side Inn 
 -INN: 1585 1591 0 The Wayfarer's Inn 
 -INN: 1493 1619 0 Sweet Dreams 
--INN: 2715 2098 0 The Peg Leg Inn 
+-INN: 2720 2088 0 The Peg Leg Inn 
 -INN: 608 2247 0 The Falconer's Inn 
 -INN: 3694 2250 0 Magincia Inn 
 -INN: 3672 2616 0 The Bountiful Harvest 
@@ -220,7 +220,7 @@
 -PROVISIONER: 1469 1668 0 Britain's Premier Provisioners and Fish Shoppe 
 -PROVISIONER: 1602 1712 0 Profuse Provisions 
 -PROVISIONER: 582 2230 0 Sundry Supplies 
--PROVISIONER: 2735 2254 0 Pirate's Provisioners 
+-PROVISIONER: 2734 2254 0 Pirate's Provisioners 
 -PROVISIONER: 3636 2572 0 Last Chance Provisioners 
 -PROVISIONER: 1850 2796 0 Britannia Provisions 
 -PROVISIONER: 1852 2831 0 Red's Curious Goods 
@@ -280,7 +280,7 @@
 -TANNER: 2860 999 0 Tanner's Shop 
 -TANNER: 3547 1179 0 Nujel'm Tannery 
 -TANNER: 1431 1612 0 The Best Hides of Britain 
--TANNER: 2707 2178 0 Buccaneer's Den Leatherworks 
+-TANNER: 2708 2180 0 Buccaneer's Den Leatherworks 
 -TANNER: 3604 2610 0 Better Leather Tannery 
 -TANNER: 1991 2867 0 Trinsic Fine Skins 
 -TAVERN: 2476 400 0 The Barnacle 
@@ -292,7 +292,7 @@
 -TAVERN: 1427 1716 0 The Cat's Lair 
 -TAVERN: 1547 1768 0 The Unicorn's Horn 
 -TAVERN: 560 2179 0 The Shattered Skull 
--TAVERN: 2680 2238 0 The Pirate's Plunder 
+-TAVERN: 2680 2239 0 The Pirate's Plunder 
 -TAVERN: 3694 2259 0 Magincia Tavern 
 -TAVERN: 3670 2649 0 The Albatross 
 -TAVERN: 1935 2796 0 The Keg and Anchor 
@@ -301,7 +301,7 @@
 -TAVERN: 1452 3775 0 The Horse's Head 
 -THEATER: 3739 1227 0 Nujel'm Theater 
 -THEATER: 1449 1590 0 The King's Men Theater 
--THIEVESGUILD: 2659 2194 0 Pirate's Den 
+-THIEVESGUILD: 2659 2196 0 Pirate's Den 
 -TINKER: 2462 454 0 Gears and Gadgets 
 -TINKER: 2898 790 0 The Gadget's Corner 
 -TINKER: 5726 3243 0 Tinker's Paradise 
