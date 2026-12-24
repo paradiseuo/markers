@@ -47,7 +47,7 @@
 -BANK: 4471 1161 0 First Bank of Moonglow 
 -BANK: 2228 1199 0 Bank of Cove 
 -BANK: 3764 1319 0 Bank of Nujel'm 
--BANK: 1655 1606 0 East Britain Bank 
+-BANK: 1654 1606 0 East Britain Bank 
 -BANK: 591 2145 0 Bank of Skara Brae 
 -BANK: 2732 2188 0 A Place Fer Yer Stuff 
 -BANK: 3791 2255 0 Bank of Magincia 
@@ -162,7 +162,7 @@
 -INN: 4396 1163 0 The Scholar's Inn 
 -INN: 3734 1315 0 Restful Slumber 
 -INN: 1464 1519 0 The North Side Inn 
--INN: 1587 1591 0 The Wayfarer's Inn 
+-INN: 1588 1592 0 The Wayfarer's Inn 
 -INN: 1498 1617 0 Sweet Dreams 
 -INN: 2720 2088 0 The Peg Leg Inn 
 -INN: 608 2247 0 The Falconer's Inn 
@@ -201,7 +201,7 @@
 -MAGE: 4625 1205 0 Rooftop Brews 
 -MAGE: 4684 1412 0 Southeast Spells 
 -MAGE: 1490 1551 0 The Sorcerer's Delight 
--MAGE: 1590 1654 0 Incantations & Enchantments 
+-MAGE: 1592 1655 0 Incantations & Enchantments 
 -MAGE: 666 2142 0 Mystic Treasures 
 -MAGE: 605 2181 0 Mages' Menagerie 
 -MAGE: 3628 2539 0 Ocllo Reagents 
@@ -270,7 +270,7 @@
 -TAILOR: 4456 1064 0 Scholar's Cut 
 -TAILOR: 3768 1264 0 Tailor of the Isle 
 -TAILOR: 1391 1594 0 Lord British's Tailor 
--TAILOR: 1547 1655 0 The Right Fit 
+-TAILOR: 1555 1659 0 The Right Fit 
 -TAILOR: 1471 1689 0 The Lord's Clothiers 
 -TAILOR: 650 2182 0 Shear Pleasure 
 -TAILOR: 3668 2588 0 A Stitch In Time 
@@ -292,7 +292,7 @@
 -TAVERN: 2900 909 0 The Marsh Hall 
 -TAVERN: 3769 1227 0 Mystical Spirits 
 -TAVERN: 3739 1259 0 The Silver Bow 
--TAVERN: 1620 1586 0 The Salty Dog 
+-TAVERN: 1620 1585 0 The Salty Dog 
 -TAVERN: 560 2179 0 The Shattered Skull 
 -TAVERN: 2680 2239 0 The Pirate's Plunder 
 -TAVERN: 3694 2259 0 Magincia Tavern 
