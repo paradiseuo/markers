@@ -6,7 +6,7 @@
 +FISHERMANSGUILD: 4552 2299 0 Fishmonger 
 -TAVERN: 1497 1687 0 The Blue Boar 
 -TAVERN: 1427 1723 0 The Cat's Lair 
--TAVERN: 1551 1767 0 The Unicorn's Horn 
+-TAVERN: 1552 1767 0 The Unicorn's Horn 
 +TAVERN: 4543 2302 0 Winds Tavern 
 -ARMS: 2532 576 0 Warrior's Battle Gear 
 -ARMS: 2836 804 0 Warrior's Companion 
@@ -14,7 +14,7 @@
 -ARMS: 4390 1114 0 The Mighty Axe 
 -ARMS: 4440 1161 0 Second Defense Armory 
 -ARMS: 2216 1168 0 The Warrior's Supplies 
--ARMS: 1367 1577 0 The Lord's Arms 
+-ARMS: 1368 1575 0 The Lord's Arms 
 -ARMS: 1484 1585 0 Strength and Steel 
 -ARMS: 1443 1649 0 Heavy Metal Armorer 
 -ARMS: 1635 1699 0 Artistic Armour 
@@ -34,7 +34,7 @@
 -BAKER: 3000 764 0 The Twisted Oven 
 -BAKER: 556 991 0 The Jolly Baker 
 -BAKER: 4390 1066 0 Mage's Bread 
--BAKER: 1453 1611 0 Good Eats 
+-BAKER: 1453 1613 0 Good Eats 
 -BAKER: 3612 2572 0 Now You're Cookin' 
 -BAKER: 1883 2807 0 Baked Delights 
 -BAKER: 5746 3200 0 Nature's Best Baked Goods 
@@ -47,7 +47,7 @@
 -BANK: 4471 1161 0 First Bank of Moonglow 
 -BANK: 2228 1199 0 Bank of Cove 
 -BANK: 3764 1319 0 Bank of Nujel'm 
--BANK: 1655 1606 0 East Britain Bank 
+-BANK: 1654 1606 0 East Britain Bank 
 -BANK: 591 2145 0 Bank of Skara Brae 
 -BANK: 2732 2188 0 A Place Fer Yer Stuff 
 -BANK: 3791 2255 0 Bank of Magincia 
@@ -58,7 +58,7 @@
 -BANK: 2879 3471 0 Serpent's Hold Bank 
 -BANK: 1317 3773 0 Jhelom Bank and Jeweler 
 -BANK: 5275 3977 0 Ye Olde Eleventh Bank 
--BARD: 1455 1557 0 Lord British's Conservatory of Music 
+-BARD: 1455 1556 0 Lord British's Conservatory of Music 
 -BEEKEEPER: 2957 706 0 The Busy Bees 
 -BLACKSMITH: 2471 563 0 The Forgery 
 -BLACKSMITH: 3547 1187 0 Nujel'm Blacksmith 
@@ -92,7 +92,7 @@
 -CARPENTER: 2918 798 0 The Hammer and Nail 
 -CARPENTER: 568 1012 0 Bloody Thumb Woodworks 
 -CARPENTER: 4416 1088 0 The Mage's Seat 
--CARPENTER: 1433 1595 0 The Saw Horse 
+-CARPENTER: 1434 1596 0 The Saw Horse 
 -CARPENTER: 2628 2100 0 Violente Woodworks 
 -CARPENTER: 632 2160 0 Builder's Delight 
 -CARPENTER: 5691 3209 0 The Carpentry House 
@@ -106,7 +106,8 @@
 -DOCKS: 4406 1034 0 Moonglow Docks 
 -DOCKS: 2255 1180 0 Cove Dock 
 -DOCKS: 2187 1417 0 Orc Fort Dock 
--DOCKS: 1470 1765 0 Britain Docks 
+-DOCKS: 1483 1756 0 Britain Public Docks 
+-DOCKS: 1440 1763 0 Britain Private Docks 
 -DOCKS: 2750 2165 0 Buccaneer's Den Docks 
 -DOCKS: 660 2235 0 Skara Brae Docks 
 -DOCKS: 3678 2296 0 Magincia Docks 
@@ -161,7 +162,7 @@
 -INN: 4396 1163 0 The Scholar's Inn 
 -INN: 3734 1315 0 Restful Slumber 
 -INN: 1464 1519 0 The North Side Inn 
--INN: 1587 1591 0 The Wayfarer's Inn 
+-INN: 1588 1592 0 The Wayfarer's Inn 
 -INN: 1498 1617 0 Sweet Dreams 
 -INN: 2720 2088 0 The Peg Leg Inn 
 -INN: 608 2247 0 The Falconer's Inn 
@@ -176,7 +177,7 @@
 -JEWELER: 2455 487 0 The Gem Factory 
 -JEWELER: 2877 722 0 The Shimmering Jewel 
 -JEWELER: 3776 1168 0 Jewel of the Isle 
--JEWELER: 1655 1639 0 A Girl's Best Friend 
+-JEWELER: 1656 1640 0 A Girl's Best Friend 
 -JEWELER: 1453 1685 0 Premier Gems 
 -JEWELER: 1898 2807 0 The Pearl of Trinsic 
 -JEWELER: 5662 3150 0 Strange Rocks 
@@ -186,6 +187,8 @@
 -LIBRARY: 5238 144 0 The Learned Mage 
 -LIBRARY: 5243 178 0 Seat of Knowledge 
 -LIBRARY: 1412 1599 0 Britain Public Library 
+-LIBRARY: 1351 1651 0 Royal Library 
+-LIBRARY: 1576 1704 0 Sage Advice 
 -LIBRARY: 1495 1717 0 The First Library of Britain 
 -LIBRARY: 3615 2473 0 Ocllo Public Library 
 -LIBRARY: 2003 2720 0 Paladin's Library 
@@ -199,7 +202,7 @@
 -MAGE: 4625 1205 0 Rooftop Brews 
 -MAGE: 4684 1412 0 Southeast Spells 
 -MAGE: 1490 1551 0 The Sorcerer's Delight 
--MAGE: 1590 1654 0 Incantations & Enchantments 
+-MAGE: 1592 1655 0 Incantations & Enchantments 
 -MAGE: 666 2142 0 Mystic Treasures 
 -MAGE: 605 2181 0 Mages' Menagerie 
 -MAGE: 3628 2539 0 Ocllo Reagents 
@@ -220,8 +223,8 @@
 -PROVISIONER: 2844 868 0 The Adventurer's Friend 
 -PROVISIONER: 4415 1064 0 The Scholar's Goods 
 -PROVISIONER: 2216 1192 0 The Farmer's Market 
--PROVISIONER: 1475 1669 0 Britain's Premier Provisioners and Fish Shoppe 
--PROVISIONER: 1602 1712 0 Profuse Provisions 
+-PROVISIONER: 1476 1669 0 Britain's Premier Provisioners and Fish Shoppe 
+-PROVISIONER: 1605 1709 0 Profuse Provisions 
 -PROVISIONER: 582 2230 0 Sundry Supplies 
 -PROVISIONER: 2734 2254 0 Pirate's Provisioners 
 -PROVISIONER: 3636 2572 0 Last Chance Provisioners 
@@ -251,7 +254,8 @@
 -STABLE: 2527 375 0 Stables 
 -STABLE: 2874 662 0 Vesper Stallions 
 -STABLE: 1517 1545 0 The Bucking Horse Stables 
--STABLE: 1388 1651 0 The Stables 
+-STABLE: 1509 1567 0 Britannia Animal Care 
+-STABLE: 1389 1651 0 King's Reins 
 -STABLE: 1295 1767 0 Sosarian Steeds 
 -STABLE: 574 2121 0 Beasts of Burden 
 -STABLE: 1823 2737 0 Trinsic Stablery 
@@ -266,8 +270,8 @@
 -TAILOR: 2844 884 0 The Spinning Wheel 
 -TAILOR: 4456 1064 0 Scholar's Cut 
 -TAILOR: 3768 1264 0 Tailor of the Isle 
--TAILOR: 1388 1595 0 Lord British's Tailor 
--TAILOR: 1547 1655 0 The Right Fit 
+-TAILOR: 1391 1594 0 Lord British's Tailor 
+-TAILOR: 1555 1659 0 The Right Fit 
 -TAILOR: 1471 1689 0 The Lord's Clothiers 
 -TAILOR: 650 2182 0 Shear Pleasure 
 -TAILOR: 3668 2588 0 A Stitch In Time 
@@ -281,7 +285,7 @@
 -TANNER: 516 991 0 The Tanned Hide 
 -TANNER: 2860 999 0 Tanner's Shop 
 -TANNER: 3547 1179 0 Nujel'm Tannery 
--TANNER: 1433 1611 0 The Best Hides of Britain 
+-TANNER: 1434 1612 0 The Best Hides of Britain 
 -TANNER: 2708 2180 0 Buccaneer's Den Leatherworks 
 -TANNER: 3604 2610 0 Better Leather Tannery 
 -TANNER: 1990 2867 0 Trinsic Fine Skins 
@@ -289,7 +293,7 @@
 -TAVERN: 2900 909 0 The Marsh Hall 
 -TAVERN: 3769 1227 0 Mystical Spirits 
 -TAVERN: 3739 1259 0 The Silver Bow 
--TAVERN: 1620 1586 0 The Salty Dog 
+-TAVERN: 1620 1585 0 The Salty Dog 
 -TAVERN: 560 2179 0 The Shattered Skull 
 -TAVERN: 2680 2239 0 The Pirate's Plunder 
 -TAVERN: 3694 2259 0 Magincia Tavern 
@@ -299,7 +303,7 @@
 -TAVERN: 3014 3457 0 Fisherman's Brew 
 -TAVERN: 1452 3775 0 The Horse's Head 
 -THEATER: 3739 1227 0 Nujel'm Theater 
--THEATER: 1453 1588 0 The King's Men Theater 
+-THEATER: 1454 1585 0 The King's Men Theater 
 -THIEVESGUILD: 2659 2196 0 Thieves' Guild 
 -TINKER: 2462 454 0 Gears and Gadgets 
 -TINKER: 2898 790 0 The Gadget's Corner 
