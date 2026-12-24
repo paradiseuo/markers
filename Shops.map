@@ -19,7 +19,7 @@
 -ARMS: 3640 2596 0 Hammer and Steel Smithy 
 -ARMS: 1895 2653 0 Shining Path Armory 
 -ARMS: 5805 3300 0 The Revenge Shoppe 
--ARMS: 3018 3433 0 Serpent's Arms 
+-ARMS: 3016 3432 0 Serpent's Arms 
 -ARMS: 1440 3720 0 Second Skin 
 -ARMS: 1360 3759 0 Deadly Intentions 
 -ARMS: 1456 3855 0 Jhelom Armory 
@@ -64,7 +64,7 @@
 -BLACKSMITH: 629 2195 0 On Guard Armoury 
 -BLACKSMITH: 3707 2247 0 The Sandy Smith 
 -BLACKSMITH: 1937 2771 0 Honorable Arms 
--BLACKSMITH: 3007 3408 0 Blacksmith 
+-BLACKSMITH: 3008 3408 0 Blacksmith 
 -BLACKSMITH: 1395 3708 0 First Defense 
 -BLACKSMITH: 1420 3852 0 Warrior's Bounty 
 -BLACKSMITH: 5225 4000 0 Zoot's Hammer 
@@ -72,7 +72,7 @@
 -BOWYER: 568 968 0 The Sturdy Bow 
 -BOWYER: 624 1148 0 Great Oak Bowyer 
 -BOWYER: 592 2208 0 Bloody Bowman 
--BOWYER: 3054 3369 0 Silver Serpent Bows 
+-BOWYER: 3052 3367 0 Silver Serpent Bows 
 -BUTCHER: 2438 409 0 The Slaughtered Cow 
 -BUTCHER: 2992 780 0 The Butcher's Knife 
 -BUTCHER: 536 1012 0 Yew's Finest Cuts 
@@ -112,7 +112,7 @@
 -DOCKS: 2072 2856 0 Trinsic Docks 
 -DOCKS: 5839 3256 0 Papua dock 
 -DOCKS: 2940 3410 0 North Docks 
--DOCKS: 3001 3466 0 South Dock 
+-DOCKS: 2991 3452 0 South Dock 
 -DOCKS: 1127 3688 0 North Jhelom Docks 
 -DOCKS: 1495 3694 0 Jhelom East Docks 
 -DOCKS: 1372 3900 0 Jhelom West Docks 
@@ -145,7 +145,7 @@
 -HEALER: 3630 2607 0 Healer of Ocllo 
 -HEALER: 1911 2805 0 Trinsic Healer 
 -HEALER: 5737 3222 0 The Healing Hand 
--HEALER: 2997 3428 0 Serpent's Hold Healer 
+-HEALER: 2996 3431 0 Serpent's Hold Healer 
 -HEALER: 1416 3776 0 Jhelom Healer 
 -HEALER: 5191 3989 0 A Healer 
 -INN: 5171 19 0 Seeker's Inn 
@@ -225,7 +225,7 @@
 -PROVISIONER: 1850 2796 0 Britannia Provisions 
 -PROVISIONER: 1852 2831 0 Red's Curious Goods 
 -PROVISIONER: 5737 3262 0 Adventure Outfitters 
--PROVISIONER: 3008 3389 0 Supplies 
+-PROVISIONER: 3008 3388 0 Supplies 
 -PROVISIONER: 1443 3797 0 Needful Things 
 -PROVISIONER: 5219 4012 0 The Supply Depot 
 -REAGENTS: 5215 117 0 Magical Supplies 
@@ -255,7 +255,7 @@
 -STABLE: 1822 2739 0 Trinsic Stablery 
 -STABLE: 2010 2807 0 First Trinsic Stablery 
 -STABLE: 5671 3287 0 Southside Stables 
--STABLE: 3036 3464 0 Serpent's Hold Stablery 
+-STABLE: 3032 3471 0 Serpent's Hold Stablery 
 -STABLE: 2904 3516 0 Serpent's Hold Stablery 
 -STABLE: 5297 4007 0 Delucia Stable 
 -TAILOR: 5202 89 0 Windy Clothes 
@@ -296,8 +296,8 @@
 -TAVERN: 3694 2259 0 Magincia Tavern 
 -TAVERN: 3670 2649 0 The Albatross 
 -TAVERN: 1935 2796 0 The Keg and Anchor 
--TAVERN: 2972 3425 0 The Dog and Lion Pub 
--TAVERN: 3012 3457 0 Fisherman's Brew 
+-TAVERN: 2972 3424 0 The Dog and Lion Pub 
+-TAVERN: 3014 3457 0 Fisherman's Brew 
 -TAVERN: 1452 3775 0 The Horse's Head 
 -TELEPORTER: 2665 2235 0 Blacktooth 
 -TELEPORTER: 2957 3446 0 Quartermaster 
