@@ -247,7 +247,7 @@
 -REAGENTS: 5713 3202 0 The Reagent Shop 
 -REAGENTS: 3011 3355 0 Britannian Herbs 
 -SAILORSGUILD: 2960 815 0 Explorers' Guild 
--SAILORSGUILD: 2028 2843 0 Explorers' Guild 
+-SAILORSGUILD: 2024 2836 0 Explorers' Guild 
 -SAILORSGUILD: 1436 3748 0 Explorers' Guild 
 -SHIPWRIGHT: 2998 813 0 The Majestic Boat 
 -SHIPWRIGHT: 634 1038 0 Great Oak Vessels 
@@ -256,6 +256,7 @@
 -SHIPWRIGHT: 3670 2259 0 The Furled Sail 
 -SHIPWRIGHT: 602 2278 0 Superior Ships 
 -SHIPWRIGHT: 3634 2638 0 Anchors Aweigh 
+-SHIPWRIGHT: 2028 2849 0 Trinsic Vessels 
 -SHIPWRIGHT: 5806 3272 0 Pier 39 
 -SHIPWRIGHT: 1453 3741 0 Sailor's Keeper 
 -STABLE: 2527 375 0 Stables 
