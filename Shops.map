@@ -8,6 +8,9 @@
 -TAVERN: 1427 1723 0 The Cat's Lair 
 -TAVERN: 1552 1767 0 The Unicorn's Horn 
 +TAVERN: 4543 2302 0 Winds Tavern 
+-ARMOURERSGUILD: 1476 1596 0 Guardians' Guild 
+-ARMOURERSGUILD: 2841 907 0 Guardians' Guild 
+-ARMOURERSGUILD: 2019 2747 0 Guardians' Guild 
 -ARMS: 2532 576 0 Warrior's Battle Gear 
 -ARMS: 2836 804 0 Warrior's Companion 
 -ARMS: 2867 853 0 The Ironworks 
@@ -59,6 +62,9 @@
 -BANK: 1317 3773 0 Jhelom Bank and Jeweler 
 -BANK: 5272 3981 0 Ye Olde Eleventh Bank 
 -BARD: 1455 1556 0 Lord British's Conservatory of Music 
+-BARDICGUILD: 2888 744 0 Bards' Guild 
+-BARDICGUILD: 3740 1195 0 Bards' Guild 
+-BARDICGUILD: 3668 2532 0 Bards' Guild 
 -BEEKEEPER: 2957 706 0 The Busy Bees 
 -BLACKSMITH: 2471 563 0 The Forgery 
 -BLACKSMITH: 3547 1187 0 Nujel'm Blacksmith 
@@ -71,7 +77,9 @@
 -BLACKSMITH: 1395 3708 0 Bellows Below 
 -BLACKSMITH: 1420 3852 0 Warrior's Bounty 
 -BLACKSMITH: 5227 4004 0 Zoot's Hammer 
--BLACKSMITHSGUILD: 1351 1779 0 Blacksmiths' Guild 
+-BLACKSMITHSGUILD: 2503 429 0 Smiths' Guild 
+-BLACKSMITHSGUILD: 2855 734 0 Smiths' Guild 
+-BLACKSMITHSGUILD: 1423 1579 0 Smiths' Guild 
 -BOWYER: 568 968 0 The Sturdy Bow 
 -BOWYER: 624 1148 0 Great Oak Bowyer 
 -BOWYER: 592 2208 0 Bloody Bowman 
@@ -97,6 +105,9 @@
 -CARPENTER: 632 2160 0 Builder's Delight 
 -CARPENTER: 5695 3209 0 The Carpentry House 
 -CARPENTER: 1434 3822 0 From Tree to Yew 
+-CAVALRYGUILD: 1584 1560 0 Tamers' Guild 
+-CAVALRYGUILD: 561 2147 0 Tamers' Guild 
+-CAVALRYGUILD: 3667 2506 0 Tamers' Guild 
 -CUSTOMS: 2943 935 0 Vesper Customs 
 -CUSTOMS: 3712 1228 0 Customs 
 -CUSTOMS: 1477 1743 0 Customs 
@@ -124,17 +135,9 @@
 -FARMERSMARKET: 4480 1084 0 Farmer's Market 
 -FARMERSMARKET: 612 2160 0 Farmer's Market 
 -FARMERSMARKET: 1392 3828 0 Farmer's Market 
--FISHERMANSGUILD: 2960 815 0 Fishers' Guild 
 -FLETCHER: 2860 810 0 The Ranger's Tool 
 -FLETCHER: 3547 1195 0 Nujel'm Bowry 
 -FLETCHER: 1473 1582 0 Quality Fletching 
--GUILD: 616 980 0 Woodcutters' Guild 
--GUILD: 1503 1519 0 Guild Hall 
--GUILD: 1583 1559 0 Guild Hall 
--GUILD: 1631 1663 0 Guild Hall 
--GUILD: 1446 1665 0 Guild Hall 
--GUILD: 1416 3708 0 Guild Hall 
--GUILD: 1436 3748 0 Ocean's Treasure 
 -HEALER: 5263 128 0 Wind Healer 
 -HEALER: 2576 597 0 The Healing Hand 
 -HEALER: 2919 855 0 Healer of Vesper 
@@ -196,8 +199,6 @@
 -MAGE: 5151 59 0 Wind Alchemy 
 -MAGE: 5305 89 0 The Alchemist of Wind 
 -MAGE: 2892 652 0 The Bubbling Brew 
--MAGE: 2919 671 0 The Magical Light 
--MAGE: 4546 860 0 Encyclopedia Magicka 
 -MAGE: 4455 1084 0 Moonglow's Finest Alchemy 
 -MAGE: 4625 1205 0 Rooftop Brews 
 -MAGE: 4684 1412 0 Southeast Spells 
@@ -206,15 +207,17 @@
 -MAGE: 1501 1661 0 Ethereal Goods 
 -MAGE: 666 2142 0 Mystic Treasures 
 -MAGE: 605 2181 0 Mages' Menagerie 
--MAGE: 3628 2539 0 Ocllo Reagents 
 -MAGE: 1845 2710 0 Encyclopedia Magicka 
 -MAGE: 5729 3193 0 Tricks of the Trade 
 -MAGE: 3003 3355 0 Serpent's Spells 
 -MAGE: 5295 3977 0 Hut of Magics 
 -MAGE: 1426 3982 0 Jhelom Mage 
--MERCHANTSGUILD: 1475 1595 0 Merchants' Guild 
--MINERSGUILD: 2503 429 0 Miners' Guild 
--MINERSGUILD: 1422 1579 0 Miners' Guild 
+-MAGESGUILD: 4546 860 0 Mages' Guild 
+-MAGESGUILD: 1504 1520 0 Mages' Guild 
+-MAGESGUILD: 3628 2539 0 Mages' Guild 
+-MERCHANTSGUILD: 616 980 0 Woodworkers' Guild 
+-MERCHANTSGUILD: 1352 1778 0 Woodworkers' Guild 
+-MERCHANTSGUILD: 1892 2835 0 Woodworkers' Guild 
 -POINT: 5165 246 0 Entrance 
 -PROVISIONER: 5156 96 0 Mage's Things 
 -PROVISIONER: 2453 429 0 The Old Miners' Supplies 
@@ -241,6 +244,9 @@
 -REAGENTS: 4414 1134 0 Herbal Splendor 
 -REAGENTS: 5713 3202 0 The Reagent Shop 
 -REAGENTS: 3011 3355 0 Britannian Herbs 
+-SAILORSGUILD: 2960 815 0 Explorers' Guild 
+-SAILORSGUILD: 2028 2843 0 Explorers' Guild 
+-SAILORSGUILD: 1436 3748 0 Explorers' Guild 
 -SHIPWRIGHT: 2998 813 0 The Majestic Boat 
 -SHIPWRIGHT: 634 1038 0 Great Oak Vessels 
 -SHIPWRIGHT: 3700 1215 0 Seaborne Ships 
@@ -248,7 +254,6 @@
 -SHIPWRIGHT: 3670 2259 0 The Furled Sail 
 -SHIPWRIGHT: 602 2278 0 Superior Ships 
 -SHIPWRIGHT: 3634 2638 0 Anchors Aweigh 
--SHIPWRIGHT: 2028 2843 0 Sons Of The Sea 
 -SHIPWRIGHT: 5806 3272 0 Pier 39 
 -SHIPWRIGHT: 1453 3741 0 Sailor's Keeper 
 -STABLE: 2527 375 0 Stables 
@@ -304,12 +309,24 @@
 -TAVERN: 1452 3775 0 The Horse's Head 
 -THEATER: 3739 1227 0 Nujel'm Theater 
 -THEATER: 1454 1585 0 The King's Men Theater 
--THIEVESGUILD: 2659 2196 0 Thieves' Guild 
+-THIEVESGUILD: 2907 709 0 Thieves' Guild 
+-THIEVESGUILD: 1448 1665 0 Thieves' Guild 
+-THIEVESGUILD: 1416 3708 0 Thieves' Guild 
 -TINKER: 2462 454 0 Gears and Gadgets 
 -TINKER: 2898 790 0 The Gadget's Corner 
 -TINKER: 5727 3244 0 Tinker's Paradise 
 -TINKER: 2938 3506 0 Tinker of the Isle 
 -TINKER: 1400 3808 0 Gadgets and Things 
+-TINKERSGUILD: 2919 671 0 Scholars' Guild 
+-TINKERSGUILD: 4478 1126 0 Scholars' Guild 
 -TINKERSGUILD: 1426 1655 0 Tinkers' Guild 
--WARRIORSGUILD: 1342 1735 0 The Warriors' Guild 
+-TINKERSGUILD: 1632 1664 0 Scholars' Guild 
 -ARCHERSGUILD: 747 2144 0 Rangers' Guild 
+-WARRIORSGUILD: 2482 429 0 Warriors' Guild 
+-WARRIORSGUILD: 1343 1735 0 Warriors' Guild 
+-WARRIORSGUILD: 1364 3704 0 Warriors' Guild 
+-WEAPONSGUILD: 3769 1190 0 Duelists' Guild 
+-WEAPONSGUILD: 1938 2738 0 Duelists' Guild 
+-WEAPONSGUILD: 1436 3878 0 Duelists' Guild 
+-ARCHERSGUILD: 1850 2680 0 Rangers' Guild 
+-ARCHERSGUILD: 2844 944 0 Rangers' Guild 
