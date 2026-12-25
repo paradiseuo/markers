@@ -11,6 +11,7 @@
 +LANDMARK: 357 887 0 Court of Truth 
 +LANDMARK: 3714 1381 0 Debtor's Prison 
 +LANDMARK: 5311 3972 0 Delucia East Gate 
++LANDMARK: 5264 3939 0 Delucia Keep 
 +LANDMARK: 5250 3931 0 Delucia North Gate 
 +LANDMARK: 5285 4057 0 Delucia South Gate 
 +LANDMARK: 5208 3946 0 Delucia West Gate 
@@ -74,7 +75,6 @@
 +LANDMARK: 1411 1715 0 Watch Tower 
 +LANDMARK: 1513 1612 0 Watch Tower 
 +LANDMARK: 1619 1763 0 Watch Tower 
-+COTTAGE: 5265 3939 0 Watch Tower and Keep 
 +LANDMARK: 2211 1115 0 Watchtower 
 +COTTAGE: 3617 1226 0 West Block 
 +COTTAGE: 616 883 0 Ye Olde Winery 
