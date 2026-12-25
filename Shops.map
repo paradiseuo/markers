@@ -199,6 +199,7 @@
 -MAGE: 5151 59 0 Wind Alchemy 
 -MAGE: 5305 89 0 The Alchemist of Wind 
 -MAGE: 2892 652 0 The Bubbling Brew 
+-MAGE: 2915 675 0 The Magical Light 
 -MAGE: 4455 1084 0 Moonglow's Finest Alchemy 
 -MAGE: 4625 1205 0 Rooftop Brews 
 -MAGE: 4684 1412 0 Southeast Spells 
@@ -207,6 +208,7 @@
 -MAGE: 1501 1661 0 Ethereal Goods 
 -MAGE: 666 2142 0 Mystic Treasures 
 -MAGE: 605 2181 0 Mages' Menagerie 
+-MAGE: 3633 2547 0 Ocllo Magicks 
 -MAGE: 1845 2710 0 Encyclopedia Magicka 
 -MAGE: 5729 3193 0 Tricks of the Trade 
 -MAGE: 3003 3355 0 Serpent's Spells 
@@ -214,7 +216,7 @@
 -MAGE: 1426 3982 0 Jhelom Mage 
 -MAGESGUILD: 4546 860 0 Mages' Guild 
 -MAGESGUILD: 1504 1520 0 Mages' Guild 
--MAGESGUILD: 3628 2539 0 Mages' Guild 
+-MAGESGUILD: 3633 2532 0 Mages' Guild 
 -MERCHANTSGUILD: 616 980 0 Woodworkers' Guild 
 -MERCHANTSGUILD: 1352 1778 0 Woodworkers' Guild 
 -MERCHANTSGUILD: 1892 2835 0 Woodworkers' Guild 
@@ -314,12 +316,12 @@
 -THIEVESGUILD: 1416 3708 0 Thieves' Guild 
 -TINKER: 2462 454 0 Gears and Gadgets 
 -TINKER: 2898 790 0 The Gadget's Corner 
+-TINKER: 1426 1655 0 Tinker Bells 
 -TINKER: 5727 3244 0 Tinker's Paradise 
 -TINKER: 2938 3506 0 Tinker of the Isle 
 -TINKER: 1400 3808 0 Gadgets and Things 
--TINKERSGUILD: 2919 671 0 Scholars' Guild 
+-TINKERSGUILD: 2923 667 0 Scholars' Guild 
 -TINKERSGUILD: 4478 1126 0 Scholars' Guild 
--TINKERSGUILD: 1426 1655 0 Tinkers' Guild 
 -TINKERSGUILD: 1632 1664 0 Scholars' Guild 
 -ARCHERSGUILD: 747 2144 0 Rangers' Guild 
 -WARRIORSGUILD: 2482 429 0 Warriors' Guild 
