@@ -72,7 +72,7 @@
 -BLACKSMITH: 1395 3708 0 Bellows Below 
 -BLACKSMITH: 1420 3852 0 Warrior's Bounty 
 -BLACKSMITH: 5227 4004 0 Zoot's Hammer 
--BLACKSMITHSGUILD: 1352 1778 0 Smiths' Guild 
+-BLACKSMITHSGUILD: 1423 1579 0 Smiths' Guild 
 -BOWYER: 568 968 0 The Sturdy Bow 
 -BOWYER: 624 1148 0 Great Oak Bowyer 
 -BOWYER: 592 2208 0 Bloody Bowman 
@@ -211,7 +211,7 @@
 -MAGE: 5295 3977 0 Hut of Magics 
 -MAGE: 1426 3982 0 Jhelom Mage 
 -MAGESGUILD: 1504 1520 0 Mages' Guild 
--MERCHANTSGUILD: 1423 1579 0 Woodworkers' Guild 
+-MERCHANTSGUILD: 1352 1778 0 Woodworkers' Guild 
 -MINERSGUILD: 2503 429 0 Miners' Guild 
 -POINT: 5165 246 0 Entrance 
 -PROVISIONER: 5156 96 0 Mage's Things 
@@ -312,5 +312,6 @@
 -TINKERSGUILD: 1426 1655 0 Tinkers' Guild 
 -TINKERSGUILD: 1632 1664 0 Scholars' Guild 
 -ARCHERSGUILD: 747 2144 0 Rangers' Guild 
+-WARRIORSGUILD: 2482 429 0 Warriors' Guild 
 -WARRIORSGUILD: 1343 1735 0 Warriors' Guild 
 -WARRIORSGUILD: 1364 3704 0 Warriors' Guild 
