@@ -8,6 +8,7 @@
 -TAVERN: 1427 1723 0 The Cat's Lair 
 -TAVERN: 1552 1767 0 The Unicorn's Horn 
 +TAVERN: 4543 2302 0 Winds Tavern 
+-ARMOURERSGUILD: 1476 1596 0 Guardians' Guild 
 -ARMS: 2532 576 0 Warrior's Battle Gear 
 -ARMS: 2836 804 0 Warrior's Companion 
 -ARMS: 2867 853 0 The Ironworks 
@@ -71,7 +72,7 @@
 -BLACKSMITH: 1395 3708 0 Bellows Below 
 -BLACKSMITH: 1420 3852 0 Warrior's Bounty 
 -BLACKSMITH: 5227 4004 0 Zoot's Hammer 
--BLACKSMITHSGUILD: 1351 1779 0 Blacksmiths' Guild 
+-BLACKSMITHSGUILD: 1352 1778 0 Smiths' Guild 
 -BOWYER: 568 968 0 The Sturdy Bow 
 -BOWYER: 624 1148 0 Great Oak Bowyer 
 -BOWYER: 592 2208 0 Bloody Bowman 
@@ -97,6 +98,7 @@
 -CARPENTER: 632 2160 0 Builder's Delight 
 -CARPENTER: 5695 3209 0 The Carpentry House 
 -CARPENTER: 1434 3822 0 From Tree to Yew 
+-CAVALRYGUILD: 1584 1560 0 Tamers' Guild 
 -CUSTOMS: 2943 935 0 Vesper Customs 
 -CUSTOMS: 3712 1228 0 Customs 
 -CUSTOMS: 1477 1743 0 Customs 
@@ -129,10 +131,6 @@
 -FLETCHER: 3547 1195 0 Nujel'm Bowry 
 -FLETCHER: 1473 1582 0 Quality Fletching 
 -GUILD: 616 980 0 Woodcutters' Guild 
--GUILD: 1503 1519 0 Guild Hall 
--GUILD: 1583 1559 0 Guild Hall 
--GUILD: 1631 1663 0 Guild Hall 
--GUILD: 1446 1665 0 Guild Hall 
 -GUILD: 1416 3708 0 Guild Hall 
 -GUILD: 1436 3748 0 Ocean's Treasure 
 -HEALER: 5263 128 0 Wind Healer 
@@ -212,9 +210,9 @@
 -MAGE: 3003 3355 0 Serpent's Spells 
 -MAGE: 5295 3977 0 Hut of Magics 
 -MAGE: 1426 3982 0 Jhelom Mage 
--MERCHANTSGUILD: 1475 1595 0 Merchants' Guild 
+-MAGESGUILD: 1504 1520 0 Mages' Guild 
+-MERCHANTSGUILD: 1423 1579 0 Woodworkers' Guild 
 -MINERSGUILD: 2503 429 0 Miners' Guild 
--MINERSGUILD: 1422 1579 0 Miners' Guild 
 -POINT: 5165 246 0 Entrance 
 -PROVISIONER: 5156 96 0 Mage's Things 
 -PROVISIONER: 2453 429 0 The Old Miners' Supplies 
@@ -304,6 +302,7 @@
 -TAVERN: 1452 3775 0 The Horse's Head 
 -THEATER: 3739 1227 0 Nujel'm Theater 
 -THEATER: 1454 1585 0 The King's Men Theater 
+-THIEVESGUILD: 1448 1665 0 Thieves' Guild 
 -THIEVESGUILD: 2659 2196 0 Thieves' Guild 
 -TINKER: 2462 454 0 Gears and Gadgets 
 -TINKER: 2898 790 0 The Gadget's Corner 
@@ -311,5 +310,7 @@
 -TINKER: 2938 3506 0 Tinker of the Isle 
 -TINKER: 1400 3808 0 Gadgets and Things 
 -TINKERSGUILD: 1426 1655 0 Tinkers' Guild 
--WARRIORSGUILD: 1342 1735 0 The Warriors' Guild 
+-TINKERSGUILD: 1632 1664 0 Scholars' Guild 
 -ARCHERSGUILD: 747 2144 0 Rangers' Guild 
+-WARRIORSGUILD: 1343 1735 0 Warriors' Guild 
+-WARRIORSGUILD: 1364 3704 0 Warriors' Guild 
