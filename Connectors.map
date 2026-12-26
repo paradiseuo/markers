@@ -1,35 +1,9 @@
 3
-+CHAIN: 5490 19 0 To Floor 2 
-+CHAIN: 5905 96 0 To Floor 2 
-+CHAIN: 5604 102 0 To Floor 3 
-+CHAIN: 5705 147 0 To the Vault 
-+CHAIN: 5507 162 0 To Floor 4 
-+CHAIN: 5920 169 0 To Floor 3 
-+CHAIN: 5538 170 0 To the Fortress 
-+CHAIN: 6040 193 0 To Floor 4 
 +CHAIN: 2404 218 0 North Mines Passage 
-+CHAIN: 5851 239 0 To the Ratman Fortress 
-+CHAIN: 5826 525 0 To Floor 2 
-+CHAIN: 5346 578 0 To Floor 3 
-+CHAIN: 5217 586 0 To Floor 2 
-+CHAIN: 5573 626 0 To Floor 1 
-+CHAIN: 5572 636 0 To Floor 2 
-+CHAIN: 5386 756 0 To Floor 3 
-+CHAIN: 5218 761 0 To Floor 4 
 +CHAIN: 311 786 0 Passage to Lighthouse 
-+CHAIN: 5153 809 0 To Floor 3 
-+CHAIN: 2384 837 0 To Covetous Floor 2 
-+CHAIN: 2545 850 0 To Covetous Floor 3 
 +CHAIN: 4545 851 0 Portal to Papua (say recdu) 
 +CHAIN: 2763 875 0 Vesper Cemetery Passage 
-+CHAIN: 5130 909 0 To Floor 2 
-+CHAIN: 5363 1289 0 To Floor 3 
-+CHAIN: 5787 1335 0 To the Western Maze 
 +CHAIN: 1492 1641 0 Britain Sewers 
-+CHAIN: 5593 1841 0 To the Dragon Cave 
-+CHAIN: 5133 1946 0 To Floor 2 
-+CHAIN: 5393 1959 0 To the First Pass 
-+CHAIN: 5389 2027 0 To the Second Pass 
 +CHAIN: 1958 2068 0 Marble Island Passage 
 +CHAIN: 5671 2391 0 Lighthouse (to Yew Prison) 
 +CHAIN: 5974 2694 0 Serpent Pillar (say sueacron) 
@@ -46,59 +20,18 @@
 +CHAIN: 6084 3674 0 Passage to North Mines 
 +CHAIN: 5150 4063 0 Delucia Passage 
 +CHAIN: 5905 4069 0 Portal to Temple Island 
--EXIT: 5514 10 0 To Floor 1 
--EXIT: 5905 16 0 To the Surface 
--EXIT: 5875 19 0 To the Fortress 
--EXIT: 6059 89 0 To Floor 3 
--EXIT: 5395 127 0 To the Surface 
--EXIT: 5875 144 0 To Kos Heb West 
--EXIT: 6083 145 0 To Floor 2 
--EXIT: 5514 147 0 To Floor 2 
--EXIT: 5972 168 0 To Floor 1 
--EXIT: 5513 176 0 To Floor 3 
--EXIT: 5882 242 0 To Ice Mountain 
--EXIT: 5706 305 0 To the Dungeon 
--EXIT: 5833 323 0 To the Dungeon 
 -EXIT: 5686 386 0 To Vesper 
 -EXIT: 5658 423 0 To the Lost Lands 
 -EXIT: 5850 432 0 To the Lost Lands 
 -EXIT: 5752 437 0 To Minoc 
 -EXIT: 5732 445 0 To the Lost Lands 
 -EXIT: 5827 465 0 To Marble Island 
--EXIT: 5691 528 0 To Floor 1 
--EXIT: 5305 532 0 To Floor 1 
--EXIT: 5504 570 0 To the Entrance 
--EXIT: 5588 631 0 To the Surface 
--EXIT: 5824 631 0 To the Surface 
--EXIT: 5187 639 0 To the Surface 
--EXIT: 5137 649 0 To Floor 2 
--EXIT: 5305 650 0 To Floor 3 
--EXIT: 5698 662 0 To Floor 2 
--EXIT: 5522 673 0 To the Entrance 
--EXIT: 5143 797 0 To Floor 1 
--EXIT: 2456 858 0 To Covetous Floor 2 
--EXIT: 5409 859 0 To Floor 2 
--EXIT: 2421 883 0 To Covetous Floor 1 
--EXIT: 5133 985 0 To Floor 2 
--EXIT: 5135 996 0 To Floor 1 
--EXIT: 5243 1007 0 To the Surface 
--EXIT: 5702 1320 0 To the Eastern Maze 
 -EXIT: 6026 1344 0 To the City of the Dead 
 -EXIT: 6002 1378 0 To Delucia 
--EXIT: 5332 1380 0 To Floor 1 
 -EXIT: 5961 1409 0 To Trinsic 
 -EXIT: 6138 1409 0 To Britain 
 -EXIT: 5899 1411 0 To Trinsic 
 -EXIT: 6127 1411 0 To Papua 
 -EXIT: 5918 1412 0 To Delucia 
--EXIT: 5792 1416 0 To Sak Teb 
--EXIT: 5687 1424 0 To Serpent's Hold 
 -EXIT: 6141 1430 0 To Papua 
 -EXIT: 6032 1498 0 To Britain 
--EXIT: 5341 1601 0 To Terathan Keep 
--EXIT: 5466 1805 0 To the Throne Room 
--EXIT: 5456 1864 0 To the Surface 
--EXIT: 5579 1927 0 To the Second Pass 
--EXIT: 5615 1997 0 To the First Pass 
--EXIT: 5139 2016 0 To the Surface 
--EXIT: 5272 2043 0 To Floor 2 
