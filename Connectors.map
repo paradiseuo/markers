@@ -20,14 +20,18 @@
 +CHAIN: 6084 3674 0 Passage to North Mines 
 +CHAIN: 5150 4063 0 Delucia Passage 
 +CHAIN: 5905 4069 0 Portal to Temple Island 
--EXIT: 5752 437 0 To the High Steppes 
+-EXIT: 5686 386 0 To Vesper 
+-EXIT: 5658 423 0 To the Lost Lands 
+-EXIT: 5850 432 0 To the Lost Lands 
+-EXIT: 5752 437 0 To Minoc 
 -EXIT: 5732 445 0 To the Lost Lands 
--EXIT: 6026 1344 0 To City of the Dead 
+-EXIT: 5827 465 0 To Marble Island 
+-EXIT: 6026 1344 0 To the City of the Dead 
 -EXIT: 6002 1378 0 To Delucia 
--EXIT: 5961 1409 0 To Upper Delucia Passage 
--EXIT: 6138 1409 0 To Britain Sewers 
--EXIT: 6127 1411 0 To Hopper's Bog 
--EXIT: 5899 1411 0 To the Trinsic Jungles 
--EXIT: 5918 1412 0 To Lower Delucia Passage 
--EXIT: 6141 1430 0 To the Lost Lands 
+-EXIT: 5961 1409 0 To Trinsic 
+-EXIT: 6138 1409 0 To Britain 
+-EXIT: 5899 1411 0 To Trinsic 
+-EXIT: 6127 1411 0 To Papua 
+-EXIT: 5918 1412 0 To Delucia 
+-EXIT: 6141 1430 0 To Papua 
 -EXIT: 6032 1498 0 To Britain 
