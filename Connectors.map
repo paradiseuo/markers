@@ -1,5 +1,7 @@
 3
++CHAIN: 5705 147 0 To the Vault 
 +CHAIN: 2404 218 0 North Mines Passage 
++CHAIN: 5851 239 0 To the Ratman Fortress 
 +CHAIN: 311 786 0 Passage to Lighthouse 
 +CHAIN: 4545 851 0 Portal to Papua (say recdu) 
 +CHAIN: 2763 875 0 Vesper Cemetery Passage 
@@ -20,6 +22,10 @@
 +CHAIN: 6084 3674 0 Passage to North Mines 
 +CHAIN: 5150 4063 0 Delucia Passage 
 +CHAIN: 5905 4069 0 Portal to Temple Island 
+-EXIT: 5875 144 0 To Kos Heb West 
+-EXIT: 5882 242 0 To Ice Mountain 
+-EXIT: 5706 305 0 To the Dungeon 
+-EXIT: 5833 323 0 To the Dungeon 
 -EXIT: 5686 386 0 To Vesper 
 -EXIT: 5658 423 0 To the Lost Lands 
 -EXIT: 5850 432 0 To the Lost Lands 
