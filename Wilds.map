@@ -28,7 +28,7 @@
 +PLAINS: 2547 136 0 High Steppes 
 +PALM: 1623 3538 0 Honor Beach 
 +SNOW: 5987 2356 0 Kos Heb East 
-+SNOW: 5328 2342 0 Kos Heb West 
++SNOW: 5417 2349 0 Kos Heb West 
 +SCENIC: 4480 3732 0 Lava Pool 
 +DESERT: 5501 2733 0 Lost Lands Desert 
 +FOREST: 3073 178 0 Lost Woods North 
@@ -56,7 +56,7 @@
 +DESERT: 5732 2538 0 Reb'Gab Haras 
 +PALM: 5205 3104 0 Ru Beach 
 +FOREST: 5450 3911 0 Ru Woods 
-+TERRAIN: 5724 2923 0 Sak Teb 
++TERRAIN: 5733 2925 0 Sak Teb 
 +DESERT: 5756 2669 0 Serpent Flats 
 +TERRAIN: 1770 1143 0 Serpent's Pass 
 +FOREST: 882 2133 0 Skara Woods 
@@ -76,7 +76,7 @@
 +FOREST: 3097 534 0 Windemere Woods 
 +FOREST: 3388 417 0 Windemere Woods East 
 +FOREST: 3242 245 0 Windemere Woods North 
-+DESERT: 5600 2746 0 Y'nah Teb 
++DESERT: 5626 2810 0 Y'nah Teb 
 +FOREST: 885 1008 0 Yew Woods East 
 +FOREST: 936 613 0 Yew Woods North 
 +FOREST: 651 1275 0 Yew Woods South 
