@@ -2,7 +2,7 @@
 +TERRAIN: 4567 3875 0 Codex Butte 
 +TERRAIN: 4740 3736 0 Codex Mountain 
 +TERRAIN: 2404 124 0 Crescent Mountain 
-+TERRAIN: 5145 2476 0 Cyclops Ridge 
++TERRAIN: 5150 2485 0 Cyclops Ridge 
 +TERRAIN: 5196 3134 0 Damwin Crater 
 +TERRAIN: 702 1689 0 Disgraceful Ledge 
 +TERRAIN: 1336 2636 0 Dragonhame Mountain 
@@ -17,7 +17,7 @@
 +TERRAIN: 2439 879 0 Mountains of Avarice 
 +TERRAIN: 1632 652 0 Northern Highlands 
 +TERRAIN: 1565 3208 0 Northpeak 
-+TERRAIN: 6104 2420 0 Ogre's Teeth 
++TERRAIN: 6100 2365 0 Ogre's Teeth 
 +TERRAIN: 652 1601 0 Peaks of Disgrace 
 +TERRAIN: 4288 3754 0 Peanut Mountain 
 +TERRAIN: 1930 286 0 Prison Peak 
@@ -30,5 +30,6 @@
 +TERRAIN: 1176 1228 0 Serpent's Spine West 
 +TERRAIN: 4534 3167 0 Solitary Mountain 
 +TERRAIN: 1616 3296 0 Southpeak 
-+TERRAIN: 5245 3411 0 The Corkscrew 
++TERRAIN: 6115 4054 0 Tangle's End 
++TERRAIN: 5248 3415 0 The Corkscrew 
 +TERRAIN: 1322 311 0 Yew Highlands 
