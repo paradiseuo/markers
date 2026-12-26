@@ -1,23 +1,36 @@
 3
+-EXIT: 5514 10 0 To Floor 1 
 -EXIT: 5905 16 0 To the Surface 
+-EXIT: 5490 19 0 To Floor 2 
+-EXIT: 5875 19 0 To Floor 3 
 -EXIT: 6059 89 0 To Floor 3 
+-EXIT: 5905 96 0 To Floor 2 
+-EXIT: 5604 102 0 To Floor 3 
 -EXIT: 5395 127 0 To the Surface 
 -EXIT: 5875 144 0 To Kos Heb West 
 -EXIT: 6083 145 0 To Floor 2 
+-EXIT: 5514 147 0 To Floor 2 
+-EXIT: 5507 162 0 To Floor 4 
+-EXIT: 5972 168 0 To Floor 1 
 -EXIT: 5920 169 0 To Floor 3 
 -EXIT: 6040 193 0 To Floor 4 
 -EXIT: 5882 242 0 To Ice Mountain 
 -EXIT: 5706 305 0 To the Dungeon 
 -EXIT: 5833 323 0 To the Dungeon 
+-EXIT: 5826 525 0 To Floor 2 
+-EXIT: 5691 528 0 To Floor 1 
 -EXIT: 5305 532 0 To Floor 1 
 -EXIT: 5504 570 0 To the Entrance 
+-EXIT: 5346 578 0 To Floor 3 
 -EXIT: 5217 586 0 To Floor 2 
 -EXIT: 5573 626 0 To Floor 1 
 -EXIT: 5588 631 0 To the Surface 
 -EXIT: 5824 631 0 To the Surface 
 -EXIT: 5572 636 0 To Floor 2 
 -EXIT: 5187 639 0 To the Surface 
+-EXIT: 5137 649 0 To Floor 2 
 -EXIT: 5305 650 0 To Floor 3 
+-EXIT: 5698 662 0 To Floor 2 
 -EXIT: 5522 673 0 To the Entrance 
 -EXIT: 5386 756 0 To Floor 3 
 -EXIT: 5218 761 0 To Floor 4 
@@ -38,9 +51,7 @@
 -EXIT: 5332 1380 0 To Floor 1 
 -EXIT: 5792 1416 0 To Sak Teb 
 -EXIT: 5687 1424 0 To Serpent's Hold 
--EXIT: 5552 1803 0 Passage 
 -EXIT: 5466 1805 0 To the Throne Room 
--EXIT: 5556 1828 0 Passage 
 -EXIT: 5593 1841 0 To the Dragon Cave 
 -EXIT: 5456 1864 0 To the Surface 
 -EXIT: 5579 1927 0 To the Second Pass 
