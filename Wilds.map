@@ -14,7 +14,8 @@
 +FOREST: 1353 1355 0 Britain Forest North 
 +FOREST: 1467 1986 0 Britain Forest South 
 +PALM: 1491 1876 0 Britain South Beach 
-+PLAINS: 5212 3818 0 Cibilo Meadows 
++PLAINS: 5267 3774 0 Cibilo Meadows East 
++PLAINS: 5212 3818 0 Cibilo Meadows West 
 +FOREST: 5238 3263 0 Damwin Thicket 
 +PLAINS: 5337 3879 0 Delucia East Pastures 
 +PLAINS: 5232 3874 0 Delucia North Pastures 
@@ -29,6 +30,7 @@
 +TERRAIN: 1673 2968 0 Hidden Valley 
 +PLAINS: 2547 136 0 High Steppes 
 +PALM: 1623 3538 0 Honor Beach 
++PLAINS: 6103 3457 0 Hopper's Clearing 
 +SNOW: 5987 2356 0 Kos Heb East 
 +SNOW: 5417 2349 0 Kos Heb West 
 +SCENIC: 4480 3732 0 Lava Pool 
@@ -44,8 +46,7 @@
 +FOREST: 1577 3078 0 North Trinsic Jungles 
 +TERRAIN: 3622 2814 0 Ocllo Hills South 
 +TERRAIN: 3427 2586 0 Ocllo Hills West 
-+FOREST: 5596 3739 0 Ostard Woods North 
-+FOREST: 5673 3992 0 Ostard Woods South 
++FOREST: 5677 3870 0 Ostard Woods 
 +FOREST: 880 1840 0 Outlaw's Forest 
 +SWAMP: 5599 3101 0 Papua Mire 
 +FOREST: 5665 3052 0 Papua Woods North 
@@ -56,8 +57,8 @@
 +TERRAIN: 1004 1282 0 Rat Valley 
 +DESERT: 5732 2538 0 Reb'Gab Haras 
 +PALM: 5205 3104 0 Ru Beach 
-+FOREST: 5529 3666 0 Ru Woods North 
-+FOREST: 5481 3983 0 Ru Woods South 
++FOREST: 5490 3591 0 Ru Woods North 
++FOREST: 5513 3990 0 Ru Woods South 
 +TERRAIN: 5734 2926 0 Sak Teb 
 +DESERT: 5756 2669 0 Serpent Flats 
 +TERRAIN: 1770 1143 0 Serpent's Pass 
@@ -71,7 +72,7 @@
 +PALM: 2866 2252 0 Templar Landing 
 +SCENIC: 5710 2975 0 The Burning Star 
 +PALM: 5543 2618 0 The Oasis 
-+FOREST: 5919 3865 0 The Tangle 
++FOREST: 5930 3836 0 The Tangle 
 +PALM: 2005 2933 0 Trinsic South Beach 
 +TERRAIN: 1529 941 0 Valley of Chaos 
 +PALM: 132 1469 0 West Beach 
