@@ -25,13 +25,12 @@
 +SWAMP: 1162 2870 0 Destard Swamps 
 +SWAMP: 1948 2320 0 Fens of the Dead 
 +FOREST: 1537 1067 0 Forest of Samlethe 
-+PLAINS: 5759 3462 0 Gentle Meadows 
 +FOREST: 804 1466 0 Grove of Love 
 +TERRAIN: 1673 2968 0 Hidden Valley 
 +PLAINS: 2547 136 0 High Steppes 
 +PALM: 1623 3538 0 Honor Beach 
 +PLAINS: 6103 3457 0 Hopper's Clearing 
-+SNOW: 5987 2356 0 Kos Heb East 
++SNOW: 5960 2378 0 Kos Heb East 
 +SNOW: 5417 2349 0 Kos Heb West 
 +SCENIC: 4480 3732 0 Lava Pool 
 +FOREST: 3073 178 0 Lost Woods North 
@@ -46,16 +45,16 @@
 +FOREST: 1577 3078 0 North Trinsic Jungles 
 +TERRAIN: 3622 2814 0 Ocllo Hills South 
 +TERRAIN: 3427 2586 0 Ocllo Hills West 
-+FOREST: 5677 3870 0 Ostard Woods 
++FOREST: 5715 3781 0 Ostard Woods 
 +FOREST: 880 1840 0 Outlaw's Forest 
 +SWAMP: 5599 3101 0 Papua Mire 
-+FOREST: 5665 3052 0 Papua Woods North 
++FOREST: 5571 3188 0 Papua Woods North 
 +FOREST: 5525 3301 0 Papua Woods South 
 +FOREST: 2092 623 0 Passion Forest East 
 +FOREST: 1817 468 0 Passion Forest West 
 +PALM: 2782 3497 0 Pirate Coast 
 +TERRAIN: 1004 1282 0 Rat Valley 
-+DESERT: 5732 2538 0 Reb'Gab Haras 
++DESERT: 5745 2525 0 Reb'Gab Haras 
 +PALM: 5205 3104 0 Ru Beach 
 +FOREST: 5490 3591 0 Ru Woods North 
 +FOREST: 5513 3990 0 Ru Woods South 
@@ -72,14 +71,14 @@
 +PALM: 2866 2252 0 Templar Landing 
 +SCENIC: 5710 2975 0 The Burning Star 
 +PALM: 5543 2618 0 The Oasis 
-+FOREST: 5930 3836 0 The Tangle 
++FOREST: 5918 3867 0 The Tangle 
 +PALM: 2005 2933 0 Trinsic South Beach 
 +TERRAIN: 1529 941 0 Valley of Chaos 
 +PALM: 132 1469 0 West Beach 
 +FOREST: 3097 534 0 Windemere Woods 
 +FOREST: 3388 417 0 Windemere Woods East 
 +FOREST: 3242 245 0 Windemere Woods North 
-+DESERT: 5515 2770 0 Y'nah Teb 
++DESERT: 5586 2700 0 Y'nah Teb 
 +FOREST: 885 1008 0 Yew Woods East 
 +FOREST: 936 613 0 Yew Woods North 
 +FOREST: 651 1275 0 Yew Woods South 

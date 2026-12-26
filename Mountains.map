@@ -3,11 +3,12 @@
 +TERRAIN: 4740 3736 0 Codex Mountain 
 +TERRAIN: 2404 124 0 Crescent Mountain 
 +TERRAIN: 5150 2485 0 Cyclops Ridge 
-+TERRAIN: 5196 3134 0 Damwin Crater 
++TERRAIN: 5204 3138 0 Damwin Crater 
 +TERRAIN: 702 1689 0 Disgraceful Ledge 
 +TERRAIN: 1336 2636 0 Dragonhame Mountain 
 +TERRAIN: 4024 364 0 Frozen Mountains 
 +TERRAIN: 5325 2518 0 Giants' Maze 
++TERRAIN: 6115 3053 0 Giants' Plateau 
 +TERRAIN: 5971 3267 0 Hopper's Hills 
 +TERRAIN: 4297 3704 0 Humble Mountain 
 +TERRAIN: 1970 80 0 Ice Mountain 
@@ -24,8 +25,8 @@
 +TERRAIN: 4652 3656 0 Rock Ridge 
 +TERRAIN: 484 2035 0 Scar North 
 +TERRAIN: 540 2062 0 Scar South 
-+TERRAIN: 5615 3473 0 Serpent's Cousins East 
-+TERRAIN: 5441 3394 0 Serpent's Cousins West 
++TERRAIN: 5592 3516 0 Serpent's Cousins East 
++TERRAIN: 5421 3385 0 Serpent's Cousins West 
 +TERRAIN: 1795 989 0 Serpent's Spine East 
 +TERRAIN: 1176 1228 0 Serpent's Spine West 
 +TERRAIN: 4534 3167 0 Solitary Mountain 
