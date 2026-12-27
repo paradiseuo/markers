@@ -1,5 +1,5 @@
 # The lowest world map zoom each marker group shows at, from 0 (zoomed all the way out) to 10.
-# The client's zoom steps are the overview (0), the region view (2), the town view (4), and the close-up (7).
+# The client's zoom steps are the overview (0), then 1, 2, 4, 5, and 6.
 # A group is a marker file's name without .map. Groups not listed here use "default".
 default 1
 Connectors 0
