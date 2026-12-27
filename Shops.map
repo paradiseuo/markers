@@ -1,13 +1,12 @@
 3
 -BANK: 1431 1686 0 The First Bank of Britain 
-+BANK: 4551 2325 0 Bank 
-+BRASS: 4539 2320 0 General Store 
-+DOCKS: 4569 2304 0 Dock Master 
-+FISHERMANSGUILD: 4552 2299 0 Fishmonger 
+-SIGN: 4539 2321 0 Malik's Poles 
+-FISHERMANSGUILD: 4556 2343 0 Fishmonger 
+-FISHERMANSGUILD: 4531 2381 0 Fishmonger 
+-FISHERMANSGUILD: 4571 2405 0 Fishmonger 
 -TAVERN: 1497 1687 0 The Blue Boar 
 -TAVERN: 1427 1723 0 The Cat's Lair 
 -TAVERN: 1552 1767 0 The Unicorn's Horn 
-+TAVERN: 4543 2302 0 Winds Tavern 
 -ARMOURERSGUILD: 1476 1596 0 Guardians' Guild 
 -ARMOURERSGUILD: 2841 907 0 Guardians' Guild 
 -ARMOURERSGUILD: 2019 2747 0 Guardians' Guild 
@@ -54,6 +53,7 @@
 -BANK: 591 2145 0 Bank of Skara Brae 
 -BANK: 2732 2188 0 A Place Fer Yer Stuff 
 -BANK: 3791 2255 0 Bank of Magincia 
+-BANK: 4564 2300 0 Sea Market Secure Storage 
 -BANK: 3693 2509 0 Bank of Ocllo 
 -BANK: 1895 2687 0 Trinsic Royal Bank 
 -BANK: 1813 2828 0 Bank of Britannia: Trinsic Branch 
@@ -148,6 +148,7 @@
 -HEALER: 1474 1612 0 Healer of Britain 
 -HEALER: 2708 2139 0 Healer of Buccaneer's Den 
 -HEALER: 623 2215 0 Healer of Skara Brae 
+-HEALER: 4552 2324 0 Doc of the Docks 
 -HEALER: 3630 2607 0 Healer of Ocllo 
 -HEALER: 1915 2807 0 Trinsic Healer 
 -HEALER: 5736 3222 0 The Healing Hand 
@@ -305,6 +306,7 @@
 -TAVERN: 560 2179 0 The Shattered Skull 
 -TAVERN: 2680 2239 0 The Pirate's Plunder 
 -TAVERN: 3694 2259 0 Magincia Tavern 
+-TAVERN: 4543 2302 0 The Only Ale Around 
 -TAVERN: 3670 2649 0 The Albatross 
 -TAVERN: 1931 2793 0 The Keg and Anchor 
 -TAVERN: 2972 3424 0 The Dog and Lion Pub 
