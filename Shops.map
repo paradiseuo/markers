@@ -20,7 +20,7 @@
 -ARMS: 1368 1575 0 The Lord's Arms 
 -ARMS: 1484 1585 0 Strength and Steel 
 -ARMS: 1443 1649 0 Heavy Metal Armorer 
--ARMS: 1635 1699 0 Artistic Armour 
+-ARMS: 1635 1699 0 Artistic Armor 
 -ARMS: 655 2161 0 Gore Galore 
 -ARMS: 589 2165 0 More Than Just Mail 
 -ARMS: 3640 2596 0 Hammer and Steel Smithy 
@@ -212,7 +212,7 @@
 -MAGE: 1845 2710 0 Encyclopedia Magicka 
 -MAGE: 5729 3193 0 Tricks of the Trade 
 -MAGE: 3003 3355 0 Serpent's Spells 
--MAGE: 5295 3977 0 Hut of Magics 
+-MAGE: 5295 3977 0 Hut o' Magics 
 -MAGE: 1426 3982 0 Jhelom Mage 
 -MAGESGUILD: 4546 860 0 Mages' Guild 
 -MAGESGUILD: 1504 1520 0 Mages' Guild 
@@ -244,7 +244,7 @@
 -REAGENTS: 2994 837 0 The Magician's Friend 
 -REAGENTS: 4416 1112 0 Moonglow Reagent Shop 
 -REAGENTS: 4414 1134 0 Herbal Splendor 
--REAGENTS: 5713 3202 0 The Reagent Shop 
+-REAGENTS: 5713 3202 0 The Reagent Shoppe 
 -REAGENTS: 3011 3355 0 Britannian Herbs 
 -SAILORSGUILD: 2960 815 0 Explorers' Guild 
 -SAILORSGUILD: 2024 2836 0 Explorers' Guild 
@@ -271,7 +271,7 @@
 -STABLE: 5671 3286 0 Southside Stables 
 -STABLE: 3032 3471 0 Serpent's Hold Stablery 
 -STABLE: 2904 3516 0 Serpent's Hold Stablery 
--STABLE: 5297 4006 0 Delucia Stable 
+-STABLE: 5297 4006 0 Delucia Stables 
 -TAILOR: 5202 89 0 Windy Clothes 
 -TAILOR: 2525 547 0 The Iron Scissors 
 -TAILOR: 2960 623 0 The Spinning Wheel 
