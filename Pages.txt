@@ -1,0 +1,212 @@
+# How the client's world map is split into pages. Each page is one map that players can look at.
+#   page <name>        starts a page. The list of maps follows this file's order.
+#   wrap               the page repeats past its edges.
+#   unlisted           the page is left off the list, but shows to anyone standing in it.
+#   allmarkers         every marker group shows at every zoom.
+#   at <x> <y>         starts a piece, and says where its northwest corner goes on the page. Move a floor by changing this.
+#   box <west> <north> <east> <south>   a box of the world map, up to but not including its east and south edges.
+# Within a piece, the boxes keep their places. Boxes never overlap, in the world or on the page.
+
+page Britannia
+wrap
+at 0 0
+box 0 0 5120 4096
+
+page The Lost Lands
+at 0 0
+box 5120 2304 6144 4096
+
+page Covetous
+allmarkers
+# Floor 1
+at 16 16
+box 5379 1845 5510 1947
+box 5379 1947 5408 1950
+box 5379 1950 5403 1961
+# Floor 2
+at 163 24
+box 5408 1947 5620 2047
+box 5403 1950 5408 2047
+box 5379 1961 5403 2047
+# Floor 3
+at 420 20
+box 5534 1822 5630 1930
+# Undead Prison
+at 532 62
+box 5499 1798 5558 1822
+# Dragon Cave
+at 607 50
+box 5399 1789 5486 1837
+
+page Deceit
+allmarkers
+# Floor 1
+at 16 19
+box 5135 527 5234 642
+# Floor 2
+at 131 23
+box 5278 526 5354 634
+# Floor 3
+at 223 16
+box 5126 646 5234 768
+# Floor 4
+at 347 18
+box 5254 646 5338 764
+
+page Despise
+allmarkers
+# Entrance
+at 16 131
+box 5566 622 5593 646
+# Floor 1
+at 59 81
+box 5378 515 5518 639
+# Floor 2
+at 215 81
+box 5378 643 5533 767
+# Floor 3
+at 386 16
+box 5376 768 5629 1023
+
+page Destard
+allmarkers
+# Floor 1
+at 16 16
+box 5187 768 5373 886
+box 5120 886 5373 955
+box 5157 955 5373 986
+box 5184 986 5373 994
+box 5200 994 5373 1023
+# Floor 2
+at 285 97
+box 5120 794 5187 886
+# Floor 3
+at 368 109
+box 5120 955 5157 1023
+box 5157 986 5184 1023
+box 5184 994 5200 1023
+
+page Hythloth
+allmarkers
+# Floor 1
+at 16 16
+box 5902 14 6002 114
+# Floor 2
+at 132 16
+box 5902 142 6002 242
+# Floor 3
+at 248 19
+box 6021 142 6130 235
+# Floor 4
+at 373 28
+box 6046 30 6122 106
+# Arena
+at 465 16
+box 5902 270 6002 370
+
+page Shame
+allmarkers
+# Floor 1
+at 16 19
+box 5376 0 5503 128
+# Floor 2
+at 159 19
+box 5503 0 5634 128
+# Floor 3
+at 306 16
+box 5376 128 5634 262
+# Floor 4
+at 580 19
+box 5636 0 5894 127
+
+page Wrong
+allmarkers
+# Floor 1
+at 16 16
+box 5777 511 5887 634
+# Floor 2
+at 142 41
+box 5641 514 5744 587
+# Floor 3
+at 261 54
+box 5686 622 5722 669
+
+page Orc Cave
+allmarkers
+# Floor 1
+at 16 34
+box 5130 1944 5164 2023
+# Floor 2
+at 66 16
+box 5283 1277 5376 1392
+# Floor 3
+at 175 28
+box 5268 1956 5365 2047
+
+page Fire
+allmarkers
+# Floors 1 and 2
+at 16 16
+box 5632 1280 5887 1525
+
+page Ice
+allmarkers
+# Main caves
+at 16 16
+box 5666 130 5892 264
+# Vault
+at 258 62
+box 5654 299 5710 340
+# Ratman Fortress
+at 330 47
+box 5800 317 5866 388
+
+page Terathan Keep Underground
+allmarkers
+at 16 16
+box 5123 1530 5376 1795
+
+page Wind
+allmarkers
+# Wind and Wind Park
+at 16 16
+box 5120 6 5373 254
+
+page Britain Sewers
+allmarkers
+at 16 16
+box 6024 1426 6144 1510
+box 6122 1392 6144 1426
+
+page Delucia Passage
+allmarkers
+at 16 16
+box 5888 1284 6036 1413
+box 5888 1413 5932 1421
+
+page Lost Lands Passages
+allmarkers
+# Vesper Cemetery
+at 16 16
+box 5653 379 5698 434
+# North Mines
+at 77 25
+box 5716 424 5761 461
+# Marble Island
+at 138 18
+box 5818 423 5859 474
+# Lighthouse
+at 195 19
+box 5739 321 5767 369
+
+page Khaldun
+unlisted
+allmarkers
+at 16 16
+box 5380 1284 5629 1510
+
+page Jail
+unlisted
+allmarkers
+at 16 16
+box 5270 1158 5313 1194
