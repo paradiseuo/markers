@@ -1,9 +1,6 @@
 3
 -BANK: 1431 1686 0 The First Bank of Britain 
 -SIGN: 4539 2321 0 Malik's Poles 
--FISHERMANSGUILD: 4556 2343 0 Fishmonger 
--FISHERMANSGUILD: 4531 2381 0 Fishmonger 
--FISHERMANSGUILD: 4571 2405 0 Fishmonger 
 -TAVERN: 1497 1687 0 The Blue Boar 
 -TAVERN: 1427 1723 0 The Cat's Lair 
 -TAVERN: 1552 1767 0 The Unicorn's Horn 
@@ -222,6 +219,9 @@
 -MERCHANTSGUILD: 1352 1778 0 Woodworkers' Guild 
 -MERCHANTSGUILD: 1892 2835 0 Woodworkers' Guild 
 -POINT: 5165 246 0 Entrance 
+-POINT: 4556 2343 0 Fishmonger 
+-POINT: 4531 2381 0 Fishmonger 
+-POINT: 4571 2405 0 Fishmonger 
 -PROVISIONER: 5156 96 0 Mage's Things 
 -PROVISIONER: 2453 429 0 The Old Miners' Supplies 
 -PROVISIONER: 2532 554 0 The Survival Shop 
