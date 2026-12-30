@@ -5,6 +5,7 @@
 +POINT: 4300 992 0 From the Town Center 
 +POINT: 4671 1135 0 From the Town Center 
 +POINT: 4487 1475 0 From the Town Center 
++POINT: 5344 1749 0 From the Temple 
 +POINT: 1124 3623 0 From the Main Isle 
 +POINT: 1414 3828 0 From the South Isle or the Farms 
 +POINT: 1466 4015 0 From the Main Isle 
@@ -53,6 +54,7 @@
 +TELEPORTER: 5654 1446 0 Teleporter 
 +TELEPORTER: 5672 1446 0 Teleporter 
 +TELEPORTER: 4496 1475 0 To the Town Center 
++TELEPORTER: 5171 1586 0 To the Caves 
 +TELEPORTER: 5552 1803 0 Teleporter 
 +TELEPORTER: 5556 1828 0 Teleporter 
 +TELEPORTER: 2728 2133 0 To the Mainland 
