@@ -2,14 +2,15 @@
 # The client's zoom steps are the overview (0), then 1, 2, 4, 5, and 6.
 # A group is a marker file's name without .map. Groups not listed here use "default".
 default 1
-Buildings 2
+Buildings 4
 Connectors 0
 Dungeons 0
 Huts 2
-Military 2
+Landmarks 2
+Military 4
 Moongates 0
 Outposts 2
 Pseudodungeons 0
 Shops 4
-Sights 2
+Sights 4
 Towns 0
