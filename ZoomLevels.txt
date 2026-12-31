@@ -11,6 +11,5 @@ Moongates 0
 Outposts 2
 Pseudodungeons 0
 Shops 4
-Shrines 2
 Sights 2
 Towns 0
