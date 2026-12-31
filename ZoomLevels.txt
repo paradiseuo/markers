@@ -4,7 +4,9 @@
 default 1
 Connectors 0
 Dungeons 0
+Military 2
 Moongates 0
+Outposts 2
 Pseudodungeons 0
 Shops 4
 Towns 0

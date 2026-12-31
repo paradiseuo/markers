@@ -1,82 +1,28 @@
 3
-+LANDMARK: 1936 2688 0 Barracks 
-+LANDMARK: 1961 2689 0 Barracks 
-+LANDMARK: 1937 2710 0 Barracks 
-+LANDMARK: 338 817 0 Britannia Prison 
 +COTTAGE: 2667 2087 0 Buccaneer's Bath 
-+LANDMARK: 1303 1567 0 Castle Spire 
-+LANDMARK: 1303 1687 0 Castle Spire 
-+LANDMARK: 1399 1567 0 Castle Spire 
-+LANDMARK: 1399 1687 0 Castle Spire 
-+LANDMARK: 357 887 0 Court of Truth 
-+LANDMARK: 3714 1381 0 Debtor's Prison 
-+LANDMARK: 5311 3972 0 Delucia East Gate 
-+LANDMARK: 5264 3939 0 Delucia Keep 
-+LANDMARK: 5250 3931 0 Delucia North Gate 
-+LANDMARK: 5285 4057 0 Delucia South Gate 
-+LANDMARK: 5208 3946 0 Delucia West Gate 
 +COTTAGE: 1665 1563 0 East Britain Apartments 
-+LANDMARK: 1544 1743 0 East Britain Barracks 
 +COTTAGE: 1572 1744 0 East Britain Warehouse 
 +COTTAGE: 635 834 0 Empath Abbey 
-+LANDMARK: 2063 2778 0 Guard House 
-+LANDMARK: 1368 1616 0 Guard Tower 
-+LANDMARK: 1368 1634 0 Guard Tower 
-+LANDMARK: 1808 2707 0 Guard Tower 
-+LANDMARK: 1811 2807 0 Guard Tower 
-+LANDMARK: 1828 2676 0 Guard Tower 
-+LANDMARK: 1867 2646 0 Guard Tower 
-+LANDMARK: 1989 2911 0 Guard Tower 
-+LANDMARK: 2887 3415 0 Guard Tower 
-+LANDMARK: 2943 3375 0 Guard Tower 
-+LANDMARK: 2959 3487 0 Guard Tower 
-+LANDMARK: 3015 3527 0 Guard Tower 
-+LANDMARK: 3062 3342 0 Guard Tower 
 +COTTAGE: 5291 1169 0 Jail 
 +COTTAGE: 1173 3637 0 Jhelom Farms 
 +COTTAGE: 1372 3852 0 Jhelom Warehouses 
-+LANDMARK: 1379 3795 0 Jhelom Watchtower 
 +COTTAGE: 1320 1604 0 King's Kitchen 
 +COTTAGE: 1529 1425 0 Lord Blackthorn's Castle 
-+LANDMARK: 1343 1625 0 Lord British's Castle 
-+LANDMARK: 1325 1676 0 Mess Hall 
-+LANDMARK: 1948 2681 0 Mess Hall 
 +COTTAGE: 2429 528 0 Minoc Town Hall 
 +COTTAGE: 3667 1121 0 North Block 
-+LANDMARK: 3699 1179 0 North Gate 
-+LANDMARK: 3659 1187 0 North Gate 
-+LANDMARK: 3651 1235 0 North Gate 
 +COTTAGE: 3723 1399 0 Nujel'm Court 
-+LANDMARK: 3688 1279 0 Nujel'm Palace 
 +COTTAGE: 3684 2476 0 Ocllo Music Hall 
-+LANDMARK: 3683 1319 0 Palace Library 
-+LANDMARK: 3684 1239 0 Palace Vault 
-+LANDMARK: 5745 3313 0 Papua Gate 
 +COTTAGE: 1424 4012 0 Performing Arts Center 
 +COTTAGE: 2951 3353 0 Serpent's Hold Museum 
 +COTTAGE: 560 2212 0 Skara Brae Town Hall 
 +COTTAGE: 1476 3984 0 South Jhelom Warehouses 
-+LANDMARK: 2059 804 0 Stonegate 
-+LANDMARK: 3031 3350 0 Templar Barracks 
-+LANDMARK: 3055 3395 0 Templar Training Hall 
 +SHRINE: 1545 1599 0 The Chamber of Virtue 
 +COTTAGE: 1343 1595 0 The King's Court 
 +COTTAGE: 4311 985 0 The Lycaeum 
-+LANDMARK: 1346 1677 0 The Royal Guard 
 +COTTAGE: 3780 1128 0 The Society 
-+LANDMARK: 1334 1653 0 The War Room 
 +COTTAGE: 1459 1707 0 Trade District Apartments 
-+LANDMARK: 1256 867 0 Training Tower 
-+LANDMARK: 1852 2765 0 Trinsic Jail 
 +COTTAGE: 1893 2720 0 Trinsic Meeting Hall 
 +COTTAGE: 2924 980 0 Vesper Museum 
-+LANDMARK: 2743 983 0 Vesper Watchtower 
-+LANDMARK: 1411 1617 0 Watch Tower 
-+LANDMARK: 1411 1633 0 Watch Tower 
-+LANDMARK: 1411 1715 0 Watch Tower 
-+LANDMARK: 1513 1612 0 Watch Tower 
-+LANDMARK: 1619 1763 0 Watch Tower 
-+LANDMARK: 2211 1115 0 Watchtower 
 +COTTAGE: 3617 1226 0 West Block 
 +COTTAGE: 616 883 0 Ye Olde Winery 
 +COTTAGE: 554 818 0 Yew Mill 
